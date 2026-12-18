@@ -578,7 +578,7 @@ Item {
                 arranger: layout
                 key: "wtr"
                 label: "WTR-LAB"
-                shown: page.focusesMedia("novel") && ((wtr.result && wtr.result.items) || []).length > 0
+                shown: page.focusesMedia("novel") && body.hasContent
                 Shelf {
                     title: "WTR-LAB"
                     items: wtr.result?.items || []
