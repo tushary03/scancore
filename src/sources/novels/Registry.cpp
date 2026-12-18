@@ -24,20 +24,27 @@ QList<std::shared_ptr<Source>> g_sources;
 
 void Registry::rebuild() {
     QList<std::shared_ptr<Source>> sources;
-    sources.append(std::make_shared<WtrLab>());
+    auto wtr = std::make_shared<WtrLab>();
+    wtr->setEnabled(ext::Manager::sourceEnabled(wtr->key(), true));
+    sources.append(wtr);
     // Sources of installed LNReader plugins.
     for (const auto &entry : ext::Manager::sources(ext::Kind::LNReader))
         sources.append(std::make_shared<plugins::PluginSource>(entry));
     // The books of the reader's own OPDS catalogues.
     for (const auto &server : servers::load())
-        if (auto source = servers::createNovelSource(server))
-            sources.append(std::shared_ptr<Source>(std::move(source)));
-    // EPUB books on this device.
+        if (auto source = servers::createNovelSource(server)) {
+            auto shared = std::shared_ptr<Source>(std::move(source));
+            shared->setEnabled(ext::Manager::sourceEnabled(shared->key(), true));
+            sources.append(shared);
+        }
+    // EPUB books on this device. The key matches the comic local source:
+    // one switch (and one pin) for this device's files, as pins already were.
     SourceConfig local;
     local.key = QStringLiteral("local");
     local.label = QStringLiteral("On this device");
     local.engine = QStringLiteral("local");
     local.base = QStringLiteral("file://");
+    local.enabled = ext::Manager::sourceEnabled(local.key, true);
     sources.append(std::shared_ptr<Source>(local::createNovelSource(local)));
     QWriteLocker lock(&g_lock);
     g_sources = sources;

@@ -4398,6 +4398,10 @@
             <source>Errors</source>
             <translation>ข้อผิดพลาด</translation>
         </message>
+        <message>
+            <source>Sources</source>
+            <translation>แหล่ง</translation>
+        </message>
     </context>
     <context>
         <name>FilterSheet</name>
@@ -4927,6 +4931,22 @@
         <message>
             <source>%1, %2</source>
             <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>All media</source>
+            <translation>สื่อทั้งหมด</translation>
+        </message>
+        <message>
+            <source>Comics + Anime</source>
+            <translation>การ์ตูน + อนิเมะ</translation>
+        </message>
+        <message>
+            <source>Focus</source>
+            <translation>โฟกัส</translation>
+        </message>
+        <message>
+            <source>Focus on Home</source>
+            <translation>โฟกัสบนหน้าแรก</translation>
         </message>
     </context>
     <context>
@@ -11727,6 +11747,10 @@
             <source>Try again</source>
             <translation>ลองอีกครั้ง</translation>
         </message>
+        <message>
+            <source>All sources</source>
+            <translation>ทุกแหล่ง</translation>
+        </message>
     </context>
     <context>
         <name>SourceSettingsDialog</name>
@@ -12120,6 +12144,14 @@
         <message>
             <source>Linked folder</source>
             <translation>โฟลเดอร์ที่เชื่อมโยง</translation>
+        </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>จัดการแหล่ง</translation>
+        </message>
+        <message>
+            <source>Switch each source on or off, pin the ones you use, see which are failing, and open their settings.</source>
+            <translation>เปิดหรือปิดแต่ละแหล่ง ปักหมุดแหล่งที่ใช้ ดูว่าแหล่งใดมีปัญหา และเปิดการตั้งค่าของแหล่งนั้น</translation>
         </message>
     </context>
     <context>
@@ -14955,6 +14987,10 @@
             <source>Pick a source</source>
             <translation>เลือกแหล่ง</translation>
         </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>จัดการแหล่ง</translation>
+        </message>
     </context>
     <context>
         <name>SourceResults</name>
@@ -14989,6 +15025,10 @@
         <message>
             <source>Pass the site&apos;s browser check</source>
             <translation>ผ่านการตรวจเบราว์เซอร์ของเว็บไซต์</translation>
+        </message>
+        <message>
+            <source>Still searching. Tap to open this source.</source>
+            <translation>กำลังค้นหาอยู่ แตะเพื่อเปิดแหล่งนี้</translation>
         </message>
     </context>
     <context>
@@ -15517,4 +15557,99 @@
         <translation>ทุกซีซัน</translation>
     </message>
 </context>
+    <context>
+        <name>SourcesPage</name>
+        <message>
+            <source>%1 of %2 on</source>
+            <translation>เปิดอยู่ %1 จาก %2</translation>
+        </message>
+        <message>
+            <source>%1 sources shown</source>
+            <translation>แสดง %1 แหล่ง</translation>
+        </message>
+        <message>
+            <source>1 source shown</source>
+            <translation>แสดง 1 แหล่ง</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>ทั้งหมด</translation>
+        </message>
+        <message>
+            <source>Browse this source</source>
+            <translation>เรียกดูแหล่งนี้</translation>
+        </message>
+        <message>
+            <source>Built-in</source>
+            <translation>ในตัว</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>การ์ตูน</translation>
+        </message>
+        <message>
+            <source>Disable all</source>
+            <translation>ปิดทั้งหมด</translation>
+        </message>
+        <message>
+            <source>Enable all</source>
+            <translation>เปิดทั้งหมด</translation>
+        </message>
+        <message>
+            <source>Extensions</source>
+            <translation>ส่วนขยาย</translation>
+        </message>
+        <message>
+            <source>Install extensions from a repository to add their sources. Your own servers and files on this device are sources too.</source>
+            <translation>ติดตั้งส่วนขยายจากที่เก็บเพื่อเพิ่มแหล่งของส่วนขยายนั้น เซิร์ฟเวอร์และไฟล์ของคุณเองในอุปกรณ์นี้ก็เป็นแหล่งเช่นกัน</translation>
+        </message>
+        <message>
+            <source>No source matches these filters.</source>
+            <translation>ไม่มีแหล่งที่ตรงกับตัวกรองเหล่านี้</translation>
+        </message>
+        <message>
+            <source>No sources yet</source>
+            <translation>ยังไม่มีแหล่ง</translation>
+        </message>
+        <message>
+            <source>Novels</source>
+            <translation>นิยาย</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ปิด</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>เปิด</translation>
+        </message>
+        <message>
+            <source>Open the site (browser check, sign in)</source>
+            <translation>เปิดเว็บไซต์ (ตรวจเบราว์เซอร์ ลงชื่อเข้าใช้)</translation>
+        </message>
+        <message>
+            <source>Pin: it comes first</source>
+            <translation>ปักหมุด: แสดงเป็นอันดับแรก</translation>
+        </message>
+        <message>
+            <source>Pinned</source>
+            <translation>ปักหมุดแล้ว</translation>
+        </message>
+        <message>
+            <source>Search sources, sites or languages</source>
+            <translation>ค้นหาแหล่ง เว็บไซต์ หรือภาษา</translation>
+        </message>
+        <message>
+            <source>Source settings</source>
+            <translation>การตั้งค่าแหล่ง</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>แหล่ง</translation>
+        </message>
+        <message>
+            <source>Unpin</source>
+            <translation>เลิกปักหมุด</translation>
+        </message>
+    </context>
 </TS>

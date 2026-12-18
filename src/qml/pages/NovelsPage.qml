@@ -315,7 +315,7 @@ Item {
                     spacing: 8
                     visible: !page.multiResults
                     Repeater {
-                        model: page.found && !page.multiResults ? page.found.providers.filter(p => p.verifyUrl) : []
+                        model: page.found && !page.multiResults ? ((page.found.providers) || []).filter(p => p.verifyUrl) : []
                         ScButton {
                             required property var modelData
                             compact: true
@@ -363,6 +363,7 @@ Item {
                 StateView {
                     width: parent.width
                     task: page.searchTask
+                    loading: !!page.searchTask && page.searchTask.loading && !(page.multiResults && page.searchTask.partial)
                     empty: !page.wtrLink && page.searchTask && page.searchTask.ok && page.found.books.length === 0
                     emptyTitle: page.browsingLocal ? qsTr("No books on this device yet") : qsTr("No novels found")
                     emptyText: page.browsingLocal

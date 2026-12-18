@@ -1,11 +1,15 @@
 #include "Task.h"
 
 #include <QCoreApplication>
+#include <QMutex>
 #include <QCryptographicHash>
 #include <QDebug>
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QThreadPool>
+
+#include <memory>
+#include <utility>
 
 namespace sc {
 
@@ -28,8 +32,18 @@ QThreadPool &pool() {
 
 // The task whose work runs on this thread, for report().
 thread_local QPointer<Task> *t_current = nullptr;
+thread_local std::shared_ptr<ReportState> *t_report = nullptr;
 
 } // namespace
+
+// One pending progress value per task: a search with many sources can call
+// report() far faster than QML can rebuild its rows, so newer snapshots
+// replace an undelivered one instead of piling up in the event queue.
+struct ReportState {
+    QMutex mutex;
+    QVariant value;
+    bool queued = false;
+};
 
 // Lists this long get a digest (Task::digest).
 constexpr qsizetype kDigestFrom = 50;
@@ -45,7 +59,8 @@ bool Task::finishAll(int msecs) {
 
 bool Task::waitAll(int msecs) { return pool().waitForDone(msecs); }
 
-Task::Task(QObject *parent) : QObject(parent), m_cancel(std::make_shared<std::atomic_bool>(false)) {}
+Task::Task(QObject *parent)
+    : QObject(parent), m_cancel(std::make_shared<std::atomic_bool>(false)), m_report(std::make_shared<ReportState>()) {}
 
 Task::~Task() { m_cancel->store(true); }
 
@@ -54,16 +69,18 @@ Task *Task::run(Work work) {
     QQmlEngine::setObjectOwnership(task, QQmlEngine::JavaScriptOwnership);
     QPointer<Task> guard(task);
     auto cancel = task->m_cancel;
+    auto report = task->m_report;
     if (g_finished) {
         cancel->store(true);
         return task;
     }
-    pool().start([guard, cancel, work = std::move(work)] {
+    pool().start([guard, cancel, report, work = std::move(work)] {
         if (cancel->load())
             return;
         CancelScope scope(cancel);
         auto current = guard;
         t_current = &current;
+        t_report = &report;
         QVariant value;
         QString error;
         QString verifyUrl;
@@ -78,6 +95,7 @@ Task *Task::run(Work work) {
             error = QString::fromUtf8(e.what());
         }
         t_current = nullptr;
+        t_report = nullptr;
         if (cancel->load())
             return;
         if (!error.isEmpty() && status != 499)
@@ -111,14 +129,29 @@ Task *Task::resolved(const QVariant &value) {
 }
 
 void Task::report(const QVariant &value) {
-    if (!t_current)
+    if (!t_current || !*t_current || !t_report || !*t_report)
         return;
+    const auto state = *t_report;
+    {
+        QMutexLocker lock(&state->mutex);
+        state->value = value;
+        if (state->queued)
+            return;
+        state->queued = true;
+    }
     QMetaObject::invokeMethod(
         QCoreApplication::instance(),
-        [guard = *t_current, value] {
+        [guard = *t_current, state] {
+            QVariant latest;
+            {
+                QMutexLocker lock(&state->mutex);
+                state->queued = false;
+                latest = state->value;
+                state->value = QVariant();
+            }
             if (guard && guard->m_loading) {
-                guard->m_partial = value;
-                emit guard->progressed(value);
+                guard->m_partial = latest;
+                emit guard->progressed(latest);
             }
         },
         Qt::QueuedConnection);

@@ -4406,6 +4406,10 @@
             <source>Errors</source>
             <translation>错误</translation>
         </message>
+        <message>
+            <source>Sources</source>
+            <translation>来源</translation>
+        </message>
     </context>
     <context>
         <name>FilterSheet</name>
@@ -4935,6 +4939,22 @@
         <message>
             <source>%1, %2</source>
             <translation>%1，%2</translation>
+        </message>
+        <message>
+            <source>All media</source>
+            <translation>全部媒体</translation>
+        </message>
+        <message>
+            <source>Comics + Anime</source>
+            <translation>漫画 + 动画</translation>
+        </message>
+        <message>
+            <source>Focus</source>
+            <translation>聚焦</translation>
+        </message>
+        <message>
+            <source>Focus on Home</source>
+            <translation>首页聚焦</translation>
         </message>
     </context>
     <context>
@@ -11742,6 +11762,10 @@
             <source>Try again</source>
             <translation>重试</translation>
         </message>
+        <message>
+            <source>All sources</source>
+            <translation>全部来源</translation>
+        </message>
     </context>
     <context>
         <name>SourceSettingsDialog</name>
@@ -12135,6 +12159,14 @@
         <message>
             <source>Linked folder</source>
             <translation>已关联文件夹</translation>
+        </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>管理来源</translation>
+        </message>
+        <message>
+            <source>Switch each source on or off, pin the ones you use, see which are failing, and open their settings.</source>
+            <translation>开启或关闭每个来源，固定常用的来源，查看哪些来源出错，并打开它们的设置。</translation>
         </message>
     </context>
     <context>
@@ -14963,6 +14995,10 @@
             <source>Pick a source</source>
             <translation>请选择一个来源</translation>
         </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>管理来源</translation>
+        </message>
     </context>
     <context>
         <name>SourceResults</name>
@@ -14997,6 +15033,10 @@
         <message>
             <source>Pass the site&apos;s browser check</source>
             <translation>通过该网站的浏览器检查</translation>
+        </message>
+        <message>
+            <source>Still searching. Tap to open this source.</source>
+            <translation>仍在搜索。点按打开此来源。</translation>
         </message>
     </context>
     <context>
@@ -15525,4 +15565,99 @@
         <translation>所有季</translation>
     </message>
 </context>
+    <context>
+        <name>SourcesPage</name>
+        <message>
+            <source>%1 of %2 on</source>
+            <translation>已开启 %1 / %2</translation>
+        </message>
+        <message>
+            <source>%1 sources shown</source>
+            <translation>显示 %1 个来源</translation>
+        </message>
+        <message>
+            <source>1 source shown</source>
+            <translation>显示 1 个来源</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>全部</translation>
+        </message>
+        <message>
+            <source>Browse this source</source>
+            <translation>浏览此来源</translation>
+        </message>
+        <message>
+            <source>Built-in</source>
+            <translation>内置</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>漫画</translation>
+        </message>
+        <message>
+            <source>Disable all</source>
+            <translation>全部关闭</translation>
+        </message>
+        <message>
+            <source>Enable all</source>
+            <translation>全部开启</translation>
+        </message>
+        <message>
+            <source>Extensions</source>
+            <translation>扩展</translation>
+        </message>
+        <message>
+            <source>Install extensions from a repository to add their sources. Your own servers and files on this device are sources too.</source>
+            <translation>从仓库安装扩展以添加其来源。此设备上你自己的服务器和文件也是来源。</translation>
+        </message>
+        <message>
+            <source>No source matches these filters.</source>
+            <translation>没有来源符合这些筛选条件。</translation>
+        </message>
+        <message>
+            <source>No sources yet</source>
+            <translation>还没有来源</translation>
+        </message>
+        <message>
+            <source>Novels</source>
+            <translation>小说</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>关闭</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>开启</translation>
+        </message>
+        <message>
+            <source>Open the site (browser check, sign in)</source>
+            <translation>打开网站（浏览器验证、登录）</translation>
+        </message>
+        <message>
+            <source>Pin: it comes first</source>
+            <translation>固定：排在最前</translation>
+        </message>
+        <message>
+            <source>Pinned</source>
+            <translation>已置顶</translation>
+        </message>
+        <message>
+            <source>Search sources, sites or languages</source>
+            <translation>搜索来源、网站或语言</translation>
+        </message>
+        <message>
+            <source>Source settings</source>
+            <translation>来源设置</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>来源</translation>
+        </message>
+        <message>
+            <source>Unpin</source>
+            <translation>取消固定</translation>
+        </message>
+    </context>
 </TS>

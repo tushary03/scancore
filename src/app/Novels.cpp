@@ -292,6 +292,7 @@ Task *Novels::search(const QString &query, const QString &only) {
         QElapsedTimer sinceReport;
         sinceReport.start();
         int answered = 0;
+        Task::report(snapshot());
         parallelEach<QList<Book>>(jobs, 20000, [&](int i, const Outcome<QList<Book>> &r) {
             ++answered;
             providerAt[i] = QVariantMap{{"source", selected[i]->key()},
@@ -316,7 +317,7 @@ Task *Novels::search(const QString &query, const QString &only) {
                 ranked.append({tier, baseLanguage(selected[i]->config().language) == wantedLanguage, order++,
                                bookMap(b, selected[i]->label())});
             }
-            if (answered < selected.size() && order > 0 && (answered == 1 || sinceReport.elapsed() > 250)) {
+            if (answered < selected.size() && (answered == 1 || sinceReport.elapsed() > 250)) {
                 Task::report(snapshot());
                 sinceReport.restart();
             }

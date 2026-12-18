@@ -121,6 +121,10 @@ public:
     // ---- sources
     static QList<SourceEntry> sources(std::optional<Kind> kind = std::nullopt);
     static void setSourceEnabled(const QString &key, bool enabled);
+    // Switches several sources in one database transaction and one rebuild.
+    static void setSourcesEnabled(const QStringList &keys, bool enabled);
+    // Whether a source is on; built-in sources default to on.
+    static bool sourceEnabled(const QString &key, bool fallback = true);
     // Health: the last error a source gave, cleared by a success.
     static void recordSourceResult(const QString &key, const QString &error);
     static QString sourceError(const QString &key);

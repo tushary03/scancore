@@ -4398,6 +4398,10 @@
             <source>Errors</source>
             <translation>Mga error</translation>
         </message>
+        <message>
+            <source>Sources</source>
+            <translation>Mga source</translation>
+        </message>
     </context>
     <context>
         <name>FilterSheet</name>
@@ -4927,6 +4931,22 @@
         <message>
             <source>%1, %2</source>
             <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>All media</source>
+            <translation>Lahat ng media</translation>
+        </message>
+        <message>
+            <source>Comics + Anime</source>
+            <translation>Komiks + Anime</translation>
+        </message>
+        <message>
+            <source>Focus</source>
+            <translation>Focus</translation>
+        </message>
+        <message>
+            <source>Focus on Home</source>
+            <translation>Focus sa Home</translation>
         </message>
     </context>
     <context>
@@ -11727,6 +11747,10 @@
             <source>Try again</source>
             <translation>Subukan ulit</translation>
         </message>
+        <message>
+            <source>All sources</source>
+            <translation>Lahat ng source</translation>
+        </message>
     </context>
     <context>
         <name>SourceSettingsDialog</name>
@@ -12120,6 +12144,14 @@
         <message>
             <source>Linked folder</source>
             <translation>Naka-link na folder</translation>
+        </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>Pamahalaan ang mga source</translation>
+        </message>
+        <message>
+            <source>Switch each source on or off, pin the ones you use, see which are failing, and open their settings.</source>
+            <translation>I-on o i-off ang bawat source, i-pin ang ginagamit mo, tingnan kung alin ang nabigo, at buksan ang kanilang mga setting.</translation>
         </message>
     </context>
     <context>
@@ -14955,6 +14987,10 @@
             <source>Pick a source</source>
             <translation>Pumili ng source</translation>
         </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>Pamahalaan ang mga source</translation>
+        </message>
     </context>
     <context>
         <name>SourceResults</name>
@@ -14989,6 +15025,10 @@
         <message>
             <source>Pass the site&apos;s browser check</source>
             <translation>Pumasa sa browser check ng site</translation>
+        </message>
+        <message>
+            <source>Still searching. Tap to open this source.</source>
+            <translation>Naghahanap pa. I-tap para buksan ang source na ito.</translation>
         </message>
     </context>
     <context>
@@ -15517,4 +15557,99 @@
         <translation>Lahat ng season</translation>
     </message>
 </context>
+    <context>
+        <name>SourcesPage</name>
+        <message>
+            <source>%1 of %2 on</source>
+            <translation>%1 ng %2 naka-on</translation>
+        </message>
+        <message>
+            <source>%1 sources shown</source>
+            <translation>%1 source ang ipinapakita</translation>
+        </message>
+        <message>
+            <source>1 source shown</source>
+            <translation>1 source ang ipinapakita</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Lahat</translation>
+        </message>
+        <message>
+            <source>Browse this source</source>
+            <translation>I-browse ang source na ito</translation>
+        </message>
+        <message>
+            <source>Built-in</source>
+            <translation>Built-in</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Komiks</translation>
+        </message>
+        <message>
+            <source>Disable all</source>
+            <translation>I-disable lahat</translation>
+        </message>
+        <message>
+            <source>Enable all</source>
+            <translation>I-enable lahat</translation>
+        </message>
+        <message>
+            <source>Extensions</source>
+            <translation>Mga extension</translation>
+        </message>
+        <message>
+            <source>Install extensions from a repository to add their sources. Your own servers and files on this device are sources too.</source>
+            <translation>Mag-install ng mga extension mula sa repository para idagdag ang kanilang mga source. Ang sarili mong server at file sa device na ito ay mga source din.</translation>
+        </message>
+        <message>
+            <source>No source matches these filters.</source>
+            <translation>Walang source na tumutugma sa mga filter na ito.</translation>
+        </message>
+        <message>
+            <source>No sources yet</source>
+            <translation>Wala pang source</translation>
+        </message>
+        <message>
+            <source>Novels</source>
+            <translation>Nobela</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Off</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>On</translation>
+        </message>
+        <message>
+            <source>Open the site (browser check, sign in)</source>
+            <translation>Buksan ang site (browser check, sign in)</translation>
+        </message>
+        <message>
+            <source>Pin: it comes first</source>
+            <translation>I-pin: mauuna ito</translation>
+        </message>
+        <message>
+            <source>Pinned</source>
+            <translation>Naka-pin</translation>
+        </message>
+        <message>
+            <source>Search sources, sites or languages</source>
+            <translation>Maghanap ng source, site o wika</translation>
+        </message>
+        <message>
+            <source>Source settings</source>
+            <translation>Mga setting ng source</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>Mga source</translation>
+        </message>
+        <message>
+            <source>Unpin</source>
+            <translation>I-unpin</translation>
+        </message>
+    </context>
 </TS>

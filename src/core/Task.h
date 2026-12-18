@@ -9,8 +9,13 @@
 #include <QVariant>
 
 #include <functional>
+#include <memory>
 
 namespace sc {
+
+// Progress snapshots queued for one Task, shared by its worker and the
+// interface thread so only the newest waits to be delivered.
+struct ReportState;
 
 // One background operation exposed to QML. Services return a Task; pages bind
 // to loading/error/result. The work runs on the shared pool and observes the
@@ -88,6 +93,7 @@ private:
     QVariant m_partial;
     QString m_digest;
     CancelFlag m_cancel;
+    std::shared_ptr<ReportState> m_report;
 };
 
 // Runs work on the background pool without a Task (fire and forget).

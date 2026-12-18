@@ -91,15 +91,20 @@ Item {
         delegate: CoverCard {
             id: card
             required property int index
-            // The one item in the window that falls on this slot.
+            // The one item in the window that falls on this slot. While the
+            // list is cleared `slots` can reach zero before this delegate is
+            // destroyed: a modulo by zero would make the position NaN.
             readonly property int itemIndex: {
+                if (grid.slots <= 0 || grid.columns <= 0)
+                    return -1
                 const offset = ((card.index - grid.firstIndex) % grid.slots + grid.slots) % grid.slots
                 return grid.firstIndex + offset
             }
-            readonly property var entry: card.itemIndex < grid.items.length ? grid.items[card.itemIndex] : null
-            visible: card.entry !== null
-            x: (card.itemIndex % grid.columns) * (grid.cardWidth + grid.spacing)
-            y: Math.floor(card.itemIndex / grid.columns) * grid.rowStride
+            readonly property var entry: card.itemIndex >= 0 && card.itemIndex < grid.items.length
+                ? grid.items[card.itemIndex] : null
+            visible: card.entry !== null && card.itemIndex >= 0
+            x: card.itemIndex >= 0 ? (card.itemIndex % grid.columns) * (grid.cardWidth + grid.spacing) : 0
+            y: card.itemIndex >= 0 ? Math.floor(card.itemIndex / grid.columns) * grid.rowStride : 0
             width: grid.cardWidth
             item: card.entry || ({})
             animateIn: !grid.settled

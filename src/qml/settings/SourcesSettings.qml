@@ -37,6 +37,18 @@ SettingsPane {
 
     MigrateDialog { id: migrate }
 
+    // Every source in one place: on/off, pins, health, settings, browsing.
+    SettingsGroup {
+        title: qsTr("Sources")
+        SettingRow {
+            iconName: "globe"
+            title: qsTr("Manage sources")
+            description: qsTr("Switch each source on or off, pin the ones you use, see which are failing, and open their settings.")
+            clickable: true
+            onClicked: Router.openSources()
+        }
+    }
+
     // Where each page's search looks (the same switch as under its search
     // field), and how several sources' results show.
     SettingsGroup {

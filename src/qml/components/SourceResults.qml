@@ -101,6 +101,26 @@ Column {
         }
     }
 
+    // Sources still searching: shown at once and tappable as soon as they
+    // are offered, without waiting for them to answer.
+    ChipRow {
+        visible: root.waiting.length > 0
+        padding: Theme.gutter
+        Repeater {
+            model: root.waiting
+            Chip {
+                required property var modelData
+                text: modelData.label
+                detail: "…"
+                iconName: "loader-circle"
+                enabled: root.canOpen(modelData.source)
+                onClicked: root.openSource(modelData.source)
+                ToolTip.visible: hovered && !Theme.touch
+                ToolTip.text: qsTr("Still searching. Tap to open this source.")
+            }
+        }
+    }
+
     Repeater {
         model: root.mixed ? [] : root.groups
         Shelf {

@@ -240,6 +240,10 @@ void parallelEach(const QList<std::function<T()>> &jobs, int timeoutMs,
         const auto flag = std::make_shared<std::atomic_bool>(false);
         flags.append(flag);
         fanoutPool().start([job = jobs[i], flag, shared, i] {
+            // Timed out or cancelled while waiting for a worker: do not ask
+            // the site anything after the search stopped waiting for it.
+            if (flag->load())
+                return;
             CancelScope scope(flag);
             Outcome<T> outcome;
             try {

@@ -117,6 +117,7 @@ public:
     QString label() const { return m_config.label; }
     QString language() const { return m_config.language; }
     bool enabled() const { return m_config.enabled; }
+    void setEnabled(bool on) { m_config.enabled = on; }
     // From an installed extension (its engine is the extension kind).
     bool isExtension() const { return m_config.engine == QLatin1String("mihon"); }
     virtual bool owns(const QUrl &url) const;

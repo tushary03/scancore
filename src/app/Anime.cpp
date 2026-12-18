@@ -1113,6 +1113,7 @@ Task *Anime::searchSources(const QString &query, const QStringList &keys) {
         QElapsedTimer sinceReport;
         sinceReport.start();
         int answered = 0;
+        Task::report(snapshot());
         parallelEach<QList<QVariantMap>>(jobs, 20000, [&](int i, const Outcome<QList<QVariantMap>> &r) {
             ++answered;
             providerAt[i] = QVariantMap{{"source", selected[i]->key()},
@@ -1127,7 +1128,7 @@ Task *Anime::searchSources(const QString &query, const QStringList &keys) {
                 for (const auto &item : *r.value)
                     ranked.append({tierOf(item.value(QStringLiteral("title")).toString()), order++, item});
             }
-            if (answered < selected.size() && r.ok() && !r.value->isEmpty() && (answered == 1 || sinceReport.elapsed() > 250)) {
+            if (answered < selected.size() && (answered == 1 || sinceReport.elapsed() > 250)) {
                 Task::report(snapshot());
                 sinceReport.restart();
             }

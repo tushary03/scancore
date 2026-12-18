@@ -198,6 +198,7 @@ QtObject {
         push("pages/SourcePage.qml", props)
     }
     function openExtensions() { push("pages/ExtensionsPage.qml", {}) }
+    function openSources() { push("pages/SourcesPage.qml", {}) }
     function openExtensionsDiagnostics() { push("pages/ExtensionsDiagnostics.qml", {}) }
     function toast(message, kind, action) { if (shell) shell.toast(message, kind || "info", action) }
 

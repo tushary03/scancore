@@ -268,6 +268,9 @@ const QVariantMap kDefaults{
     // Several sources' results: a row per source ("sources") or one grid
     // ("mixed").
     {"searchResults", "sources"},
+    // Home shows every medium ("all"), or only comics ("comics") or comics
+    // and shows ("comicsAnime").
+    {"homeFocus", "all"},
     // The extensions last picked in Read from (JSON lists of source keys):
     // kept between launches, and asked first.
     {"readFromExtensions.comic", "[]"},

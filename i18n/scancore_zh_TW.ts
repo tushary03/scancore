@@ -4406,6 +4406,10 @@
             <source>Errors</source>
             <translation>錯誤</translation>
         </message>
+        <message>
+            <source>Sources</source>
+            <translation>來源</translation>
+        </message>
     </context>
     <context>
         <name>FilterSheet</name>
@@ -4935,6 +4939,22 @@
         <message>
             <source>%1, %2</source>
             <translation>%1，%2</translation>
+        </message>
+        <message>
+            <source>All media</source>
+            <translation>全部媒體</translation>
+        </message>
+        <message>
+            <source>Comics + Anime</source>
+            <translation>漫畫 + 動畫</translation>
+        </message>
+        <message>
+            <source>Focus</source>
+            <translation>聚焦</translation>
+        </message>
+        <message>
+            <source>Focus on Home</source>
+            <translation>首頁聚焦</translation>
         </message>
     </context>
     <context>
@@ -11742,6 +11762,10 @@
             <source>Try again</source>
             <translation>重試</translation>
         </message>
+        <message>
+            <source>All sources</source>
+            <translation>全部來源</translation>
+        </message>
     </context>
     <context>
         <name>SourceSettingsDialog</name>
@@ -12135,6 +12159,14 @@
         <message>
             <source>Linked folder</source>
             <translation>已連結資料夾</translation>
+        </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>管理來源</translation>
+        </message>
+        <message>
+            <source>Switch each source on or off, pin the ones you use, see which are failing, and open their settings.</source>
+            <translation>開啟或關閉每個來源，釘選常用的來源，查看哪些來源發生錯誤，並開啟它們的設定。</translation>
         </message>
     </context>
     <context>
@@ -14963,6 +14995,10 @@
             <source>Pick a source</source>
             <translation>請選擇一個來源</translation>
         </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>管理來源</translation>
+        </message>
     </context>
     <context>
         <name>SourceResults</name>
@@ -14997,6 +15033,10 @@
         <message>
             <source>Pass the site&apos;s browser check</source>
             <translation>通過該網站的瀏覽器檢查</translation>
+        </message>
+        <message>
+            <source>Still searching. Tap to open this source.</source>
+            <translation>仍在搜尋。點按開啟此來源。</translation>
         </message>
     </context>
     <context>
@@ -15525,4 +15565,99 @@
         <translation>所有季</translation>
     </message>
 </context>
+    <context>
+        <name>SourcesPage</name>
+        <message>
+            <source>%1 of %2 on</source>
+            <translation>已開啟 %1 / %2</translation>
+        </message>
+        <message>
+            <source>%1 sources shown</source>
+            <translation>顯示 %1 個來源</translation>
+        </message>
+        <message>
+            <source>1 source shown</source>
+            <translation>顯示 1 個來源</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>全部</translation>
+        </message>
+        <message>
+            <source>Browse this source</source>
+            <translation>瀏覽此來源</translation>
+        </message>
+        <message>
+            <source>Built-in</source>
+            <translation>內建</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>漫畫</translation>
+        </message>
+        <message>
+            <source>Disable all</source>
+            <translation>全部關閉</translation>
+        </message>
+        <message>
+            <source>Enable all</source>
+            <translation>全部開啟</translation>
+        </message>
+        <message>
+            <source>Extensions</source>
+            <translation>擴充功能</translation>
+        </message>
+        <message>
+            <source>Install extensions from a repository to add their sources. Your own servers and files on this device are sources too.</source>
+            <translation>從儲存庫安裝擴充功能以新增其來源。此裝置上你自己的伺服器與檔案也是來源。</translation>
+        </message>
+        <message>
+            <source>No source matches these filters.</source>
+            <translation>沒有來源符合這些篩選條件。</translation>
+        </message>
+        <message>
+            <source>No sources yet</source>
+            <translation>還沒有來源</translation>
+        </message>
+        <message>
+            <source>Novels</source>
+            <translation>小說</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>關閉</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>開啟</translation>
+        </message>
+        <message>
+            <source>Open the site (browser check, sign in)</source>
+            <translation>開啟網站（瀏覽器驗證、登入）</translation>
+        </message>
+        <message>
+            <source>Pin: it comes first</source>
+            <translation>固定：排在最前</translation>
+        </message>
+        <message>
+            <source>Pinned</source>
+            <translation>已釘選</translation>
+        </message>
+        <message>
+            <source>Search sources, sites or languages</source>
+            <translation>搜尋來源、網站或語言</translation>
+        </message>
+        <message>
+            <source>Source settings</source>
+            <translation>來源設定</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>來源</translation>
+        </message>
+        <message>
+            <source>Unpin</source>
+            <translation>取消固定</translation>
+        </message>
+    </context>
 </TS>

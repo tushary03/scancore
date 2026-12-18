@@ -4398,6 +4398,10 @@
             <source>Errors</source>
             <translation>त्रुटियाँ</translation>
         </message>
+        <message>
+            <source>Sources</source>
+            <translation>स्रोत</translation>
+        </message>
     </context>
     <context>
         <name>FilterSheet</name>
@@ -4927,6 +4931,22 @@
         <message>
             <source>%1, %2</source>
             <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>All media</source>
+            <translation>सभी मीडिया</translation>
+        </message>
+        <message>
+            <source>Comics + Anime</source>
+            <translation>कॉमिक्स + एनीमे</translation>
+        </message>
+        <message>
+            <source>Focus</source>
+            <translation>फ़ोकस</translation>
+        </message>
+        <message>
+            <source>Focus on Home</source>
+            <translation>होम पर फ़ोकस</translation>
         </message>
     </context>
     <context>
@@ -11727,6 +11747,10 @@
             <source>Try again</source>
             <translation>फिर कोशिश करें</translation>
         </message>
+        <message>
+            <source>All sources</source>
+            <translation>सभी स्रोत</translation>
+        </message>
     </context>
     <context>
         <name>SourceSettingsDialog</name>
@@ -12120,6 +12144,14 @@
         <message>
             <source>Linked folder</source>
             <translation>लिंक किया गया फ़ोल्डर</translation>
+        </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>स्रोत प्रबंधित करें</translation>
+        </message>
+        <message>
+            <source>Switch each source on or off, pin the ones you use, see which are failing, and open their settings.</source>
+            <translation>हर स्रोत चालू या बंद करें, जो उपयोग करते हैं उन्हें पिन करें, देखें कौन विफल हो रहे हैं, और उनकी सेटिंग खोलें।</translation>
         </message>
     </context>
     <context>
@@ -14955,6 +14987,10 @@
             <source>Pick a source</source>
             <translation>एक स्रोत चुनें</translation>
         </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>स्रोत प्रबंधित करें</translation>
+        </message>
     </context>
     <context>
         <name>SourceResults</name>
@@ -14989,6 +15025,10 @@
         <message>
             <source>Pass the site&apos;s browser check</source>
             <translation>साइट की ब्राउज़र जाँच पास करें</translation>
+        </message>
+        <message>
+            <source>Still searching. Tap to open this source.</source>
+            <translation>अभी खोज रहे हैं। यह स्रोत खोलने के लिए टैप करें।</translation>
         </message>
     </context>
     <context>
@@ -15517,4 +15557,99 @@
         <translation>सभी सीज़न</translation>
     </message>
 </context>
+    <context>
+        <name>SourcesPage</name>
+        <message>
+            <source>%1 of %2 on</source>
+            <translation>%2 में से %1 चालू</translation>
+        </message>
+        <message>
+            <source>%1 sources shown</source>
+            <translation>%1 स्रोत दिखाए गए</translation>
+        </message>
+        <message>
+            <source>1 source shown</source>
+            <translation>1 स्रोत दिखाया गया</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>सभी</translation>
+        </message>
+        <message>
+            <source>Browse this source</source>
+            <translation>यह स्रोत ब्राउज़ करें</translation>
+        </message>
+        <message>
+            <source>Built-in</source>
+            <translation>बिल्ट-इन</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>कॉमिक्स</translation>
+        </message>
+        <message>
+            <source>Disable all</source>
+            <translation>सभी बंद करें</translation>
+        </message>
+        <message>
+            <source>Enable all</source>
+            <translation>सभी चालू करें</translation>
+        </message>
+        <message>
+            <source>Extensions</source>
+            <translation>एक्सटेंशन</translation>
+        </message>
+        <message>
+            <source>Install extensions from a repository to add their sources. Your own servers and files on this device are sources too.</source>
+            <translation>उनके स्रोत जोड़ने के लिए किसी रिपॉज़िटरी से एक्सटेंशन इंस्टॉल करें। इस डिवाइस पर आपके अपने सर्वर और फ़ाइलें भी स्रोत हैं।</translation>
+        </message>
+        <message>
+            <source>No source matches these filters.</source>
+            <translation>कोई स्रोत इन फ़िल्टरों से मेल नहीं खाता।</translation>
+        </message>
+        <message>
+            <source>No sources yet</source>
+            <translation>अभी कोई स्रोत नहीं</translation>
+        </message>
+        <message>
+            <source>Novels</source>
+            <translation>उपन्यास</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>बंद</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>चालू</translation>
+        </message>
+        <message>
+            <source>Open the site (browser check, sign in)</source>
+            <translation>साइट खोलें (ब्राउज़र जांच, साइन इन)</translation>
+        </message>
+        <message>
+            <source>Pin: it comes first</source>
+            <translation>पिन करें: यह सबसे पहले आएगा</translation>
+        </message>
+        <message>
+            <source>Pinned</source>
+            <translation>पिन किए गए</translation>
+        </message>
+        <message>
+            <source>Search sources, sites or languages</source>
+            <translation>स्रोत, साइट या भाषाएं खोजें</translation>
+        </message>
+        <message>
+            <source>Source settings</source>
+            <translation>स्रोत सेटिंग</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>स्रोत</translation>
+        </message>
+        <message>
+            <source>Unpin</source>
+            <translation>अनपिन करें</translation>
+        </message>
+    </context>
 </TS>

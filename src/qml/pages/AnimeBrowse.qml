@@ -248,10 +248,11 @@ Item {
                 }
             }
             StateView {
-                visible: page.useSources && !!page.sourceTask && !page.sourceTask.loading && !page.sourceTask.ok
                 width: parent.width
+                visible: page.useSources && !!page.sourceTask && (page.sourceTask.loading && !page.sourceFound || !page.sourceTask.loading && !page.sourceTask.ok) && page.sources.length > 0
                 height: visible ? 300 : 0
                 task: page.useSources ? page.sourceTask : null
+                loading: !!page.sourceTask && page.sourceTask.loading && !page.sourceFound
                 onRetry: page.run(true)
             }
             CoverGrid {

@@ -4406,6 +4406,10 @@
             <source>Errors</source>
             <translation>エラー</translation>
         </message>
+        <message>
+            <source>Sources</source>
+            <translation>ソース</translation>
+        </message>
     </context>
     <context>
         <name>FilterSheet</name>
@@ -4935,6 +4939,22 @@
         <message>
             <source>%1, %2</source>
             <translation>%1、%2</translation>
+        </message>
+        <message>
+            <source>All media</source>
+            <translation>すべてのメディア</translation>
+        </message>
+        <message>
+            <source>Comics + Anime</source>
+            <translation>コミック + アニメ</translation>
+        </message>
+        <message>
+            <source>Focus</source>
+            <translation>フォーカス</translation>
+        </message>
+        <message>
+            <source>Focus on Home</source>
+            <translation>ホームのフォーカス</translation>
         </message>
     </context>
     <context>
@@ -11742,6 +11762,10 @@
             <source>Try again</source>
             <translation>再試行</translation>
         </message>
+        <message>
+            <source>All sources</source>
+            <translation>すべてのソース</translation>
+        </message>
     </context>
     <context>
         <name>SourceSettingsDialog</name>
@@ -12135,6 +12159,14 @@
         <message>
             <source>Linked folder</source>
             <translation>関連付けたフォルダー</translation>
+        </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>ソースを管理</translation>
+        </message>
+        <message>
+            <source>Switch each source on or off, pin the ones you use, see which are failing, and open their settings.</source>
+            <translation>各ソースをオンまたはオフにし、使うものをピン留めし、失敗しているものを確認して設定を開きます。</translation>
         </message>
     </context>
     <context>
@@ -14963,6 +14995,10 @@
             <source>Pick a source</source>
             <translation>ソースを選んでください</translation>
         </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>ソースを管理</translation>
+        </message>
     </context>
     <context>
         <name>SourceResults</name>
@@ -14997,6 +15033,10 @@
         <message>
             <source>Pass the site&apos;s browser check</source>
             <translation>サイトのブラウザ確認を通過する</translation>
+        </message>
+        <message>
+            <source>Still searching. Tap to open this source.</source>
+            <translation>まだ検索中です。タップしてこのソースを開きます。</translation>
         </message>
     </context>
     <context>
@@ -15525,4 +15565,99 @@
         <translation>すべてのシーズン</translation>
     </message>
 </context>
+    <context>
+        <name>SourcesPage</name>
+        <message>
+            <source>%1 of %2 on</source>
+            <translation>%2 件中 %1 件オン</translation>
+        </message>
+        <message>
+            <source>%1 sources shown</source>
+            <translation>%1 件のソースを表示</translation>
+        </message>
+        <message>
+            <source>1 source shown</source>
+            <translation>1 件のソースを表示</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>すべて</translation>
+        </message>
+        <message>
+            <source>Browse this source</source>
+            <translation>このソースを見る</translation>
+        </message>
+        <message>
+            <source>Built-in</source>
+            <translation>内蔵</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>コミック</translation>
+        </message>
+        <message>
+            <source>Disable all</source>
+            <translation>すべてオフ</translation>
+        </message>
+        <message>
+            <source>Enable all</source>
+            <translation>すべてオン</translation>
+        </message>
+        <message>
+            <source>Extensions</source>
+            <translation>拡張機能</translation>
+        </message>
+        <message>
+            <source>Install extensions from a repository to add their sources. Your own servers and files on this device are sources too.</source>
+            <translation>リポジトリから拡張機能をインストールしてソースを追加します。このデバイス上の独自サーバーやファイルもソースです。</translation>
+        </message>
+        <message>
+            <source>No source matches these filters.</source>
+            <translation>このフィルターに一致するソースはありません。</translation>
+        </message>
+        <message>
+            <source>No sources yet</source>
+            <translation>ソースがまだありません</translation>
+        </message>
+        <message>
+            <source>Novels</source>
+            <translation>小説</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>オフ</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>オン</translation>
+        </message>
+        <message>
+            <source>Open the site (browser check, sign in)</source>
+            <translation>サイトを開く（ブラウザ確認、ログイン）</translation>
+        </message>
+        <message>
+            <source>Pin: it comes first</source>
+            <translation>固定：最初に表示</translation>
+        </message>
+        <message>
+            <source>Pinned</source>
+            <translation>ピン留め</translation>
+        </message>
+        <message>
+            <source>Search sources, sites or languages</source>
+            <translation>ソース、サイト、言語を検索</translation>
+        </message>
+        <message>
+            <source>Source settings</source>
+            <translation>ソースの設定</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>ソース</translation>
+        </message>
+        <message>
+            <source>Unpin</source>
+            <translation>固定解除</translation>
+        </message>
+    </context>
 </TS>

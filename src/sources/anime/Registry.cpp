@@ -1,6 +1,7 @@
 #include "Registry.h"
 
 #include "extensions/Host.h"
+#include "extensions/Manager.h"
 #include "sources/servers/Servers.h"
 
 #include <QReadWriteLock>
@@ -21,8 +22,11 @@ void Registry::rebuild() {
     // The reader's own Jellyfin servers.
     servers::registerImages();
     for (const auto &server : servers::load())
-        if (auto source = servers::createAnimeSource(server))
-            sources.append(std::shared_ptr<ext::AnimeSource>(std::move(source)));
+        if (auto source = servers::createAnimeSource(server)) {
+            auto shared = std::shared_ptr<ext::AnimeSource>(std::move(source));
+            shared->setEnabled(ext::Manager::sourceEnabled(shared->key(), true));
+            sources.append(shared);
+        }
     QWriteLocker lock(&g_lock);
     g_sources = sources;
 }

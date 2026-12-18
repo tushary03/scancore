@@ -2,6 +2,7 @@
 #include "sources/servers/Servers.h"
 
 #include "extensions/ExtensionSource.h"
+#include "extensions/Manager.h"
 #include "extensions/Host.h"
 #include "sources/Manifest.h"
 #include "sources/local/LocalSources.h"
@@ -24,14 +25,18 @@ void Registry::rebuild() {
     // The reader's own servers (Komga, Kavita, Suwayomi).
     servers::registerImages();
     for (const auto &server : servers::load())
-        if (auto source = servers::createSource(server))
-            sources.append(std::shared_ptr<Source>(std::move(source)));
+        if (auto source = servers::createSource(server)) {
+            auto shared = std::shared_ptr<Source>(std::move(source));
+            shared->setEnabled(ext::Manager::sourceEnabled(shared->key(), true));
+            sources.append(shared);
+        }
     // Files on this device: opens any file, and lists the chosen folders.
     SourceConfig local;
     local.key = QStringLiteral("local");
     local.label = QStringLiteral("On this device");
     local.engine = QStringLiteral("local");
     local.base = QStringLiteral("file://");
+    local.enabled = ext::Manager::sourceEnabled(local.key, true);
     sources.append(std::shared_ptr<Source>(local::createComicSource(local)));
     QWriteLocker lock(&g_lock);
     g_sources = sources;

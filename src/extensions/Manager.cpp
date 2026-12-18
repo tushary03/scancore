@@ -1351,12 +1351,26 @@ QList<SourceEntry> Manager::sources(std::optional<Kind> kind) {
     }, false);
 }
 
+bool Manager::sourceEnabled(const QString &key, bool fallback) {
+    return reading([&](const State &s) { return s.enabled.value(key, fallback); }, false);
+}
+
 void Manager::setSourceEnabled(const QString &key, bool enabled) {
-    Database::exec(QStringLiteral("INSERT INTO ext_sources(key, enabled) VALUES(?, ?) "
-                                  "ON CONFLICT(key) DO UPDATE SET enabled = excluded.enabled"),
-                   {key, enabled});
+    setSourcesEnabled({key}, enabled);
+}
+
+void Manager::setSourcesEnabled(const QStringList &keys, bool enabled) {
+    if (keys.isEmpty())
+        return;
+    Database::transaction([&] {
+        for (const auto &key : keys)
+            Database::exec(QStringLiteral("INSERT INTO ext_sources(key, enabled) VALUES(?, ?) "
+                                          "ON CONFLICT(key) DO UPDATE SET enabled = excluded.enabled"),
+                           {key, enabled});
+    });
     writing([&](State &s) {
-        s.enabled.insert(key, enabled);
+        for (const auto &key : keys)
+            s.enabled.insert(key, enabled);
         return 0;
     });
     changed();

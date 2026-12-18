@@ -38,6 +38,7 @@
 #include <QLocale>
 #include <QMutex>
 #include <QRegularExpression>
+#include <QSet>
 
 namespace sc {
 
@@ -792,7 +793,64 @@ Task *Extensions::updateAll() {
     });
 }
 
+QVariantList Extensions::sourceRows(const QString &media) const {
+    const auto pinnedList = pinnedKeys();
+    const QSet<QString> pinned(pinnedList.begin(), pinnedList.end());
+    QHash<QString, QString> packageNames;
+    for (const auto &installed : ext::Manager::installed()) {
+        const auto kind = ext::kindName(installed.package.kind);
+        for (const auto &source : installed.package.sources)
+            packageNames.insert(kind + QLatin1Char(':') + source.id, installed.package.name);
+    }
+    QVariantList out;
+    const auto add = [&](const QString &kind, const QString &key, const QString &label, bool enabled, const QString &blocked,
+                         const QString &base, const QString &lang, bool nsfw, bool canBrowse, bool browseLatest,
+                         bool searchable, bool extension, const QStringList &mediaTypes = {}) {
+        if (!media.isEmpty() && media != kind)
+            return;
+        out.append(QVariantMap{{"key", key},
+                               {"label", label},
+                               {"media", kind},
+                               {"enabled", enabled},
+                               {"blocked", blocked},
+                               {"error", ext::Manager::sourceError(key)},
+                               {"base", base},
+                               {"language", lang},
+                               {"languageName", languageName(lang)},
+                               {"nsfw", nsfw},
+                               {"pinned", pinned.contains(key)},
+                               {"canBrowse", canBrowse},
+                               {"browseLatest", browseLatest},
+                               {"searchable", searchable},
+                               {"extension", extension},
+                               {"package", packageNames.value(key)},
+                               {"mediaTypes", mediaTypes}});
+    };
+    for (const auto &source : comics::Registry::all())
+        add(QStringLiteral("comic"), source->key(), source->label(), source->enabled(),
+            source->config().disabledReason, source->config().base, source->language(), source->config().nsfw,
+            source->canBrowse(), source->hasLatestListing(), true, source->isExtension());
+    for (const auto &source : novels::Registry::all())
+        add(QStringLiteral("novel"), source->key(), source->label(), source->config().enabled,
+            source->config().disabledReason, source->config().base, source->config().language, false,
+            source->canBrowse(), source->hasLatestListing(), source->config().searchable,
+            source->key().contains(QLatin1Char(':')));
+    for (const auto &source : anime::Registry::all())
+        add(QStringLiteral("anime"), source->key(), source->label(), source->enabled(), source->blocked(),
+            source->baseUrl(), source->config().language, source->nsfw(), true, true, true,
+            !source->isServer(), source->mediaTypes());
+    return out;
+}
+
 void Extensions::setSourceEnabled(const QString &key, bool enabled) { ext::Manager::setSourceEnabled(key, enabled); }
+
+void Extensions::setSourcesEnabled(const QStringList &keys, bool enabled) {
+    QStringList unique;
+    for (const auto &key : keys)
+        if (!unique.contains(key))
+            unique.append(key);
+    ext::Manager::setSourcesEnabled(unique, enabled);
+}
 
 void Extensions::setPinned(const QString &key, bool pinned) {
     auto keys = pinnedKeys();

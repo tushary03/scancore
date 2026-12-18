@@ -4406,6 +4406,10 @@
             <source>Errors</source>
             <translation>Fehler</translation>
         </message>
+        <message>
+            <source>Sources</source>
+            <translation>Quellen</translation>
+        </message>
     </context>
     <context>
         <name>FilterSheet</name>
@@ -4935,6 +4939,22 @@
         <message>
             <source>%1, %2</source>
             <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>All media</source>
+            <translation>Alle Medien</translation>
+        </message>
+        <message>
+            <source>Comics + Anime</source>
+            <translation>Comics + Anime</translation>
+        </message>
+        <message>
+            <source>Focus</source>
+            <translation>Fokus</translation>
+        </message>
+        <message>
+            <source>Focus on Home</source>
+            <translation>Fokus auf Start</translation>
         </message>
     </context>
     <context>
@@ -11742,6 +11762,10 @@
             <source>Try again</source>
             <translation>Erneut versuchen</translation>
         </message>
+        <message>
+            <source>All sources</source>
+            <translation>Alle Quellen</translation>
+        </message>
     </context>
     <context>
         <name>SourceSettingsDialog</name>
@@ -12135,6 +12159,14 @@
         <message>
             <source>Linked folder</source>
             <translation>Verknüpfter Ordner</translation>
+        </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>Quellen verwalten</translation>
+        </message>
+        <message>
+            <source>Switch each source on or off, pin the ones you use, see which are failing, and open their settings.</source>
+            <translation>Schalte jede Quelle ein oder aus, hefte deine Favoriten an, sieh, welche fehlschlagen, und öffne ihre Einstellungen.</translation>
         </message>
     </context>
     <context>
@@ -14963,6 +14995,10 @@
             <source>Pick a source</source>
             <translation>Wähle eine Quelle</translation>
         </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>Quellen verwalten</translation>
+        </message>
     </context>
     <context>
         <name>SourceResults</name>
@@ -14997,6 +15033,10 @@
         <message>
             <source>Pass the site&apos;s browser check</source>
             <translation>Die Browser-Prüfung der Seite bestehen</translation>
+        </message>
+        <message>
+            <source>Still searching. Tap to open this source.</source>
+            <translation>Suche läuft noch. Tippen, um diese Quelle zu öffnen.</translation>
         </message>
     </context>
     <context>
@@ -15525,4 +15565,99 @@
         <translation>Alle Staffeln</translation>
     </message>
 </context>
+    <context>
+        <name>SourcesPage</name>
+        <message>
+            <source>%1 of %2 on</source>
+            <translation>%1 von %2 aktiv</translation>
+        </message>
+        <message>
+            <source>%1 sources shown</source>
+            <translation>%1 Quellen angezeigt</translation>
+        </message>
+        <message>
+            <source>1 source shown</source>
+            <translation>1 Quelle angezeigt</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Alle</translation>
+        </message>
+        <message>
+            <source>Browse this source</source>
+            <translation>Diese Quelle durchstöbern</translation>
+        </message>
+        <message>
+            <source>Built-in</source>
+            <translation>Eingebaut</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Comics</translation>
+        </message>
+        <message>
+            <source>Disable all</source>
+            <translation>Alle deaktivieren</translation>
+        </message>
+        <message>
+            <source>Enable all</source>
+            <translation>Alle aktivieren</translation>
+        </message>
+        <message>
+            <source>Extensions</source>
+            <translation>Erweiterungen</translation>
+        </message>
+        <message>
+            <source>Install extensions from a repository to add their sources. Your own servers and files on this device are sources too.</source>
+            <translation>Installiere Erweiterungen aus einem Repository, um ihre Quellen hinzuzufügen. Deine eigenen Server und Dateien auf diesem Gerät sind ebenfalls Quellen.</translation>
+        </message>
+        <message>
+            <source>No source matches these filters.</source>
+            <translation>Keine Quelle passt zu diesen Filtern.</translation>
+        </message>
+        <message>
+            <source>No sources yet</source>
+            <translation>Noch keine Quellen</translation>
+        </message>
+        <message>
+            <source>Novels</source>
+            <translation>Romane</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Aus</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Ein</translation>
+        </message>
+        <message>
+            <source>Open the site (browser check, sign in)</source>
+            <translation>Website öffnen (Browserprüfung, Anmeldung)</translation>
+        </message>
+        <message>
+            <source>Pin: it comes first</source>
+            <translation>Anheften: kommt zuerst</translation>
+        </message>
+        <message>
+            <source>Pinned</source>
+            <translation>Angeheftet</translation>
+        </message>
+        <message>
+            <source>Search sources, sites or languages</source>
+            <translation>Quellen, Websites oder Sprachen suchen</translation>
+        </message>
+        <message>
+            <source>Source settings</source>
+            <translation>Quelleneinstellungen</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>Quellen</translation>
+        </message>
+        <message>
+            <source>Unpin</source>
+            <translation>Lösen</translation>
+        </message>
+    </context>
 </TS>

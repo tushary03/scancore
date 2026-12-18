@@ -134,6 +134,11 @@ Item {
                         tip: qsTr("Open site")
                         onClicked: App.openUrl(page.info.base)
                     }
+                    IconButton {
+                        iconName: "list-checks"
+                        tip: qsTr("All sources")
+                        onClicked: Router.openSources()
+                    }
                 }
             }
 

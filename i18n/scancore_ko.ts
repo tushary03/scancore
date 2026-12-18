@@ -4406,6 +4406,10 @@
             <source>Errors</source>
             <translation>오류</translation>
         </message>
+        <message>
+            <source>Sources</source>
+            <translation>소스</translation>
+        </message>
     </context>
     <context>
         <name>FilterSheet</name>
@@ -4935,6 +4939,22 @@
         <message>
             <source>%1, %2</source>
             <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>All media</source>
+            <translation>모든 미디어</translation>
+        </message>
+        <message>
+            <source>Comics + Anime</source>
+            <translation>만화 + 애니메이션</translation>
+        </message>
+        <message>
+            <source>Focus</source>
+            <translation>포커스</translation>
+        </message>
+        <message>
+            <source>Focus on Home</source>
+            <translation>홈 포커스</translation>
         </message>
     </context>
     <context>
@@ -11742,6 +11762,10 @@
             <source>Try again</source>
             <translation>다시 시도</translation>
         </message>
+        <message>
+            <source>All sources</source>
+            <translation>모든 소스</translation>
+        </message>
     </context>
     <context>
         <name>SourceSettingsDialog</name>
@@ -12135,6 +12159,14 @@
         <message>
             <source>Linked folder</source>
             <translation>연결된 폴더</translation>
+        </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>소스 관리</translation>
+        </message>
+        <message>
+            <source>Switch each source on or off, pin the ones you use, see which are failing, and open their settings.</source>
+            <translation>각 소스를 켜거나 끄고, 사용하는 소스를 고정하고, 실패한 소스를 확인하며 설정을 엽니다.</translation>
         </message>
     </context>
     <context>
@@ -14963,6 +14995,10 @@
             <source>Pick a source</source>
             <translation>소스를 선택하세요</translation>
         </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>소스 관리</translation>
+        </message>
     </context>
     <context>
         <name>SourceResults</name>
@@ -14997,6 +15033,10 @@
         <message>
             <source>Pass the site&apos;s browser check</source>
             <translation>사이트의 브라우저 확인 통과하기</translation>
+        </message>
+        <message>
+            <source>Still searching. Tap to open this source.</source>
+            <translation>아직 검색 중입니다. 탭하여 이 소스를 엽니다.</translation>
         </message>
     </context>
     <context>
@@ -15525,4 +15565,99 @@
         <translation>모든 시즌</translation>
     </message>
 </context>
+    <context>
+        <name>SourcesPage</name>
+        <message>
+            <source>%1 of %2 on</source>
+            <translation>%2개 중 %1개 켬</translation>
+        </message>
+        <message>
+            <source>%1 sources shown</source>
+            <translation>소스 %1개 표시</translation>
+        </message>
+        <message>
+            <source>1 source shown</source>
+            <translation>소스 1개 표시</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>전체</translation>
+        </message>
+        <message>
+            <source>Browse this source</source>
+            <translation>이 소스 둘러보기</translation>
+        </message>
+        <message>
+            <source>Built-in</source>
+            <translation>내장</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>만화</translation>
+        </message>
+        <message>
+            <source>Disable all</source>
+            <translation>모두 끄기</translation>
+        </message>
+        <message>
+            <source>Enable all</source>
+            <translation>모두 켜기</translation>
+        </message>
+        <message>
+            <source>Extensions</source>
+            <translation>확장 프로그램</translation>
+        </message>
+        <message>
+            <source>Install extensions from a repository to add their sources. Your own servers and files on this device are sources too.</source>
+            <translation>저장소에서 확장 프로그램을 설치해 소스를 추가하세요. 이 기기의 내 서버와 파일도 소스입니다.</translation>
+        </message>
+        <message>
+            <source>No source matches these filters.</source>
+            <translation>이 필터와 일치하는 소스가 없습니다.</translation>
+        </message>
+        <message>
+            <source>No sources yet</source>
+            <translation>아직 소스가 없습니다</translation>
+        </message>
+        <message>
+            <source>Novels</source>
+            <translation>소설</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>끔</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>켬</translation>
+        </message>
+        <message>
+            <source>Open the site (browser check, sign in)</source>
+            <translation>사이트 열기 (브라우저 확인, 로그인)</translation>
+        </message>
+        <message>
+            <source>Pin: it comes first</source>
+            <translation>고정: 맨 앞에 표시</translation>
+        </message>
+        <message>
+            <source>Pinned</source>
+            <translation>고정됨</translation>
+        </message>
+        <message>
+            <source>Search sources, sites or languages</source>
+            <translation>소스, 사이트 또는 언어 검색</translation>
+        </message>
+        <message>
+            <source>Source settings</source>
+            <translation>소스 설정</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>소스</translation>
+        </message>
+        <message>
+            <source>Unpin</source>
+            <translation>고정 해제</translation>
+        </message>
+    </context>
 </TS>

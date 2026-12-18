@@ -67,6 +67,7 @@ public:
     QString label() const { return m_entry.name; }
     QString baseUrl() const { return m_entry.baseUrl; }
     bool enabled() const { return m_entry.enabled && m_entry.blocked.isEmpty(); }
+    void setEnabled(bool on) { m_entry.enabled = on; }
     bool nsfw() const { return m_entry.nsfw; }
     // Why it cannot run (untrusted, lib version); empty when it can.
     QString blocked() const { return m_entry.blocked; }

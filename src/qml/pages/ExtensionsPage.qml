@@ -191,6 +191,7 @@ Item {
                     iconName: "share-2"; filled: true; tip: qsTr("Share this setup")
                     onClicked: page.shareSetup()
                 }
+                IconButton { iconName: "globe"; filled: true; tip: qsTr("Sources"); onClicked: Router.openSources() }
                 IconButton { iconName: "gauge"; filled: true; tip: qsTr("Diagnostics"); onClicked: Router.openExtensionsDiagnostics() }
             }
 

@@ -74,6 +74,7 @@ public:
     virtual ~Source() = default;
 
     const SourceConfig &config() const { return m_config; }
+    void setEnabled(bool on) { m_config.enabled = on; }
     QString key() const { return m_config.key; }
     QString label() const { return m_config.label; }
     virtual bool owns(const QUrl &url) const;

@@ -484,7 +484,7 @@ Item {
                     Text {
                         anchors.right: parent.right
                         anchors.rightMargin: Theme.gutter
-                        readonly property var failed: page.found ? page.found.providers.filter(p => !p.ok && !p.pending) : []
+                        readonly property var failed: ((page.found && page.found.providers) || []).filter(p => !p.ok && !p.pending)
                         visible: failed.length > 0
                         text: (failed.length === 1 ? qsTr("%1 is unavailable") : qsTr("%1 are unavailable")).arg(failed.map(p => p.label).join(", "))
                         color: Theme.warning
@@ -523,7 +523,7 @@ Item {
                     width: parent.width - 2 * Theme.gutter
                     spacing: 8
                     Repeater {
-                        model: page.found ? page.found.providers.filter(p => p.verifyUrl) : []
+                        model: ((page.found && page.found.providers) || []).filter(p => p.verifyUrl)
                         ScButton {
                             required property var modelData
                             compact: true
@@ -561,6 +561,12 @@ Item {
                 StateView {
                     width: parent.width
                     task: page.browsingSource ? page.browseTask : page.searchTask
+                    // While several sources answer, the rows and the pending
+                    // chips above are the progress; no spinner over them.
+                    loading: {
+                        const t = page.browsingSource ? page.browseTask : page.searchTask
+                        return !!t && t.loading && !(page.multiResults && t.partial)
+                    }
                     empty: (page.browsingSource ? page.browseTask && page.browseTask.ok : page.searchTask && page.searchTask.ok) && !!page.found && page.found.comics.length === 0
                     emptyTitle: page.browsingLocal ? qsTr("No comics on this device yet") : qsTr("No comics found")
                     emptyText: page.browsingLocal

@@ -4406,6 +4406,10 @@
             <source>Errors</source>
             <translation>Galat</translation>
         </message>
+        <message>
+            <source>Sources</source>
+            <translation>Sumber</translation>
+        </message>
     </context>
     <context>
         <name>FilterSheet</name>
@@ -4935,6 +4939,22 @@
         <message>
             <source>%1, %2</source>
             <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>All media</source>
+            <translation>Semua media</translation>
+        </message>
+        <message>
+            <source>Comics + Anime</source>
+            <translation>Komik + Anime</translation>
+        </message>
+        <message>
+            <source>Focus</source>
+            <translation>Fokus</translation>
+        </message>
+        <message>
+            <source>Focus on Home</source>
+            <translation>Fokus di Beranda</translation>
         </message>
     </context>
     <context>
@@ -11742,6 +11762,10 @@
             <source>Try again</source>
             <translation>Coba lagi</translation>
         </message>
+        <message>
+            <source>All sources</source>
+            <translation>Semua sumber</translation>
+        </message>
     </context>
     <context>
         <name>SourceSettingsDialog</name>
@@ -12135,6 +12159,14 @@
         <message>
             <source>Linked folder</source>
             <translation>Folder tertaut</translation>
+        </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>Kelola sumber</translation>
+        </message>
+        <message>
+            <source>Switch each source on or off, pin the ones you use, see which are failing, and open their settings.</source>
+            <translation>Aktifkan atau nonaktifkan tiap sumber, sematkan yang Anda pakai, lihat mana yang gagal, dan buka pengaturannya.</translation>
         </message>
     </context>
     <context>
@@ -14963,6 +14995,10 @@
             <source>Pick a source</source>
             <translation>Pilih sumber</translation>
         </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>Kelola sumber</translation>
+        </message>
     </context>
     <context>
         <name>SourceResults</name>
@@ -14997,6 +15033,10 @@
         <message>
             <source>Pass the site&apos;s browser check</source>
             <translation>Lewati pemeriksaan browser situs</translation>
+        </message>
+        <message>
+            <source>Still searching. Tap to open this source.</source>
+            <translation>Masih mencari. Ketuk untuk membuka sumber ini.</translation>
         </message>
     </context>
     <context>
@@ -15525,4 +15565,99 @@
         <translation>Semua musim</translation>
     </message>
 </context>
+    <context>
+        <name>SourcesPage</name>
+        <message>
+            <source>%1 of %2 on</source>
+            <translation>%1 dari %2 aktif</translation>
+        </message>
+        <message>
+            <source>%1 sources shown</source>
+            <translation>%1 sumber ditampilkan</translation>
+        </message>
+        <message>
+            <source>1 source shown</source>
+            <translation>1 sumber ditampilkan</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Semua</translation>
+        </message>
+        <message>
+            <source>Browse this source</source>
+            <translation>Jelajahi sumber ini</translation>
+        </message>
+        <message>
+            <source>Built-in</source>
+            <translation>Bawaan</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Komik</translation>
+        </message>
+        <message>
+            <source>Disable all</source>
+            <translation>Nonaktifkan semua</translation>
+        </message>
+        <message>
+            <source>Enable all</source>
+            <translation>Aktifkan semua</translation>
+        </message>
+        <message>
+            <source>Extensions</source>
+            <translation>Ekstensi</translation>
+        </message>
+        <message>
+            <source>Install extensions from a repository to add their sources. Your own servers and files on this device are sources too.</source>
+            <translation>Pasang ekstensi dari repositori untuk menambahkan sumbernya. Server dan file Anda sendiri di perangkat ini juga merupakan sumber.</translation>
+        </message>
+        <message>
+            <source>No source matches these filters.</source>
+            <translation>Tidak ada sumber yang cocok dengan filter ini.</translation>
+        </message>
+        <message>
+            <source>No sources yet</source>
+            <translation>Belum ada sumber</translation>
+        </message>
+        <message>
+            <source>Novels</source>
+            <translation>Novel</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Mati</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Aktif</translation>
+        </message>
+        <message>
+            <source>Open the site (browser check, sign in)</source>
+            <translation>Buka situs (pemeriksaan browser, masuk)</translation>
+        </message>
+        <message>
+            <source>Pin: it comes first</source>
+            <translation>Sematkan: tampil paling awal</translation>
+        </message>
+        <message>
+            <source>Pinned</source>
+            <translation>Disematkan</translation>
+        </message>
+        <message>
+            <source>Search sources, sites or languages</source>
+            <translation>Cari sumber, situs, atau bahasa</translation>
+        </message>
+        <message>
+            <source>Source settings</source>
+            <translation>Pengaturan sumber</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>Sumber</translation>
+        </message>
+        <message>
+            <source>Unpin</source>
+            <translation>Lepas sematan</translation>
+        </message>
+    </context>
 </TS>

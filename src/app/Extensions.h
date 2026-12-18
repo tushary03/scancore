@@ -149,7 +149,15 @@ public:
     Q_INVOKABLE QString setupLink() const;
     Q_INVOKABLE QVariantMap readSetupLink(const QString &text) const;
 
+    // Every source SCANCORE has (comics, novels, shows; built-in sites and
+    // extensions alike), for the Sources page: [{key, label, media,
+    // enabled, blocked, error, base, language, languageName, nsfw, pinned,
+    // canBrowse, browseLatest, searchable, extension, package, mediaTypes}].
+    Q_INVOKABLE QVariantList sourceRows(const QString &media = QString()) const;
     Q_INVOKABLE void setSourceEnabled(const QString &key, bool enabled);
+    // Switches several on or off as one action (an extension's sources, or
+    // everything in a group).
+    Q_INVOKABLE void setSourcesEnabled(const QStringList &keys, bool enabled);
     // Pinned sources come first wherever sources are listed (App::
     // pinnedFirst); an extension's pin is all of its sources'.
     Q_INVOKABLE void setPinned(const QString &key, bool pinned);

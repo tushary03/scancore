@@ -4406,6 +4406,10 @@
             <source>Errors</source>
             <translation>Lỗi</translation>
         </message>
+        <message>
+            <source>Sources</source>
+            <translation>Nguồn</translation>
+        </message>
     </context>
     <context>
         <name>FilterSheet</name>
@@ -4935,6 +4939,22 @@
         <message>
             <source>%1, %2</source>
             <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>All media</source>
+            <translation>Tất cả loại nội dung</translation>
+        </message>
+        <message>
+            <source>Comics + Anime</source>
+            <translation>Truyện tranh + Anime</translation>
+        </message>
+        <message>
+            <source>Focus</source>
+            <translation>Tập trung</translation>
+        </message>
+        <message>
+            <source>Focus on Home</source>
+            <translation>Tập trung ở Trang chủ</translation>
         </message>
     </context>
     <context>
@@ -11742,6 +11762,10 @@
             <source>Try again</source>
             <translation>Thử lại</translation>
         </message>
+        <message>
+            <source>All sources</source>
+            <translation>Tất cả nguồn</translation>
+        </message>
     </context>
     <context>
         <name>SourceSettingsDialog</name>
@@ -12135,6 +12159,14 @@
         <message>
             <source>Linked folder</source>
             <translation>Thư mục đã liên kết</translation>
+        </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>Quản lý nguồn</translation>
+        </message>
+        <message>
+            <source>Switch each source on or off, pin the ones you use, see which are failing, and open their settings.</source>
+            <translation>Bật hoặc tắt từng nguồn, ghim những nguồn bạn dùng, xem nguồn nào đang lỗi và mở cài đặt của chúng.</translation>
         </message>
     </context>
     <context>
@@ -14963,6 +14995,10 @@
             <source>Pick a source</source>
             <translation>Chọn một nguồn</translation>
         </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>Quản lý nguồn</translation>
+        </message>
     </context>
     <context>
         <name>SourceResults</name>
@@ -14997,6 +15033,10 @@
         <message>
             <source>Pass the site&apos;s browser check</source>
             <translation>Vượt qua kiểm tra trình duyệt của trang</translation>
+        </message>
+        <message>
+            <source>Still searching. Tap to open this source.</source>
+            <translation>Đang tìm kiếm. Chạm để mở nguồn này.</translation>
         </message>
     </context>
     <context>
@@ -15525,4 +15565,99 @@
         <translation>Tất cả các mùa</translation>
     </message>
 </context>
+    <context>
+        <name>SourcesPage</name>
+        <message>
+            <source>%1 of %2 on</source>
+            <translation>%1 trên %2 đang bật</translation>
+        </message>
+        <message>
+            <source>%1 sources shown</source>
+            <translation>Hiển thị %1 nguồn</translation>
+        </message>
+        <message>
+            <source>1 source shown</source>
+            <translation>Hiển thị 1 nguồn</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Tất cả</translation>
+        </message>
+        <message>
+            <source>Browse this source</source>
+            <translation>Duyệt nguồn này</translation>
+        </message>
+        <message>
+            <source>Built-in</source>
+            <translation>Có sẵn</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Truyện tranh</translation>
+        </message>
+        <message>
+            <source>Disable all</source>
+            <translation>Tắt tất cả</translation>
+        </message>
+        <message>
+            <source>Enable all</source>
+            <translation>Bật tất cả</translation>
+        </message>
+        <message>
+            <source>Extensions</source>
+            <translation>Tiện ích</translation>
+        </message>
+        <message>
+            <source>Install extensions from a repository to add their sources. Your own servers and files on this device are sources too.</source>
+            <translation>Cài tiện ích từ kho để thêm nguồn của chúng. Máy chủ và tệp của riêng bạn trên thiết bị này cũng là nguồn.</translation>
+        </message>
+        <message>
+            <source>No source matches these filters.</source>
+            <translation>Không có nguồn nào khớp với các bộ lọc này.</translation>
+        </message>
+        <message>
+            <source>No sources yet</source>
+            <translation>Chưa có nguồn nào</translation>
+        </message>
+        <message>
+            <source>Novels</source>
+            <translation>Tiểu thuyết</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Tắt</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Bật</translation>
+        </message>
+        <message>
+            <source>Open the site (browser check, sign in)</source>
+            <translation>Mở trang (kiểm tra trình duyệt, đăng nhập)</translation>
+        </message>
+        <message>
+            <source>Pin: it comes first</source>
+            <translation>Ghim: hiện lên đầu</translation>
+        </message>
+        <message>
+            <source>Pinned</source>
+            <translation>Đã ghim</translation>
+        </message>
+        <message>
+            <source>Search sources, sites or languages</source>
+            <translation>Tìm nguồn, trang web hoặc ngôn ngữ</translation>
+        </message>
+        <message>
+            <source>Source settings</source>
+            <translation>Cài đặt nguồn</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>Nguồn</translation>
+        </message>
+        <message>
+            <source>Unpin</source>
+            <translation>Bỏ ghim</translation>
+        </message>
+    </context>
 </TS>

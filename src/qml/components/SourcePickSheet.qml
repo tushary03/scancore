@@ -141,6 +141,14 @@ Dialog {
                     iconName: "pin"
                     onClicked: sheet.ticked = sheet.sources.filter(s => s.pinned).map(s => s.key)
                 }
+                Chip {
+                    text: qsTr("Manage sources")
+                    iconName: "settings"
+                    onClicked: {
+                        sheet.close()
+                        Router.openSources()
+                    }
+                }
             }
         }
 

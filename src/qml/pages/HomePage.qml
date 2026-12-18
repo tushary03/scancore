@@ -53,6 +53,25 @@ Item {
         Component.onDestruction: if (task?.loading) task.cancel()
     }
     readonly property bool mature: App.settings.showNsfwSources === true
+    // What Home focuses on (Settings, or the picker at the top of the page):
+    // "all" (the default), "comics" (comics only) or "comicsAnime" (comics
+    // and shows, no novels). Only Home is filtered; the tabs keep everything
+    // switched on in Settings → Interface.
+    readonly property string homeFocus: {
+        const f = App.settings.homeFocus
+        return f === "comics" || f === "comicsAnime" ? f : "all"
+    }
+    function focusesMedia(media) {
+        if (page.homeFocus === "all") return true
+        if (media === "comic") return true
+        if (media === "anime") return page.homeFocus === "comicsAnime"
+        return false
+    }
+    readonly property var focusOptions: [
+        { value: "all", label: qsTr("All media") },
+        { value: "comics", label: qsTr("Comics") },
+        { value: "comicsAnime", label: qsTr("Comics + Anime") }
+    ]
     function feed(key) {
         App.dependOn(PageLayout.revision)
         return PageLayout.look("home", key).feed || "auto"
@@ -64,27 +83,27 @@ Item {
         id: latest
         sectionKey: "comics"
         requestKey: (App.settings.catalogComic || "comick") + page.mature
-        allowed: page.wantsCatalogue(sectionKey) && App.settings.catalogComic !== "none"
+        allowed: page.focusesMedia("comic") && page.wantsCatalogue(sectionKey) && App.settings.catalogComic !== "none"
         fetch: force => Comics.catalogFeeds(page.mature, force)
     }
     HomeRequest {
         id: trending
         sectionKey: "anime"
         requestKey: App.settings.catalogAnime || "anilist"
-        allowed: page.wantsCatalogue(sectionKey) && requestKey !== "none"
+        allowed: page.focusesMedia("anime") && page.wantsCatalogue(sectionKey) && requestKey !== "none"
         fetch: force => Anime.trending(force)
     }
     HomeRequest {
         id: novels
         sectionKey: "novels"
         requestKey: (App.settings.catalogNovel || "anilist") + page.mature
-        allowed: page.wantsCatalogue(sectionKey) && App.settings.catalogNovel !== "none"
+        allowed: page.focusesMedia("novel") && page.wantsCatalogue(sectionKey) && App.settings.catalogNovel !== "none"
         fetch: force => Novels.catalogFeeds(page.mature, force)
     }
     HomeRequest {
         id: wtr
         sectionKey: "wtr"
-        allowed: Router.sectionShown("novels")
+        allowed: page.focusesMedia("novel") && Router.sectionShown("novels")
         fetch: force => Novels.browse("wtr-lab", "popular", 1, "", [], force)
     }
     component Discovery: PageSection {
@@ -100,7 +119,7 @@ Item {
         feedOptions: [{value: "auto", label: qsTr("Discover")}]
             .concat(choices.map(s => ({value: s.key, label: Router.shelfTitle(s.key)})))
             .concat([{value: "library", label: qsTr("My library")}])
-        shown: Router.sectionShown(key) && body.hasContent
+        shown: page.focusesMedia(discovery.media) && Router.sectionShown(key) && body.hasContent
         Shelf {
             title: discovery.label
             subtitle: discovery.saved && discovery.localItems.length ? qsTr("My library")
@@ -153,6 +172,10 @@ Item {
     property var history: []
     property var library: []
     readonly property var updates: library.filter(e => e.newUnits > 0)
+    // Home's own view of them, filtered by the focus picked at the top.
+    readonly property var focusedHistory: history.filter(it => page.focusesMedia(it.media))
+    readonly property var focusedUpdates: updates.filter(e => page.focusesMedia(e.media))
+    readonly property var focusedStory: Story.cards.filter(c => page.focusesMedia(c.media))
     Connections {
         target: page.historyTask
         function onFinished() { page.history = Router.keepTask(page.history, page.historyTask) }
@@ -237,17 +260,40 @@ Item {
             topPadding: page.inlineEdit ? page.greetingSpace : 0
             spacing: Theme.sectionGap
 
-            // Edit page, at the top right whatever comes first.
+            // Home focus and Edit page, at the top right whatever comes first
+            // (away from where the reader taps through the page).
             Item {
                 width: parent.width
-                // Glass: the hero's orb has it.
-                visible: !Theme.glass && !page.inlineEdit
-                height: visible ? editButton.height : 0
+                height: focusSelect.height + 8
+                Select {
+                    id: focusSelect
+                    anchors.right: parent.right
+                    anchors.rightMargin: editButton.visible ? editButton.width + Theme.gutter + 4 : Theme.gutter
+                    anchors.verticalCenter: parent.verticalCenter
+                    width: Theme.compact ? 154 : 176
+                    implicitWidth: width
+                    title: qsTr("Focus on Home")
+                    Accessible.name: qsTr("Focus on Home")
+                    model: page.focusOptions
+                    value: page.homeFocus
+                    onPicked: (v) => App.setSetting("homeFocus", v)
+                }
+                Text {
+                    anchors.right: focusSelect.left
+                    anchors.rightMargin: 8
+                    anchors.verticalCenter: parent.verticalCenter
+                    text: Theme.compact ? qsTr("Focus") : qsTr("Focus on Home")
+                    color: Theme.textMuted
+                    font.family: Theme.fontSans
+                    font.pixelSize: Theme.textSm
+                }
                 IconButton {
                     id: editButton
                     anchors.right: parent.right
                     anchors.rightMargin: Theme.gutter - 6
-                    y: 12
+                    anchors.verticalCenter: parent.verticalCenter
+                    // Glass: the hero's orb has it.
+                    visible: !Theme.glass && !page.inlineEdit
                     iconName: "layout-dashboard"
                     tip: qsTr("Edit page")
                     active: page.editing
@@ -261,13 +307,13 @@ Item {
                 label: qsTr("Greeting")
                 // Glass: what was read last is the hero, where to pick up on it.
                 GlassHero {
-                    visible: Theme.glass && page.history.length > 0
+                    visible: Theme.glass && page.focusedHistory.length > 0
                     height: visible ? implicitHeight : 0
-                    entry: page.history.length ? page.history[0] : ({})
+                    entry: page.focusedHistory.length ? page.focusedHistory[0] : ({})
                     onEditPage: page.editing = !page.editing
                 }
                 Column {
-                    visible: !(Theme.glass && page.history.length > 0)
+                    visible: !(Theme.glass && page.focusedHistory.length > 0)
                     width: parent.width
                     spacing: 18
                     Item {
@@ -357,11 +403,13 @@ Item {
                                 onClicked: Router.go("comics")
                             }
                             ScButton {
+                                visible: page.focusesMedia("novel")
                                 text: qsTr("Novels")
                                 iconName: "book-text"
                                 onClicked: Router.go("novels")
                             }
                             ScButton {
+                                visible: page.focusesMedia("anime")
                                 text: qsTranslate("ShowsPage", "Shows")
                                 iconName: "tv"
                                 onClicked: Router.go("anime")
@@ -441,12 +489,12 @@ Item {
                 arranger: layout
                 key: "resume"
                 label: qsTr("Last read or watched")
-                shown: page.history.length > 0 && !Theme.glass
+                shown: page.focusedHistory.length > 0 && !Theme.glass
                 Loader {
                     width: parent.width
-                    active: page.history.length > 0
+                    active: page.focusedHistory.length > 0
                     visible: active
-                    sourceComponent: ResumeCard { entry: page.history[0] }
+                    sourceComponent: ResumeCard { entry: page.focusedHistory.length ? page.focusedHistory[0] : ({}) }
                 }
             }
 
@@ -456,8 +504,8 @@ Item {
                 label: qsTr("Continue")
                 Shelf {
                     title: qsTr("Continue")
-                    items: page.history.slice(page.sectionEnabled("resume") || Theme.glass ? 1 : 0)
-                    loading: page.historyTask ? page.historyTask.loading && page.history.length === 0 : false
+                    items: page.focusedHistory.slice(page.sectionEnabled("resume") || Theme.glass ? 1 : 0)
+                    loading: page.historyTask ? page.historyTask.loading && page.focusedHistory.length === 0 : false
                     subtitleFor: (it) => it.media === "anime" ? qsTr("Episode ") + (it.unitNumber || it.unitKey) : (it.unitTitle || "")
                     progressFor: (it) => it.completed ? 1 : (it.percent || 0)
                     onOpened: (it, cover) => Router.resume(it)
@@ -469,11 +517,11 @@ Item {
                 arranger: layout
                 key: "story"
                 label: qsTr("Continue the story")
-                shown: Story.cards.length > 0
+                shown: page.focusedStory.length > 0
                 Column {
                     width: parent.width
                     spacing: 14
-                    visible: Story.cards.length > 0
+                    visible: page.focusedStory.length > 0
                     Text {
                         x: Theme.gutter
                         text: qsTr("Continue the story")
@@ -494,7 +542,7 @@ Item {
                         spacing: 12
                         clip: true
                         boundsBehavior: Flickable.StopAtBounds
-                        model: Story.cards
+                        model: page.focusedStory
                         delegate: StoryCard {
                             required property var modelData
                             entry: modelData
@@ -513,7 +561,7 @@ Item {
                 label: qsTr("New in your library")
                 Shelf {
                     title: qsTr("New in your library")
-                    items: page.updates
+                    items: page.focusedUpdates
                     // Seen without reading: the shelf and the badges go.
                     actionText: qsTr("Clear")
                     onAction: Library.markAllSeen()
@@ -530,6 +578,7 @@ Item {
                 arranger: layout
                 key: "wtr"
                 label: "WTR-LAB"
+                shown: page.focusesMedia("novel") && ((wtr.result && wtr.result.items) || []).length > 0
                 Shelf {
                     title: "WTR-LAB"
                     items: wtr.result?.items || []
@@ -552,7 +601,7 @@ Item {
                 label: qsTr("Recently downloaded")
                 Shelf {
                     title: qsTr("Recently downloaded")
-                    items: recentDownloads.result || []
+                    items: (recentDownloads.result || []).filter(it => page.focusesMedia(it.media))
                     loading: recentDownloads.waiting
                     error: recentDownloads.failure
                     onRetry: recentDownloads.reload()
@@ -567,7 +616,7 @@ Item {
                 label: qsTr("Available offline")
                 Shelf {
                     title: qsTr("Available offline")
-                    items: offlineReady.result || []
+                    items: (offlineReady.result || []).filter(it => page.focusesMedia(it.media))
                     loading: offlineReady.waiting
                     error: offlineReady.failure
                     onRetry: offlineReady.reload()
@@ -584,7 +633,7 @@ Item {
                     items: {
                         let releases = []
                         for (const day of upcoming.result || []) {
-                            releases = releases.concat(day.items)
+                            releases = releases.concat(day.items.filter(it => page.focusesMedia(it.media)))
                             if (releases.length >= 24) break
                         }
                         return releases.slice(0, 24)
@@ -602,7 +651,7 @@ Item {
             // Shelves of an extension's own listings, added in Edit page.
             Repeater {
                 id: extraShelves
-                model: JSON.parse(page.extrasJson)
+                model: JSON.parse(page.extrasJson).filter(e => page.focusesMedia(e.media))
                 PageSection {
                     id: extraSection
                     required property var modelData

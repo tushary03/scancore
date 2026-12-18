@@ -296,6 +296,9 @@ Task *Comics::search(const QString &query, const QString &only) {
         QElapsedTimer sinceReport;
         sinceReport.start();
         int answered = 0;
+        // Show every source (searching) at once, then the ones answered so
+        // far a few times a second, so a slow source never holds the others.
+        Task::report(snapshot());
         parallelEach<QList<Summary>>(jobs, 20000, [&](int i, const Outcome<QList<Summary>> &r) {
             ++answered;
             providerAt[i] = QVariantMap{{"source", selected[i]->key()},
@@ -314,7 +317,7 @@ Task *Comics::search(const QString &query, const QString &only) {
                     ranked.append({relevance(item.title, q), baseLanguage(selected[i]->language()) == wantedLanguage, order++, item});
                 }
             }
-            if (answered < selected.size() && r.ok() && !r.value->isEmpty() && (answered == 1 || sinceReport.elapsed() > 250)) {
+            if (answered < selected.size() && (answered == 1 || sinceReport.elapsed() > 250)) {
                 Task::report(snapshot());
                 sinceReport.restart();
             }

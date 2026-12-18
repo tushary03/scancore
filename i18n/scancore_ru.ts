@@ -4406,6 +4406,10 @@
             <source>Errors</source>
             <translation>Ошибки</translation>
         </message>
+        <message>
+            <source>Sources</source>
+            <translation>Источники</translation>
+        </message>
     </context>
     <context>
         <name>FilterSheet</name>
@@ -4935,6 +4939,22 @@
         <message>
             <source>%1, %2</source>
             <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>All media</source>
+            <translation>Все типы</translation>
+        </message>
+        <message>
+            <source>Comics + Anime</source>
+            <translation>Комиксы + Аниме</translation>
+        </message>
+        <message>
+            <source>Focus</source>
+            <translation>Фокус</translation>
+        </message>
+        <message>
+            <source>Focus on Home</source>
+            <translation>Фокус на главной</translation>
         </message>
     </context>
     <context>
@@ -11742,6 +11762,10 @@
             <source>Try again</source>
             <translation>Повторить</translation>
         </message>
+        <message>
+            <source>All sources</source>
+            <translation>Все источники</translation>
+        </message>
     </context>
     <context>
         <name>SourceSettingsDialog</name>
@@ -12135,6 +12159,14 @@
         <message>
             <source>Linked folder</source>
             <translation>Связанная папка</translation>
+        </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>Управление источниками</translation>
+        </message>
+        <message>
+            <source>Switch each source on or off, pin the ones you use, see which are failing, and open their settings.</source>
+            <translation>Включайте и отключайте каждый источник, закрепляйте нужные, смотрите, какие дают сбои, и открывайте их настройки.</translation>
         </message>
     </context>
     <context>
@@ -14963,6 +14995,10 @@
             <source>Pick a source</source>
             <translation>Выберите источник</translation>
         </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>Управление источниками</translation>
+        </message>
     </context>
     <context>
         <name>SourceResults</name>
@@ -14997,6 +15033,10 @@
         <message>
             <source>Pass the site&apos;s browser check</source>
             <translation>Пройти проверку браузера на сайте</translation>
+        </message>
+        <message>
+            <source>Still searching. Tap to open this source.</source>
+            <translation>Поиск ещё идёт. Нажмите, чтобы открыть этот источник.</translation>
         </message>
     </context>
     <context>
@@ -15525,4 +15565,99 @@
         <translation>Все сезоны</translation>
     </message>
 </context>
+    <context>
+        <name>SourcesPage</name>
+        <message>
+            <source>%1 of %2 on</source>
+            <translation>Вкл.: %1 из %2</translation>
+        </message>
+        <message>
+            <source>%1 sources shown</source>
+            <translation>Показано источников: %1</translation>
+        </message>
+        <message>
+            <source>1 source shown</source>
+            <translation>Показан 1 источник</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Все</translation>
+        </message>
+        <message>
+            <source>Browse this source</source>
+            <translation>Открыть этот источник</translation>
+        </message>
+        <message>
+            <source>Built-in</source>
+            <translation>Встроенные</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Комиксы</translation>
+        </message>
+        <message>
+            <source>Disable all</source>
+            <translation>Отключить все</translation>
+        </message>
+        <message>
+            <source>Enable all</source>
+            <translation>Включить все</translation>
+        </message>
+        <message>
+            <source>Extensions</source>
+            <translation>Расширения</translation>
+        </message>
+        <message>
+            <source>Install extensions from a repository to add their sources. Your own servers and files on this device are sources too.</source>
+            <translation>Установите расширения из репозитория, чтобы добавить их источники. Ваши собственные серверы и файлы на этом устройстве тоже являются источниками.</translation>
+        </message>
+        <message>
+            <source>No source matches these filters.</source>
+            <translation>Ни один источник не соответствует этим фильтрам.</translation>
+        </message>
+        <message>
+            <source>No sources yet</source>
+            <translation>Источников пока нет</translation>
+        </message>
+        <message>
+            <source>Novels</source>
+            <translation>Новеллы</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Выкл.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Вкл.</translation>
+        </message>
+        <message>
+            <source>Open the site (browser check, sign in)</source>
+            <translation>Открыть сайт (проверка браузера, вход)</translation>
+        </message>
+        <message>
+            <source>Pin: it comes first</source>
+            <translation>Закрепить: будет первым</translation>
+        </message>
+        <message>
+            <source>Pinned</source>
+            <translation>Закреплённые</translation>
+        </message>
+        <message>
+            <source>Search sources, sites or languages</source>
+            <translation>Поиск источников, сайтов или языков</translation>
+        </message>
+        <message>
+            <source>Source settings</source>
+            <translation>Настройки источника</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>Источники</translation>
+        </message>
+        <message>
+            <source>Unpin</source>
+            <translation>Открепить</translation>
+        </message>
+    </context>
 </TS>

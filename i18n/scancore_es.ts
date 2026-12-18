@@ -4406,6 +4406,10 @@
             <source>Errors</source>
             <translation>Errores</translation>
         </message>
+        <message>
+            <source>Sources</source>
+            <translation>Fuentes</translation>
+        </message>
     </context>
     <context>
         <name>FilterSheet</name>
@@ -4935,6 +4939,22 @@
         <message>
             <source>%1, %2</source>
             <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>All media</source>
+            <translation>Todos los medios</translation>
+        </message>
+        <message>
+            <source>Comics + Anime</source>
+            <translation>Cómics + Anime</translation>
+        </message>
+        <message>
+            <source>Focus</source>
+            <translation>Enfoque</translation>
+        </message>
+        <message>
+            <source>Focus on Home</source>
+            <translation>Enfoque en Inicio</translation>
         </message>
     </context>
     <context>
@@ -11742,6 +11762,10 @@
             <source>Try again</source>
             <translation>Reintentar</translation>
         </message>
+        <message>
+            <source>All sources</source>
+            <translation>Todas las fuentes</translation>
+        </message>
     </context>
     <context>
         <name>SourceSettingsDialog</name>
@@ -12135,6 +12159,14 @@
         <message>
             <source>Linked folder</source>
             <translation>Carpeta vinculada</translation>
+        </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>Gestionar fuentes</translation>
+        </message>
+        <message>
+            <source>Switch each source on or off, pin the ones you use, see which are failing, and open their settings.</source>
+            <translation>Activa o desactiva cada fuente, fija las que uses, mira cuáles fallan y abre sus ajustes.</translation>
         </message>
     </context>
     <context>
@@ -14963,6 +14995,10 @@
             <source>Pick a source</source>
             <translation>Elige una fuente</translation>
         </message>
+        <message>
+            <source>Manage sources</source>
+            <translation>Gestionar fuentes</translation>
+        </message>
     </context>
     <context>
         <name>SourceResults</name>
@@ -14997,6 +15033,10 @@
         <message>
             <source>Pass the site&apos;s browser check</source>
             <translation>Pasar la comprobación del navegador del sitio</translation>
+        </message>
+        <message>
+            <source>Still searching. Tap to open this source.</source>
+            <translation>Aún buscando. Toca para abrir esta fuente.</translation>
         </message>
     </context>
     <context>
@@ -15525,4 +15565,99 @@
         <translation>Todas las temporadas</translation>
     </message>
 </context>
+    <context>
+        <name>SourcesPage</name>
+        <message>
+            <source>%1 of %2 on</source>
+            <translation>%1 de %2 activadas</translation>
+        </message>
+        <message>
+            <source>%1 sources shown</source>
+            <translation>%1 fuentes mostradas</translation>
+        </message>
+        <message>
+            <source>1 source shown</source>
+            <translation>1 fuente mostrada</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Todo</translation>
+        </message>
+        <message>
+            <source>Browse this source</source>
+            <translation>Explorar esta fuente</translation>
+        </message>
+        <message>
+            <source>Built-in</source>
+            <translation>Integrados</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Cómics</translation>
+        </message>
+        <message>
+            <source>Disable all</source>
+            <translation>Desactivar todas</translation>
+        </message>
+        <message>
+            <source>Enable all</source>
+            <translation>Activar todas</translation>
+        </message>
+        <message>
+            <source>Extensions</source>
+            <translation>Extensiones</translation>
+        </message>
+        <message>
+            <source>Install extensions from a repository to add their sources. Your own servers and files on this device are sources too.</source>
+            <translation>Instala extensiones desde un repositorio para añadir sus fuentes. Tus propios servidores y archivos en este dispositivo también son fuentes.</translation>
+        </message>
+        <message>
+            <source>No source matches these filters.</source>
+            <translation>Ninguna fuente coincide con estos filtros.</translation>
+        </message>
+        <message>
+            <source>No sources yet</source>
+            <translation>Aún no hay fuentes</translation>
+        </message>
+        <message>
+            <source>Novels</source>
+            <translation>Novelas</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Desactivada</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Activada</translation>
+        </message>
+        <message>
+            <source>Open the site (browser check, sign in)</source>
+            <translation>Abrir el sitio (verificación del navegador, iniciar sesión)</translation>
+        </message>
+        <message>
+            <source>Pin: it comes first</source>
+            <translation>Anclar: aparece primero</translation>
+        </message>
+        <message>
+            <source>Pinned</source>
+            <translation>Fijadas</translation>
+        </message>
+        <message>
+            <source>Search sources, sites or languages</source>
+            <translation>Buscar fuentes, sitios o idiomas</translation>
+        </message>
+        <message>
+            <source>Source settings</source>
+            <translation>Ajustes de la fuente</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>Fuentes</translation>
+        </message>
+        <message>
+            <source>Unpin</source>
+            <translation>Desanclar</translation>
+        </message>
+    </context>
 </TS>
