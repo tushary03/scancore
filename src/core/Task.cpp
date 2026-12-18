@@ -32,7 +32,7 @@ QThreadPool &pool() {
 
 // The task whose work runs on this thread, for report().
 thread_local QPointer<Task> *t_current = nullptr;
-thread_local std::shared_ptr<ReportState> *t_report = nullptr;
+thread_local const std::shared_ptr<ReportState> *t_report = nullptr;
 
 } // namespace
 
