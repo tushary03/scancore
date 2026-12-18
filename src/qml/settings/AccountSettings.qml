@@ -3,7 +3,7 @@ import QtQuick.Controls.Basic
 import QtQuick.Dialogs
 import Scancore
 
-// Sync: a scancore.onl account, an account on a SCANCORE sync server you host,
+// Sync: a scancore.onl account, an account on a MAN sync server you host,
 // a WebDAV folder (Nextcloud, a NAS) or a folder another program keeps in
 // step. One at a time; account sync rests while WebDAV or folder sync is on.
 SettingsPane {
@@ -173,7 +173,7 @@ SettingsPane {
             Text {
                 width: parent.width
                 wrapMode: Text.Wrap
-                text: qsTr("The SCANCORE sync server keeps your account, library, progress and activity on a computer, NAS or server of your own. ")
+                text: qsTr("The MAN sync server keeps your account, library, progress and activity on a computer, NAS or server of your own. ")
                     + qsTr("Start it with one Docker command (see How to set it up), then enter its address and sign in here.")
                 color: Theme.textMuted
                 font.family: Theme.fontSans
@@ -338,7 +338,7 @@ SettingsPane {
             Text {
                 width: parent.width
                 wrapMode: Text.Wrap
-                text: qsTr("Keep a SCANCORE folder on any WebDAV server, such as Nextcloud, ownCloud, Synology or Koofr. ")
+                text: qsTr("Keep a MAN folder on any WebDAV server, such as Nextcloud, ownCloud, Synology or Koofr. ")
                     + qsTr("Every device you connect to it syncs with the others, no account needed.")
                 color: Theme.textMuted
                 font.family: Theme.fontSans
@@ -413,7 +413,7 @@ SettingsPane {
                 width: parent.width
                 wrapMode: Text.Wrap
                 text: qsTr("Choose a folder that Syncthing, Dropbox, OneDrive, iCloud Drive or Nextcloud keeps the same on your computers. ")
-                    + qsTr("SCANCORE keeps a small file for each device in it and reads the others'.")
+                    + qsTr("MAN keeps a small file for each device in it and reads the others'.")
                 color: Theme.textMuted
                 font.family: Theme.fontSans
                 font.pixelSize: Theme.textSm

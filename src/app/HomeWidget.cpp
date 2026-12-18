@@ -102,7 +102,7 @@ void HomeWidget::write() {
     m_writing = true;
     const QJsonObject labels{{"title", tr("Continue")},
                              {"empty", tr("Nothing yet: what you read and watch shows here.")},
-                             {"open", tr("Open SCANCORE")}};
+                             {"open", QCoreApplication::translate("HomeWidget", "Open MAN")}};
     const int updates = Library::instance()->unreadUpdates();
     const auto updatesText = updates == 1 ? tr("1 new chapter") : updates > 1 ? tr("%1 new chapters").arg(updates) : QString();
     auto *task = Library::instance()->continueItems(QString(), kRows);

@@ -89,7 +89,7 @@ SettingsPane {
 
     SettingsGroup {
         title: qsTr("Language")
-        note: qsTr("Help translate SCANCORE: the translations are the .ts files in the i18n folder of the repository.")
+        note: qsTr("Help translate MAN: the translations are the .ts files in the i18n folder of the repository.")
         SettingRow {
             iconName: "globe"
             title: qsTr("Language")
@@ -140,7 +140,7 @@ SettingsPane {
         Text {
             visible: look.retro
             x: 6; y: -8
-            text: "scancore"
+            text: "man"
             color: Theme.tile
             font.family: "Selawik"
             font.pixelSize: 30
@@ -193,7 +193,7 @@ SettingsPane {
             InlineField {
                 width: 180
                 text: Retro.title
-                placeholderText: "scancore"
+                placeholderText: "man"
                 maximumLength: 24
                 onEditingFinished: App.setSetting("retroTitle", text.trim())
             }
@@ -565,7 +565,7 @@ SettingsPane {
         title: qsTr("Start")
         SettingRow {
             iconName: "house"
-            title: qsTr("Open SCANCORE on")
+            title: qsTr("Open MAN on")
             description: qsTr("The page you see when the app starts.")
             Select {
                 model: [{ value: "home", label: "Home" }, { value: "comics", label: qsTr("Comics") }, { value: "novels", label: qsTr("Novels") },

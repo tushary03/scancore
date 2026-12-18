@@ -3,15 +3,15 @@
   <id>com.mediumdev.scancore</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>MIT</project_license>
-  <name>SCANCORE</name>
+  <name>MAN</name>
   <summary>Read comics and novels and watch anime</summary>
   <developer id="com.mediumdev">
     <name>Medium Dev</name>
   </developer>
   <description>
-    <p>SCANCORE brings comics, web novels and anime together in a native desktop app. Read from your files and the sources you choose, keep a personal library and reading history, and download chapters for offline reading.</p>
+    <p>MAN brings comics, web novels and anime together in a native desktop app. Read from your files and the sources you choose, keep a personal library and reading history, and download chapters for offline reading.</p>
     <p>Your library and settings stay on your device. An optional account can sync library and reading progress with scancore.onl.</p>
-    <p>SCANCORE is also available for Android, with a phone-focused interface and touch controls.</p>
+    <p>MAN is also available for Android, with a phone-focused interface and touch controls.</p>
     <ul>
       <li>Read manga, manhwa, webtoons and novels with adjustable reading controls.</li>
       <li>Browse anime on AniList and play episodes from your sources inside the app.</li>

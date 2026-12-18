@@ -80,8 +80,8 @@
             <translation>ความช่วยเหลือและชุมชน</translation>
         </message>
         <message>
-            <source>The SCANCORE website</source>
-            <translation>เว็บไซต์ SCANCORE</translation>
+            <source>The MAN website</source>
+            <translation>เว็บไซต์ MAN</translation>
         </message>
         <message>
             <source>Discord</source>
@@ -112,8 +112,8 @@
             <translation>สัญญาอนุญาต</translation>
         </message>
         <message>
-            <source>The open-source software inside SCANCORE</source>
-            <translation>ซอฟต์แวร์โอเพนซอร์สใน SCANCORE</translation>
+            <source>The open-source software inside MAN</source>
+            <translation>ซอฟต์แวร์โอเพนซอร์สใน MAN</translation>
         </message>
         <message>
             <source>Keyboard shortcuts</source>
@@ -170,6 +170,10 @@
         <message>
             <source>To send to the developer when something goes wrong</source>
             <translation>สำหรับส่งให้ผู้พัฒนาเมื่อมีปัญหา</translation>
+        </message>
+        <message>
+            <source>M: manga, manhwa, manhua &amp; music · A: anime · N: novels</source>
+            <translation>M: มังงะ มันฮวา มันฮัว และดนตรี · A: อนิเมะ · N: นวนิยาย</translation>
         </message>
     </context>
     <context>
@@ -267,8 +271,8 @@
             <translation>คลังและความคืบหน้าการอ่านจะยังอยู่บนอุปกรณ์นี้ และหยุดซิงค์จนกว่าคุณจะลงชื่อเข้าใช้อีกครั้ง</translation>
         </message>
         <message>
-            <source>The SCANCORE sync server keeps your account, library, progress and activity on a computer, NAS or server of your own. </source>
-            <translation>เซิร์ฟเวอร์ซิงค์ SCANCORE เก็บบัญชี คลัง ความคืบหน้า และกิจกรรมของคุณไว้บนคอมพิวเตอร์ NAS หรือเซิร์ฟเวอร์ของคุณเอง </translation>
+            <source>The MAN sync server keeps your account, library, progress and activity on a computer, NAS or server of your own. </source>
+            <translation>เซิร์ฟเวอร์ซิงค์ MAN เก็บบัญชี คลัง ความคืบหน้า และกิจกรรมของคุณไว้บนคอมพิวเตอร์ NAS หรือเซิร์ฟเวอร์ของคุณเอง </translation>
         </message>
         <message>
             <source>Start it with one Docker command (see How to set it up), then enter its address and sign in here.</source>
@@ -355,8 +359,8 @@
             <translation> สิ่งที่อยู่ในนั้นจะยังอยู่ อุปกรณ์อื่นจึงยังมีสำเนาของตน</translation>
         </message>
         <message>
-            <source>Keep a SCANCORE folder on any WebDAV server, such as Nextcloud, ownCloud, Synology or Koofr. </source>
-            <translation>เก็บโฟลเดอร์ SCANCORE ไว้บนเซิร์ฟเวอร์ WebDAV ใดก็ได้ เช่น Nextcloud, ownCloud, Synology หรือ Koofr </translation>
+            <source>Keep a MAN folder on any WebDAV server, such as Nextcloud, ownCloud, Synology or Koofr. </source>
+            <translation>เก็บโฟลเดอร์ MAN ไว้บนเซิร์ฟเวอร์ WebDAV ใดก็ได้ เช่น Nextcloud, ownCloud, Synology หรือ Koofr </translation>
         </message>
         <message>
             <source>Every device you connect to it syncs with the others, no account needed.</source>
@@ -395,8 +399,8 @@
             <translation>เลือกโฟลเดอร์ที่ Syncthing, Dropbox, OneDrive, iCloud Drive หรือ Nextcloud ทำให้เหมือนกันบนคอมพิวเตอร์ของคุณ </translation>
         </message>
         <message>
-            <source>SCANCORE keeps a small file for each device in it and reads the others'.</source>
-            <translation>SCANCORE จะเก็บไฟล์เล็ก ๆ สำหรับแต่ละอุปกรณ์ไว้ในนั้นและอ่านไฟล์ของอุปกรณ์อื่น</translation>
+            <source>MAN keeps a small file for each device in it and reads the others'.</source>
+            <translation>MAN จะเก็บไฟล์เล็ก ๆ สำหรับแต่ละอุปกรณ์ไว้ในนั้นและอ่านไฟล์ของอุปกรณ์อื่น</translation>
         </message>
         <message>
             <source>Choose folder</source>
@@ -598,8 +602,8 @@
             <translation>12 เดือน</translation>
         </message>
         <message>
-            <source>Time counts while SCANCORE is in use: in a reader, playing an episode, or browsing. Chapters finished before time was kept come from your reading history.</source>
-            <translation>เวลาจะนับขณะใช้ SCANCORE: ในตัวอ่าน ขณะเล่นตอน หรือขณะเรียกดู ตอนที่อ่านจบก่อนเริ่มนับเวลามาจากประวัติการอ่านของคุณ</translation>
+            <source>Time counts while MAN is in use: in a reader, playing an episode, or browsing. Chapters finished before time was kept come from your reading history.</source>
+            <translation>เวลาจะนับขณะใช้ MAN: ในตัวอ่าน ขณะเล่นตอน หรือขณะเรียกดู ตอนที่อ่านจบก่อนเริ่มนับเวลามาจากประวัติการอ่านของคุณ</translation>
         </message>
         <message>
             <source>Friends</source>
@@ -811,8 +815,8 @@
             <translation>กำลังเชื่อมต่อ…</translation>
         </message>
         <message>
-            <source>Sign in and allow SCANCORE; this page closes by itself.</source>
-            <translation>ลงชื่อเข้าใช้และอนุญาต SCANCORE หน้านี้จะปิดเอง</translation>
+            <source>Sign in and allow MAN; this page closes by itself.</source>
+            <translation>ลงชื่อเข้าใช้และอนุญาต MAN หน้านี้จะปิดเอง</translation>
         </message>
     </context>
     <context>
@@ -1197,8 +1201,8 @@
             <translation>ดูแล้ว: ทำเครื่องหมายว่ายังไม่ดู</translation>
         </message>
         <message>
-            <source>Added to your library. SCANCORE checks it for new episodes.</source>
-            <translation>เพิ่มในคลังแล้ว SCANCORE จะตรวจหาตอนใหม่ให้</translation>
+            <source>Added to your library. MAN checks it for new episodes.</source>
+            <translation>เพิ่มในคลังแล้ว MAN จะตรวจหาตอนใหม่ให้</translation>
         </message>
         <message>
             <source>View</source>
@@ -1486,8 +1490,8 @@
             <translation>คำบรรยาย</translation>
         </message>
         <message>
-            <source>For SCANCORE's player. Subtitles with their own styling keep it, apart from the size.</source>
-            <translation>สำหรับเครื่องเล่นของ SCANCORE คำบรรยายที่มีสไตล์ของตัวเองจะคงไว้ ยกเว้นขนาด</translation>
+            <source>For MAN's player. Subtitles with their own styling keep it, apart from the size.</source>
+            <translation>สำหรับเครื่องเล่นของ MAN คำบรรยายที่มีสไตล์ของตัวเองจะคงไว้ ยกเว้นขนาด</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1622,8 +1626,8 @@
             <translation>ท่าทาง</translation>
         </message>
         <message>
-            <source>A tap shows or hides the controls. Brightness changes only while SCANCORE is open.</source>
-            <translation>แตะเพื่อแสดงหรือซ่อนปุ่มควบคุม ความสว่างเปลี่ยนเฉพาะตอนที่ SCANCORE เปิดอยู่</translation>
+            <source>A tap shows or hides the controls. Brightness changes only while MAN is open.</source>
+            <translation>แตะเพื่อแสดงหรือซ่อนปุ่มควบคุม ความสว่างเปลี่ยนเฉพาะตอนที่ MAN เปิดอยู่</translation>
         </message>
         <message>
             <source>Swipe for brightness, volume and seeking</source>
@@ -3063,8 +3067,8 @@
             <translation>เปิดโหมดไม่ระบุตัวตน</translation>
         </message>
         <message>
-            <source>Lock SCANCORE</source>
-            <translation>ล็อก SCANCORE</translation>
+            <source>Lock MAN</source>
+            <translation>ล็อก MAN</translation>
         </message>
         <message>
             <source>Sync with scancore.onl</source>
@@ -3156,8 +3160,8 @@
             <translation>การอ่านหรือดูจบหนึ่งตอนจะอัปเดตเรื่องนั้นในทุกตัวติดตามที่เชื่อมต่อ อนิเมะจับคู่ตามรายการใน AniList การ์ตูนและนิยายตามรายการในแคตตาล็อกหรือชื่อเรื่อง และเชื่อมเองได้จากหน้าของเรื่อง</translation>
         </message>
         <message>
-            <source>This copy of SCANCORE was built without AniList, MyAnimeList and Comick ids, so tracking is off. Official downloads have them.</source>
-            <translation>SCANCORE ชุดนี้สร้างโดยไม่มีรหัส AniList, MyAnimeList และ Comick การติดตามจึงปิดอยู่ ตัวดาวน์โหลดทางการมีรหัสเหล่านี้</translation>
+            <source>This copy of MAN was built without AniList, MyAnimeList and Comick ids, so tracking is off. Official downloads have them.</source>
+            <translation>MAN ชุดนี้สร้างโดยไม่มีรหัส AniList, MyAnimeList และ Comick การติดตามจึงปิดอยู่ ตัวดาวน์โหลดทางการมีรหัสเหล่านี้</translation>
         </message>
         <message>
             <source>Comics catalogue</source>
@@ -3196,8 +3200,8 @@
             <translation>Comick</translation>
         </message>
         <message>
-            <source>Keep your Comick library up to date, and bring it into SCANCORE.</source>
-            <translation>อัปเดตคลัง Comick ของคุณและนำเข้ามาใน SCANCORE</translation>
+            <source>Keep your Comick library up to date, and bring it into MAN.</source>
+            <translation>อัปเดตคลัง Comick ของคุณและนำเข้ามาใน MAN</translation>
         </message>
         <message>
             <source>Discord</source>
@@ -3514,8 +3518,8 @@
             <translation>คัดลอกแล้ว วางในข้อความถึงผู้พัฒนาใน Discord หรือ GitHub</translation>
         </message>
         <message>
-            <source>SCANCORE closed unexpectedly</source>
-            <translation>SCANCORE ปิดไปโดยไม่คาดคิด</translation>
+            <source>MAN closed unexpectedly</source>
+            <translation>MAN ปิดไปโดยไม่คาดคิด</translation>
         </message>
         <message>
             <source>Crash report</source>
@@ -3530,8 +3534,8 @@
             <translation>การส่งรายงานนี้ให้ผู้พัฒนาช่วยให้แก้ไขได้ มีเวอร์ชันแอป ระบบของคุณ จุดที่หยุด และบันทึกล่าสุดของแอป ไม่มีคลัง ประวัติ หรือข้อมูลบัญชี</translation>
         </message>
         <message>
-            <source>Reports from times SCANCORE closed unexpectedly. Diagnostics hold the app's recent log, for problems that are not crashes.</source>
-            <translation>รายงานจากครั้งที่ SCANCORE ปิดไปโดยไม่คาดคิด ข้อมูลวินิจฉัยมีบันทึกล่าสุดของแอป สำหรับปัญหาที่ไม่ใช่ข้อขัดข้อง</translation>
+            <source>Reports from times MAN closed unexpectedly. Diagnostics hold the app's recent log, for problems that are not crashes.</source>
+            <translation>รายงานจากครั้งที่ MAN ปิดไปโดยไม่คาดคิด ข้อมูลวินิจฉัยมีบันทึกล่าสุดของแอป สำหรับปัญหาที่ไม่ใช่ข้อขัดข้อง</translation>
         </message>
         <message>
             <source>No crash reports. Good news.</source>
@@ -3550,8 +3554,8 @@
             <translation>คัดลอก</translation>
         </message>
         <message>
-            <source>SCANCORE crash report</source>
-            <translation>รายงานข้อขัดข้องของ SCANCORE</translation>
+            <source>MAN crash report</source>
+            <translation>รายงานข้อขัดข้องของ MAN</translation>
         </message>
         <message>
             <source>Report on GitHub</source>
@@ -3566,8 +3570,8 @@
             <translation>คัดลอกข้อมูลวินิจฉัย</translation>
         </message>
         <message>
-            <source>SCANCORE diagnostics</source>
-            <translation>ข้อมูลวินิจฉัยของ SCANCORE</translation>
+            <source>MAN diagnostics</source>
+            <translation>ข้อมูลวินิจฉัยของ MAN</translation>
         </message>
     </context>
     <context>
@@ -3830,8 +3834,8 @@
             <translation>เปิดโฟลเดอร์</translation>
         </message>
         <message>
-            <source>Battery optimisation pauses downloads when you leave SCANCORE.</source>
-            <translation>การประหยัดแบตเตอรี่จะหยุดการดาวน์โหลดเมื่อคุณออกจาก SCANCORE</translation>
+            <source>Battery optimisation pauses downloads when you leave MAN.</source>
+            <translation>การประหยัดแบตเตอรี่จะหยุดการดาวน์โหลดเมื่อคุณออกจาก MAN</translation>
         </message>
         <message>
             <source>Allow</source>
@@ -4095,8 +4099,8 @@
             <translation>นำออก </translation>
         </message>
         <message>
-            <source>Its sources disappear from SCANCORE. Series in your library stay, and come back when you install it again.</source>
-            <translation>แหล่งของมันจะหายไปจาก SCANCORE เรื่องในคลังจะยังอยู่ และกลับมาเมื่อคุณติดตั้งอีกครั้ง</translation>
+            <source>Its sources disappear from MAN. Series in your library stay, and come back when you install it again.</source>
+            <translation>แหล่งของมันจะหายไปจาก MAN เรื่องในคลังจะยังอยู่ และกลับมาเมื่อคุณติดตั้งอีกครั้ง</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -4111,8 +4115,8 @@
             <translation>” ออกหรือไม่</translation>
         </message>
         <message>
-            <source>Installed extensions stay installed, but they no longer get updates from it, and SCANCORE asks before trusting them again.</source>
-            <translation>ส่วนขยายที่ติดตั้งแล้วจะยังอยู่ แต่จะไม่ได้รับการอัปเดตจากที่นี่อีก และ SCANCORE จะถามก่อนเชื่อถืออีกครั้ง</translation>
+            <source>Installed extensions stay installed, but they no longer get updates from it, and MAN asks before trusting them again.</source>
+            <translation>ส่วนขยายที่ติดตั้งแล้วจะยังอยู่ แต่จะไม่ได้รับการอัปเดตจากที่นี่อีก และ MAN จะถามก่อนเชื่อถืออีกครั้ง</translation>
         </message>
         <message>
             <source>Trust </source>
@@ -4215,8 +4219,8 @@
             <translation>ยังไม่มีคลัง</translation>
         </message>
         <message>
-            <source>Extensions come from repositories that other people run. Have a repository link? Paste it here, or open it from the repository's page with SCANCORE.</source>
-            <translation>ส่วนขยายมาจากคลังที่คนอื่นดูแล มีลิงก์คลังไหม วางที่นี่ หรือเปิดจากหน้าของคลังด้วย SCANCORE</translation>
+            <source>Extensions come from repositories that other people run. Have a repository link? Paste it here, or open it from the repository's page with MAN.</source>
+            <translation>ส่วนขยายมาจากคลังที่คนอื่นดูแล มีลิงก์คลังไหม วางที่นี่ หรือเปิดจากหน้าของคลังด้วย MAN</translation>
         </message>
         <message>
             <source>Repository link</source>
@@ -4401,6 +4405,10 @@
         <message>
             <source>Sources</source>
             <translation>แหล่ง</translation>
+        </message>
+        <message>
+            <source>My MAN extensions</source>
+            <translation>ส่วนขยาย MAN ของฉัน</translation>
         </message>
     </context>
     <context>
@@ -4596,8 +4604,8 @@
             <translation>แชร์รายการจากคลังของคุณ</translation>
         </message>
         <message>
-            <source>Anyone with the link sees it, and can add it all to their library in SCANCORE.</source>
-            <translation>ทุกคนที่มีลิงก์จะเห็นรายการนี้ และเพิ่มทั้งหมดลงในคลังของตนใน SCANCORE ได้</translation>
+            <source>Anyone with the link sees it, and can add it all to their library in MAN.</source>
+            <translation>ทุกคนที่มีลิงก์จะเห็นรายการนี้ และเพิ่มทั้งหมดลงในคลังของตนใน MAN ได้</translation>
         </message>
         <message>
             <source>Share</source>
@@ -4959,6 +4967,10 @@
             <source>Chapter %1</source>
             <translation>ตอนที่ %1</translation>
         </message>
+        <message>
+            <source>Open MAN</source>
+            <translation>เปิด MAN</translation>
+        </message>
     </context>
     <context>
         <name>InterfaceSettings</name>
@@ -4975,8 +4987,8 @@
             <translation>ภาษา</translation>
         </message>
         <message>
-            <source>Help translate SCANCORE: the translations are the .ts files in the i18n folder of the repository.</source>
-            <translation>ช่วยแปล SCANCORE: คำแปลอยู่ในไฟล์ .ts ในโฟลเดอร์ i18n ของคลังโค้ด</translation>
+            <source>Help translate MAN: the translations are the .ts files in the i18n folder of the repository.</source>
+            <translation>ช่วยแปล MAN: คำแปลอยู่ในไฟล์ .ts ในโฟลเดอร์ i18n ของคลังโค้ด</translation>
         </message>
         <message>
             <source>Titles and chapter names stay as the sites write them.</source>
@@ -5211,8 +5223,8 @@
             <translation>เริ่มต้น</translation>
         </message>
         <message>
-            <source>Open SCANCORE on</source>
-            <translation>เปิด SCANCORE ที่</translation>
+            <source>Open MAN on</source>
+            <translation>เปิด MAN ที่</translation>
         </message>
         <message>
             <source>The page you see when the app starts.</source>
@@ -6085,8 +6097,8 @@
             <translation>ไม่มีอะไรใน %1</translation>
         </message>
         <message>
-            <source>Open any comic, novel or anime and choose “Add to library” to keep it here. SCANCORE checks saved series for new chapters in the background.</source>
-            <translation>เปิดการ์ตูน นิยาย หรืออนิเมะเรื่องใดก็ได้ แล้วเลือก “เพิ่มในคลัง” เพื่อเก็บไว้ที่นี่ SCANCORE จะตรวจหาตอนใหม่ของเรื่องที่บันทึกไว้ในเบื้องหลัง</translation>
+            <source>Open any comic, novel or anime and choose “Add to library” to keep it here. MAN checks saved series for new chapters in the background.</source>
+            <translation>เปิดการ์ตูน นิยาย หรืออนิเมะเรื่องใดก็ได้ แล้วเลือก “เพิ่มในคลัง” เพื่อเก็บไว้ที่นี่ MAN จะตรวจหาตอนใหม่ของเรื่องที่บันทึกไว้ในเบื้องหลัง</translation>
         </message>
         <message>
             <source>Tap the heart on a saved series to keep it here.</source>
@@ -6221,6 +6233,10 @@
             <source>In Music, an anime's page or Now Playing, choose “Save to library” on a song to keep it here.</source>
             <translation>ในเพลง หน้าอนิเมะ หรือกำลังเล่น ให้เลือก “บันทึกลงคลัง” ที่เพลงเพื่อเก็บไว้ที่นี่</translation>
         </message>
+        <message>
+            <source>Open any comic, novel or show and choose “Add to library” to keep it here. MAN checks saved series for new chapters in the background.</source>
+            <translation>เปิดการ์ตูน นวนิยาย หรือรายการใดก็ได้ แล้วเลือก “เพิ่มลงในคลัง” เพื่อเก็บไว้ที่นี่ MAN จะตรวจสอบซีรีส์ที่บันทึกไว้เพื่อหาตอนใหม่ในเบื้องหลัง</translation>
+        </message>
     </context>
     <context>
         <name>LibrarySettings</name>
@@ -6241,8 +6257,8 @@
             <translation>ตรวจหาตอนใหม่</translation>
         </message>
         <message>
-            <source>Saved comics and novels are checked in the background while SCANCORE is open.</source>
-            <translation>การ์ตูนและนิยายที่บันทึกไว้จะถูกตรวจในเบื้องหลังขณะ SCANCORE เปิดอยู่</translation>
+            <source>Saved comics and novels are checked in the background while MAN is open.</source>
+            <translation>การ์ตูนและนิยายที่บันทึกไว้จะถูกตรวจในเบื้องหลังขณะ MAN เปิดอยู่</translation>
         </message>
         <message>
             <source>Never</source>
@@ -6273,12 +6289,12 @@
             <translation>จะแสดงในการแจ้งเตือนเสมอ ตัวเลือกนี้จะแสดงในการแจ้งเตือนของระบบด้วย</translation>
         </message>
         <message>
-            <source>Announcements from SCANCORE</source>
-            <translation>ประกาศจาก SCANCORE</translation>
+            <source>Announcements from MAN</source>
+            <translation>ประกาศจาก MAN</translation>
         </message>
         <message>
-            <source>News about SCANCORE from scancore.onl, in Notifications as soon as they are posted.</source>
-            <translation>ข่าวเกี่ยวกับ SCANCORE จาก scancore.onl ในการแจ้งเตือนทันทีที่โพสต์</translation>
+            <source>News about MAN from scancore.onl, in Notifications as soon as they are posted.</source>
+            <translation>ข่าวเกี่ยวกับ MAN จาก scancore.onl ในการแจ้งเตือนทันทีที่โพสต์</translation>
         </message>
         <message>
             <source>Which series are checked</source>
@@ -6361,12 +6377,12 @@
             <translation>ให้การตรวจหาอัปเดตและการดาวน์โหลดทำงานต่อในเบื้องหลัง</translation>
         </message>
         <message>
-            <source>Battery optimisation stops SCANCORE in the background</source>
-            <translation>การประหยัดแบตเตอรี่หยุด SCANCORE ในเบื้องหลัง</translation>
+            <source>Battery optimisation stops MAN in the background</source>
+            <translation>การประหยัดแบตเตอรี่หยุด MAN ในเบื้องหลัง</translation>
         </message>
         <message>
-            <source>SCANCORE can run in the background</source>
-            <translation>SCANCORE ทำงานในเบื้องหลังได้</translation>
+            <source>MAN can run in the background</source>
+            <translation>MAN ทำงานในเบื้องหลังได้</translation>
         </message>
         <message>
             <source>Android closes it soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops.</source>
@@ -6485,20 +6501,20 @@
             <translation>ตรวจหาตอนและอีพิโสดใหม่</translation>
         </message>
         <message>
-            <source>Saved comics, novels and anime are checked in the background while SCANCORE is open.</source>
-            <translation>คอมิก นิยาย และอนิเมะที่บันทึกไว้จะถูกตรวจในเบื้องหลังขณะที่ SCANCORE เปิดอยู่</translation>
+            <source>Saved comics, novels and anime are checked in the background while MAN is open.</source>
+            <translation>คอมิก นิยาย และอนิเมะที่บันทึกไว้จะถูกตรวจในเบื้องหลังขณะที่ MAN เปิดอยู่</translation>
         </message>
         <message>
             <source>Notify me about new chapters and episodes</source>
             <translation>แจ้งเตือนตอนและอีพิโสดใหม่</translation>
         </message>
         <message>
-            <source>Android is not showing SCANCORE's notifications</source>
-            <translation>Android ไม่ได้แสดงการแจ้งเตือนของ SCANCORE</translation>
+            <source>Android is not showing MAN's notifications</source>
+            <translation>Android ไม่ได้แสดงการแจ้งเตือนของ MAN</translation>
         </message>
         <message>
-            <source>Allow them, or switch them back on in Android's settings for SCANCORE.</source>
-            <translation>อนุญาต หรือเปิดอีกครั้งในการตั้งค่า Android สำหรับ SCANCORE</translation>
+            <source>Allow them, or switch them back on in Android's settings for MAN.</source>
+            <translation>อนุญาต หรือเปิดอีกครั้งในการตั้งค่า Android สำหรับ MAN</translation>
         </message>
         <message>
             <source>Skip series not due a chapter yet</source>
@@ -6511,6 +6527,10 @@
         <message>
             <source>Rename, reorder or hide any list, and add your own. A hidden list's series stay on it and under All. Reading, Plan to read, On hold, Completed and Dropped keep their meaning for trackers and backups whatever they are called.</source>
             <translation>เปลี่ยนชื่อ จัดลำดับ หรือซ่อนรายการใดก็ได้ และเพิ่มรายการของคุณเอง เรื่องในรายการที่ซ่อนยังอยู่ในรายการนั้นและใน ทั้งหมด การอ่าน วางแผนจะอ่าน พักไว้ จบแล้ว และเลิกแล้ว ยังมีความหมายเดิมสำหรับตัวติดตามและไฟล์สำรองไม่ว่าจะตั้งชื่ออะไร</translation>
+        </message>
+        <message>
+            <source>Saved comics, novels and shows are checked in the background while MAN is open.</source>
+            <translation>ระบบจะตรวจสอบการ์ตูน นวนิยาย และรายการที่บันทึกไว้ในเบื้องหลังขณะที่ MAN เปิดอยู่</translation>
         </message>
     </context>
     <context>
@@ -6528,15 +6548,15 @@
             <translation>ปิด</translation>
         </message>
         <message>
-            <source>SCANCORE is built with this open-source software. Choose one to read its licence.</source>
-            <translation>SCANCORE สร้างด้วยซอฟต์แวร์โอเพนซอร์สเหล่านี้ เลือกหนึ่งรายการเพื่ออ่านสัญญาอนุญาต</translation>
+            <source>MAN is built with this open-source software. Choose one to read its licence.</source>
+            <translation>MAN สร้างด้วยซอฟต์แวร์โอเพนซอร์สเหล่านี้ เลือกหนึ่งรายการเพื่ออ่านสัญญาอนุญาต</translation>
         </message>
     </context>
     <context>
         <name>LockScreen</name>
         <message>
-            <source>SCANCORE is locked</source>
-            <translation>SCANCORE ถูกล็อก</translation>
+            <source>MAN is locked</source>
+            <translation>MAN ถูกล็อก</translation>
         </message>
         <message>
             <source>Too many tries. Try again in %1 s.</source>
@@ -6625,20 +6645,20 @@
             <translation>ใช้ธีมนี้หรือไม่</translation>
         </message>
         <message>
-            <source> replaces your custom theme and switches SCANCORE to it.</source>
-            <translation> จะแทนที่ธีมที่คุณกำหนดเองและเปลี่ยน SCANCORE เป็นธีมนี้</translation>
+            <source> replaces your custom theme and switches MAN to it.</source>
+            <translation> จะแทนที่ธีมที่คุณกำหนดเองและเปลี่ยน MAN เป็นธีมนี้</translation>
         </message>
         <message>
             <source>Use theme</source>
             <translation>ใช้ธีม</translation>
         </message>
         <message>
-            <source>Let SCANCORE run in the background?</source>
-            <translation>ให้ SCANCORE ทำงานในเบื้องหลังหรือไม่</translation>
+            <source>Let MAN run in the background?</source>
+            <translation>ให้ MAN ทำงานในเบื้องหลังหรือไม่</translation>
         </message>
         <message>
-            <source>Android's battery optimisation closes SCANCORE soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops. Android will ask you to allow it; you can change it later in Settings → Library.</source>
-            <translation>การประหยัดแบตเตอรี่ของ Android จะปิด SCANCORE ไม่นานหลังจากคุณออก จึงไม่ตรวจหาตอนใหม่ การดาวน์โหลดหยุดชั่วคราว และการอ่านออกเสียงหยุด Android จะขอให้คุณอนุญาต และเปลี่ยนภายหลังได้ใน การตั้งค่า → คลัง</translation>
+            <source>Android's battery optimisation closes MAN soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops. Android will ask you to allow it; you can change it later in Settings → Library.</source>
+            <translation>การประหยัดแบตเตอรี่ของ Android จะปิด MAN ไม่นานหลังจากคุณออก จึงไม่ตรวจหาตอนใหม่ การดาวน์โหลดหยุดชั่วคราว และการอ่านออกเสียงหยุด Android จะขอให้คุณอนุญาต และเปลี่ยนภายหลังได้ใน การตั้งค่า → คลัง</translation>
         </message>
         <message>
             <source>Allow</source>
@@ -7060,8 +7080,8 @@
             <translation>ค้นหาเพลง</translation>
         </message>
         <message>
-            <source>Add a repository of music extensions in Extensions, then install one. SCANCORE doesn't come with any.</source>
-            <translation>เพิ่มคลังส่วนขยายเพลงในหน้าส่วนขยาย แล้วติดตั้งสักตัว SCANCORE ไม่มีมาให้</translation>
+            <source>Add a repository of music extensions in Extensions, then install one. MAN doesn't come with any.</source>
+            <translation>เพิ่มคลังส่วนขยายเพลงในหน้าส่วนขยาย แล้วติดตั้งสักตัว MAN ไม่มีมาให้</translation>
         </message>
         <message>
             <source>These extensions have no list of their own; search them above.</source>
@@ -7075,8 +7095,8 @@
     <context>
         <name>NativePlayer</name>
         <message>
-            <source>This copy of SCANCORE has no video player for anime from extensions.</source>
-            <translation>SCANCORE ชุดนี้ไม่มีเครื่องเล่นวิดีโอสำหรับอนิเมะจากส่วนขยาย</translation>
+            <source>This copy of MAN has no video player for anime from extensions.</source>
+            <translation>MAN ชุดนี้ไม่มีเครื่องเล่นวิดีโอสำหรับอนิเมะจากส่วนขยาย</translation>
         </message>
         <message>
             <source>Play</source>
@@ -7197,6 +7217,10 @@
         <message>
             <source>Sharpen (Anime4K)</source>
             <translation>ทำให้คม (Anime4K)</translation>
+        </message>
+        <message>
+            <source>This copy of MAN has no video player for shows from extensions.</source>
+            <translation>MAN ชุดนี้ไม่มีโปรแกรมเล่นวิดีโอสำหรับรายการจากส่วนขยาย</translation>
         </message>
     </context>
     <context>
@@ -8063,8 +8087,8 @@
             <translation>กด Ctrl+K เพื่อค้นหาทุกอย่างหรือไปที่ใดก็ได้</translation>
         </message>
         <message>
-            <source>Add series to your library and SCANCORE checks them for new chapters.</source>
-            <translation>เพิ่มเรื่องในคลัง แล้ว SCANCORE จะตรวจหาตอนใหม่ให้</translation>
+            <source>Add series to your library and MAN checks them for new chapters.</source>
+            <translation>เพิ่มเรื่องในคลัง แล้ว MAN จะตรวจหาตอนใหม่ให้</translation>
         </message>
         <message>
             <source>Download chapters to read without a connection.</source>
@@ -8079,8 +8103,8 @@
             <translation>เริ่มสำรวจ</translation>
         </message>
         <message>
-            <source>This is optional. SCANCORE comes with its own built-in sources for comics, novels and anime, so you can skip this step and add a repository later if you want more.</source>
-            <translation>ขั้นตอนนี้ไม่บังคับ SCANCORE มีแหล่งในตัวสำหรับการ์ตูน นิยาย และอนิเมะอยู่แล้ว คุณจึงข้ามขั้นตอนนี้และเพิ่มคลังภายหลังได้หากต้องการมากกว่านี้</translation>
+            <source>This is optional. MAN comes with its own built-in sources for comics, novels and anime, so you can skip this step and add a repository later if you want more.</source>
+            <translation>ขั้นตอนนี้ไม่บังคับ MAN มีแหล่งในตัวสำหรับการ์ตูน นิยาย และอนิเมะอยู่แล้ว คุณจึงข้ามขั้นตอนนี้และเพิ่มคลังภายหลังได้หากต้องการมากกว่านี้</translation>
         </message>
         <message>
             <source>Reading comics</source>
@@ -8115,8 +8139,8 @@
             <translation>เมื่อเรื่องในคลังของคุณมีตอนใหม่</translation>
         </message>
         <message>
-            <source>News from SCANCORE</source>
-            <translation>ข่าวจาก SCANCORE</translation>
+            <source>News from MAN</source>
+            <translation>ข่าวจาก MAN</translation>
         </message>
         <message>
             <source>Announcements from scancore.onl.</source>
@@ -8187,8 +8211,8 @@
             <translation>ข้าม</translation>
         </message>
         <message>
-            <source>Close the welcome and start using SCANCORE</source>
-            <translation>ปิดหน้าต้อนรับและเริ่มใช้ SCANCORE</translation>
+            <source>Close the welcome and start using MAN</source>
+            <translation>ปิดหน้าต้อนรับและเริ่มใช้ MAN</translation>
         </message>
         <message>
             <source>not now</source>
@@ -8311,8 +8335,8 @@
             <translation>ส่วนขยายและคลังที่เรื่องของคุณมาจากจะมาพร้อมไฟล์สำรอง เพื่อให้เปิดจากแหล่งเดิม</translation>
         </message>
         <message>
-            <source>SCANCORE comes with its own sources for comics, novels and anime. If you have a link to an extension repository, it can go here; the Extensions page takes one any time.</source>
-            <translation>SCANCORE มีแหล่งของตัวเองสำหรับการ์ตูน นิยาย และอนิเมะ ถ้ามีลิงก์คลังส่วนขยาย ใส่ที่นี่ได้ หน้าส่วนขยายก็รับได้ทุกเมื่อ</translation>
+            <source>MAN comes with its own sources for comics, novels and anime. If you have a link to an extension repository, it can go here; the Extensions page takes one any time.</source>
+            <translation>MAN มีแหล่งของตัวเองสำหรับการ์ตูน นิยาย และอนิเมะ ถ้ามีลิงก์คลังส่วนขยาย ใส่ที่นี่ได้ หน้าส่วนขยายก็รับได้ทุกเมื่อ</translation>
         </message>
         <message>
             <source>Glass</source>
@@ -8363,8 +8387,8 @@
             <translation>เข้าสู่ระบบหรือสร้างบัญชี</translation>
         </message>
         <message>
-            <source>New chapters of what you follow, and news from SCANCORE.</source>
-            <translation>ตอนใหม่ของเรื่องที่คุณติดตาม และข่าวจาก SCANCORE</translation>
+            <source>New chapters of what you follow, and news from MAN.</source>
+            <translation>ตอนใหม่ของเรื่องที่คุณติดตาม และข่าวจาก MAN</translation>
         </message>
         <message>
             <source>New chapters and episodes</source>
@@ -8775,8 +8799,8 @@
             <translation>แชร์</translation>
         </message>
         <message>
-            <source>Watch %1 with me in SCANCORE: join the party with the code %2</source>
-            <translation>มาดู %1 กับเราใน SCANCORE: เข้าร่วมปาร์ตี้ด้วยรหัส %2</translation>
+            <source>Watch %1 with me in MAN: join the party with the code %2</source>
+            <translation>มาดู %1 กับเราใน MAN: เข้าร่วมปาร์ตี้ด้วยรหัส %2</translation>
         </message>
         <message>
             <source>Watch party</source>
@@ -8872,8 +8896,8 @@
             <translation>ล็อกแอป</translation>
         </message>
         <message>
-            <source>Ask for a PIN when SCANCORE starts and after it has been away for a while.</source>
-            <translation>ถาม PIN เมื่อเปิด SCANCORE และหลังจากออกไปสักพัก</translation>
+            <source>Ask for a PIN when MAN starts and after it has been away for a while.</source>
+            <translation>ถาม PIN เมื่อเปิด MAN และหลังจากออกไปสักพัก</translation>
         </message>
         <message>
             <source> Fingerprint or face can unlock it too.</source>
@@ -8908,8 +8932,8 @@
             <translation>ล็อกอีกครั้ง</translation>
         </message>
         <message>
-            <source>After SCANCORE has been in the background this long.</source>
-            <translation>หลังจาก SCANCORE อยู่ในเบื้องหลังนานเท่านี้</translation>
+            <source>After MAN has been in the background this long.</source>
+            <translation>หลังจาก MAN อยู่ในเบื้องหลังนานเท่านี้</translation>
         </message>
         <message>
             <source>Only when it starts</source>
@@ -9142,8 +9166,8 @@
             <translation>นี่คือโฟลเดอร์รวมเรื่อง: เลือกในหมวดของตัวกรองแหล่งนี้เพื่อดู</translation>
         </message>
         <message>
-            <source>This folder has no comics SCANCORE can read (CBZ, CBR, CB7, PDF or streamed pages). Books in EPUB are under Novels.</source>
-            <translation>โฟลเดอร์นี้ไม่มีการ์ตูนที่ SCANCORE อ่านได้ (CBZ, CBR, CB7, PDF หรือหน้าแบบสตรีม) หนังสือ EPUB อยู่ในนิยาย</translation>
+            <source>This folder has no comics MAN can read (CBZ, CBR, CB7, PDF or streamed pages). Books in EPUB are under Novels.</source>
+            <translation>โฟลเดอร์นี้ไม่มีการ์ตูนที่ MAN อ่านได้ (CBZ, CBR, CB7, PDF หรือหน้าแบบสตรีม) หนังสือ EPUB อยู่ในนิยาย</translation>
         </message>
         <message>
             <source>This book is not in EPUB.</source>
@@ -10317,8 +10341,8 @@
             <translation>ปิด</translation>
         </message>
         <message>
-            <source>SCANCORE · MUSIC</source>
-            <translation>SCANCORE · เพลง</translation>
+            <source>MAN · MUSIC</source>
+            <translation>MAN · เพลง</translation>
         </message>
         <message>
             <source>Position</source>
@@ -10523,16 +10547,16 @@
             <translation>ธีม</translation>
         </message>
         <message>
-            <source> is on. Restart SCANCORE to make the window see-through.</source>
-            <translation> เปิดอยู่ รีสตาร์ท SCANCORE เพื่อให้หน้าต่างโปร่งใส</translation>
+            <source> is on. Restart MAN to make the window see-through.</source>
+            <translation> เปิดอยู่ รีสตาร์ท MAN เพื่อให้หน้าต่างโปร่งใส</translation>
         </message>
         <message>
             <source> is on</source>
             <translation> เปิดอยู่</translation>
         </message>
         <message>
-            <source>SCANCORE does not open browser checks for its own site or your sync server.</source>
-            <translation>SCANCORE ไม่เปิดการตรวจสอบเบราว์เซอร์สำหรับเว็บไซต์ของตัวเองหรือเซิร์ฟเวอร์ซิงก์ของคุณ</translation>
+            <source>MAN does not open browser checks for its own site or your sync server.</source>
+            <translation>MAN ไม่เปิดการตรวจสอบเบราว์เซอร์สำหรับเว็บไซต์ของตัวเองหรือเซิร์ฟเวอร์ซิงก์ของคุณ</translation>
         </message>
         <message>
             <source>Popular ongoing</source>
@@ -10592,8 +10616,8 @@
             <translation>ยังไม่มี: สิ่งที่คุณอ่านและดูจะแสดงที่นี่</translation>
         </message>
         <message>
-            <source>Open SCANCORE</source>
-            <translation>เปิด SCANCORE</translation>
+            <source>Open MAN</source>
+            <translation>เปิด MAN</translation>
         </message>
         <message>
             <source>1 new chapter</source>
@@ -11052,8 +11076,8 @@
             <translation>%1 ตอน</translation>
         </message>
         <message>
-            <source>Added to your library. SCANCORE checks it for new chapters.</source>
-            <translation>เพิ่มในคลังแล้ว SCANCORE จะตรวจหาตอนใหม่ให้</translation>
+            <source>Added to your library. MAN checks it for new chapters.</source>
+            <translation>เพิ่มในคลังแล้ว MAN จะตรวจหาตอนใหม่ให้</translation>
         </message>
         <message>
             <source>View</source>
@@ -11290,8 +11314,8 @@
             <translation>แหล่ง</translation>
         </message>
         <message>
-            <source>The sites SCANCORE reads from</source>
-            <translation>เว็บไซต์ที่ SCANCORE อ่าน</translation>
+            <source>The sites MAN reads from</source>
+            <translation>เว็บไซต์ที่ MAN อ่าน</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -11502,8 +11526,8 @@
             <translation> บัญชี</translation>
         </message>
         <message>
-            <source>SCANCORE </source>
-            <translation>SCANCORE </translation>
+            <source>MAN </source>
+            <translation>MAN </translation>
         </message>
         <message>
             <source> · Medium Dev</source>
@@ -11774,8 +11798,8 @@
             <translation>แหล่ง</translation>
         </message>
         <message>
-            <source>The sites SCANCORE reads from</source>
-            <translation>เว็บไซต์ที่ SCANCORE อ่าน</translation>
+            <source>The sites MAN reads from</source>
+            <translation>เว็บไซต์ที่ MAN อ่าน</translation>
         </message>
         <message>
             <source>Sources updated to version </source>
@@ -11822,8 +11846,8 @@
             <translation>เพิ่มคลัง</translation>
         </message>
         <message>
-            <source>Paste a repository link, or open one from a repository's page with SCANCORE.</source>
-            <translation>วางลิงก์คลัง หรือเปิดจากหน้าของคลังด้วย SCANCORE</translation>
+            <source>Paste a repository link, or open one from a repository's page with MAN.</source>
+            <translation>วางลิงก์คลัง หรือเปิดจากหน้าของคลังด้วย MAN</translation>
         </message>
         <message>
             <source>Add</source>
@@ -11834,8 +11858,8 @@
             <translation>อัปเดตส่วนขยายอัตโนมัติ</translation>
         </message>
         <message>
-            <source>Installs updates signed by keys you already trust when SCANCORE checks its repositories.</source>
-            <translation>ติดตั้งการอัปเดตที่ลงนามด้วยคีย์ที่คุณเชื่อถืออยู่แล้วเมื่อ SCANCORE ตรวจคลัง</translation>
+            <source>Installs updates signed by keys you already trust when MAN checks its repositories.</source>
+            <translation>ติดตั้งการอัปเดตที่ลงนามด้วยคีย์ที่คุณเชื่อถืออยู่แล้วเมื่อ MAN ตรวจคลัง</translation>
         </message>
         <message>
             <source>On this device</source>
@@ -11862,8 +11886,8 @@
             <translation>เพิ่มโฟลเดอร์</translation>
         </message>
         <message>
-            <source>Nothing is copied: SCANCORE reads the files where they are.</source>
-            <translation>ไม่มีการคัดลอก: SCANCORE อ่านไฟล์จากที่เดิม</translation>
+            <source>Nothing is copied: MAN reads the files where they are.</source>
+            <translation>ไม่มีการคัดลอก: MAN อ่านไฟล์จากที่เดิม</translation>
         </message>
         <message>
             <source>Add folder</source>
@@ -11886,8 +11910,8 @@
             <translation>รายการแหล่ง</translation>
         </message>
         <message>
-            <source>Site addresses and availability come from the SCANCORE repository, so a moved or broken site can be fixed without a new release.</source>
-            <translation>ที่อยู่เว็บไซต์และสถานะมาจากคลังโค้ดของ SCANCORE เว็บไซต์ที่ย้ายหรือเสียจึงแก้ได้โดยไม่ต้องออกรุ่นใหม่</translation>
+            <source>Site addresses and availability come from the MAN repository, so a moved or broken site can be fixed without a new release.</source>
+            <translation>ที่อยู่เว็บไซต์และสถานะมาจากคลังโค้ดของ MAN เว็บไซต์ที่ย้ายหรือเสียจึงแก้ได้โดยไม่ต้องออกรุ่นใหม่</translation>
         </message>
         <message>
             <source>Version </source>
@@ -11942,8 +11966,8 @@
             <translation>ติดตั้งแล้ว ส่วนขยายจากคลังที่คุณเพิ่มจะทำงานในนี้</translation>
         </message>
         <message>
-            <source>About 100 MB. Needed to run extensions on this computer; SCANCORE downloads it into the app data folder.</source>
-            <translation>ประมาณ 100 MB จำเป็นสำหรับรันส่วนขยายบนคอมพิวเตอร์นี้ SCANCORE จะดาวน์โหลดลงในโฟลเดอร์ข้อมูลแอป</translation>
+            <source>About 100 MB. Needed to run extensions on this computer; MAN downloads it into the app data folder.</source>
+            <translation>ประมาณ 100 MB จำเป็นสำหรับรันส่วนขยายบนคอมพิวเตอร์นี้ MAN จะดาวน์โหลดลงในโฟลเดอร์ข้อมูลแอป</translation>
         </message>
         <message>
             <source>Install</source>
@@ -12126,8 +12150,8 @@
             <translation>ทั้งหมดในตารางเดียว</translation>
         </message>
         <message>
-            <source>Extensions come from repositories you add. SCANCORE has none of its own.</source>
-            <translation>ส่วนขยายมาจากคลังที่คุณเพิ่ม SCANCORE ไม่มีคลังของตัวเอง</translation>
+            <source>Extensions come from repositories you add. MAN has none of its own.</source>
+            <translation>ส่วนขยายมาจากคลังที่คุณเพิ่ม MAN ไม่มีคลังของตัวเอง</translation>
         </message>
         <message>
             <source>Pick them from “More sources” on the Novels page; pasted book links from any of them open directly.</source>
@@ -12279,8 +12303,8 @@
             <translation>ข้อมูลสำรอง</translation>
         </message>
         <message>
-            <source>Restoring replaces what is on this device when SCANCORE next starts.</source>
-            <translation>การกู้คืนจะแทนที่ข้อมูลบนอุปกรณ์นี้เมื่อ SCANCORE เริ่มครั้งถัดไป</translation>
+            <source>Restoring replaces what is on this device when MAN next starts.</source>
+            <translation>การกู้คืนจะแทนที่ข้อมูลบนอุปกรณ์นี้เมื่อ MAN เริ่มครั้งถัดไป</translation>
         </message>
         <message>
             <source>Back up everything</source>
@@ -12299,8 +12323,8 @@
             <translation>กู้คืน</translation>
         </message>
         <message>
-            <source>SCANCORE backup (*.scancore)</source>
-            <translation>ข้อมูลสำรอง SCANCORE (*.scancore)</translation>
+            <source>MAN backup (*.scancore)</source>
+            <translation>ข้อมูลสำรอง MAN (*.scancore)</translation>
         </message>
         <message>
             <source>Backup saved</source>
@@ -12313,6 +12337,10 @@
         <message>
             <source>Covers and pages you have viewed, kept so they load instantly next time. The oldest are removed first when it is full. Covers of your library and of what you read lately are kept apart and stay.</source>
             <translation>ปกและหน้าที่คุณเคยดู เก็บไว้ให้โหลดทันทีครั้งหน้า เมื่อเต็มจะลบอันเก่าสุดก่อน ปกในคลังและเรื่องที่อ่านล่าสุดจะเก็บแยกไว้และคงอยู่</translation>
+        </message>
+        <message>
+            <source>Your library, history, reading positions and settings in a MAN backup. Downloaded media files are stored separately.</source>
+            <translation>คลัง ประวัติ ตำแหน่งการอ่าน และการตั้งค่าของคุณในข้อมูลสำรองของ MAN ไฟล์สื่อที่ดาวน์โหลดจะจัดเก็บแยกต่างหาก</translation>
         </message>
     </context>
     <context>
@@ -12441,8 +12469,8 @@
             <translation>หลังจาก %1 อ่านต่อจาก%2</translation>
         </message>
         <message>
-            <source>From SCANCORE's list</source>
-            <translation>จากรายการของ SCANCORE</translation>
+            <source>From MAN's list</source>
+            <translation>จากรายการของ MAN</translation>
         </message>
         <message>
             <source>Suggested by readers</source>
@@ -12726,8 +12754,8 @@
             <translation>มองเห็นเดสก์ท็อปผ่านหน้าต่าง</translation>
         </message>
         <message>
-            <source>Takes effect when SCANCORE restarts.</source>
-            <translation>มีผลเมื่อเริ่ม SCANCORE ใหม่</translation>
+            <source>Takes effect when MAN restarts.</source>
+            <translation>มีผลเมื่อเริ่ม MAN ใหม่</translation>
         </message>
         <message>
             <source>See your desktop through the window. Takes effect after a restart.</source>
@@ -12746,8 +12774,8 @@
             <translation>เบื้องหลัง</translation>
         </message>
         <message>
-            <source>PNG, JPEG, GIF or WebP, up to 40 MB. SCANCORE keeps its own copy. Animated backgrounds pause while a reader or the player is open.</source>
-            <translation>PNG, JPEG, GIF หรือ WebP ไม่เกิน 40 MB SCANCORE เก็บสำเนาของตนเอง พื้นหลังเคลื่อนไหวจะหยุดขณะเปิดตัวอ่านหรือเครื่องเล่น</translation>
+            <source>PNG, JPEG, GIF or WebP, up to 40 MB. MAN keeps its own copy. Animated backgrounds pause while a reader or the player is open.</source>
+            <translation>PNG, JPEG, GIF หรือ WebP ไม่เกิน 40 MB MAN เก็บสำเนาของตนเอง พื้นหลังเคลื่อนไหวจะหยุดขณะเปิดตัวอ่านหรือเครื่องเล่น</translation>
         </message>
         <message>
             <source>Background picture</source>
@@ -12810,8 +12838,8 @@
             <translation>แกลเลอรี</translation>
         </message>
         <message>
-            <source>the themes folder of the SCANCORE repository.</source>
-            <translation>โฟลเดอร์ themes ในคลังโค้ดของ SCANCORE</translation>
+            <source>the themes folder of the MAN repository.</source>
+            <translation>โฟลเดอร์ themes ในคลังโค้ดของ MAN</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -12874,8 +12902,8 @@
             <translation>ไฟล์ทั้งหมด (*)</translation>
         </message>
         <message>
-            <source>SCANCORE theme (*.sct)</source>
-            <translation>ธีม SCANCORE (*.sct)</translation>
+            <source>MAN theme (*.sct)</source>
+            <translation>ธีม MAN (*.sct)</translation>
         </message>
         <message>
             <source>Saved </source>
@@ -12929,8 +12957,8 @@
             <translation>ลงชื่อเข้าใช้ในหน้าที่เปิดขึ้น แล้ววางโทเค็นที่แสดง</translation>
         </message>
         <message>
-            <source>Waiting for you to allow SCANCORE on the page that opened…</source>
-            <translation>รอให้คุณอนุญาต SCANCORE ในหน้าที่เปิดขึ้น…</translation>
+            <source>Waiting for you to allow MAN on the page that opened…</source>
+            <translation>รอให้คุณอนุญาต MAN ในหน้าที่เปิดขึ้น…</translation>
         </message>
         <message>
             <source>Waiting for you to sign in on the page that opened…</source>
@@ -12973,12 +13001,12 @@
             <translation>ใช้การลงชื่อเข้าใช้</translation>
         </message>
         <message>
-            <source>%1 signed SCANCORE out, so progress is not reaching it. Connect again.</source>
-            <translation>%1 ออกจากระบบ SCANCORE แล้ว ความคืบหน้าจึงไม่ส่งไปที่นั่น เชื่อมต่ออีกครั้ง</translation>
+            <source>%1 signed MAN out, so progress is not reaching it. Connect again.</source>
+            <translation>%1 ออกจากระบบ MAN แล้ว ความคืบหน้าจึงไม่ส่งไปที่นั่น เชื่อมต่ออีกครั้ง</translation>
         </message>
         <message>
-            <source>Sign in to AniList and allow SCANCORE; this closes by itself.</source>
-            <translation>ลงชื่อเข้าใช้ AniList และอนุญาต SCANCORE จะปิดเอง</translation>
+            <source>Sign in to AniList and allow MAN; this closes by itself.</source>
+            <translation>ลงชื่อเข้าใช้ AniList และอนุญาต MAN จะปิดเอง</translation>
         </message>
         <message>
             <source>Connect again</source>
@@ -13244,8 +13272,8 @@
     <context>
         <name>UpdateBanner</name>
         <message>
-            <source>SCANCORE </source>
-            <translation>SCANCORE </translation>
+            <source>MAN </source>
+            <translation>MAN </translation>
         </message>
         <message>
             <source> is ready</source>
@@ -13276,8 +13304,8 @@
             <translation>ภายหลัง</translation>
         </message>
         <message>
-            <source>SCANCORE %1 is installed in another folder</source>
-            <translation>SCANCORE %1 ติดตั้งอยู่ในโฟลเดอร์อื่น</translation>
+            <source>MAN %1 is installed in another folder</source>
+            <translation>MAN %1 ติดตั้งอยู่ในโฟลเดอร์อื่น</translation>
         </message>
         <message>
             <source>This copy is %1. Open the new one; you can uninstall this one after.</source>
@@ -13370,8 +13398,8 @@
             <translation>เซิร์ฟเวอร์ในตัว</translation>
         </message>
         <message>
-            <source>The player SCANCORE has without extensions</source>
-            <translation>เครื่องเล่นที่ SCANCORE มีโดยไม่ต้องใช้ส่วนขยาย</translation>
+            <source>The player MAN has without extensions</source>
+            <translation>เครื่องเล่นที่ MAN มีโดยไม่ต้องใช้ส่วนขยาย</translation>
         </message>
         <message>
             <source>Back</source>
@@ -13469,32 +13497,32 @@
             <translation>เล่นต่อจาก </translation>
         </message>
         <message>
-            <source>This copy of SCANCORE cannot play this video</source>
-            <translation>SCANCORE ชุดนี้เล่นวิดีโอนี้ไม่ได้</translation>
+            <source>This copy of MAN cannot play this video</source>
+            <translation>MAN ชุดนี้เล่นวิดีโอนี้ไม่ได้</translation>
         </message>
         <message>
             <source>Its built-in browser lacks the H.264 video codec. Watch this episode in your browser, or use </source>
             <translation>เบราว์เซอร์ในตัวไม่มีตัวถอดรหัส H.264 ดูตอนนี้ในเบราว์เซอร์ของคุณ หรือใช้ </translation>
         </message>
         <message>
-            <source>the SCANCORE Flatpak or your distribution's package, which include it.</source>
-            <translation>SCANCORE แบบ Flatpak หรือแพ็กเกจของดิสโทรของคุณ ซึ่งมีตัวถอดรหัสนี้</translation>
+            <source>the MAN Flatpak or your distribution's package, which include it.</source>
+            <translation>MAN แบบ Flatpak หรือแพ็กเกจของดิสโทรของคุณ ซึ่งมีตัวถอดรหัสนี้</translation>
         </message>
         <message>
             <source>Open in browser</source>
             <translation>เปิดในเบราว์เซอร์</translation>
         </message>
         <message>
-            <source>Get SCANCORE</source>
-            <translation>รับ SCANCORE</translation>
+            <source>Get MAN</source>
+            <translation>รับ MAN</translation>
         </message>
         <message>
             <source>Looking for %1 on your anime sources…</source>
             <translation>กำลังค้นหา %1 ในแหล่งอนิเมะของคุณ…</translation>
         </message>
         <message>
-            <source>This build of SCANCORE has no embedded browser, which the ReAnime player needs.</source>
-            <translation>SCANCORE รุ่นนี้ไม่มีเบราว์เซอร์ในตัวที่เครื่องเล่น ReAnime ต้องใช้</translation>
+            <source>This build of MAN has no embedded browser, which the ReAnime player needs.</source>
+            <translation>MAN รุ่นนี้ไม่มีเบราว์เซอร์ในตัวที่เครื่องเล่น ReAnime ต้องใช้</translation>
         </message>
         <message>
             <source>Try again</source>
@@ -13581,8 +13609,8 @@
             <translation>เพิ่มเติม…</translation>
         </message>
         <message>
-            <source>Keep SCANCORE open while it plays there: the video comes through it.</source>
-            <translation>เปิด SCANCORE ไว้ขณะที่เล่นอยู่ที่นั่น: วิดีโอผ่าน SCANCORE</translation>
+            <source>Keep MAN open while it plays there: the video comes through it.</source>
+            <translation>เปิด MAN ไว้ขณะที่เล่นอยู่ที่นั่น: วิดีโอผ่าน MAN</translation>
         </message>
         <message>
             <source>The party is over.</source>
@@ -13804,8 +13832,8 @@
             <translation>%1 %2</translation>
         </message>
         <message>
-            <source>SCANCORE Wrapped </source>
-            <translation>SCANCORE Wrapped </translation>
+            <source>MAN Wrapped </source>
+            <translation>MAN Wrapped </translation>
         </message>
         <message>
             <source>Close</source>
@@ -13936,8 +13964,8 @@
             <translation>เรื่องแรกที่คุณจบบางตอน เมื่อ </translation>
         </message>
         <message>
-            <source>My %1 in SCANCORE</source>
-            <translation>%1 ของฉันใน SCANCORE</translation>
+            <source>My %1 in MAN</source>
+            <translation>%1 ของฉันใน MAN</translation>
         </message>
         <message>
             <source>Top series</source>
@@ -14391,8 +14419,8 @@
             <translation>ตอนที่คุณจบและเวลาที่ใช้อ่านและดูจะแสดงที่นี่</translation>
         </message>
         <message>
-            <source> in SCANCORE</source>
-            <translation> ใน SCANCORE</translation>
+            <source> in MAN</source>
+            <translation> ใน MAN</translation>
         </message>
         <message>
             <source>You spent </source>
@@ -14496,8 +14524,8 @@
     <context>
         <name>sc::App</name>
         <message>
-            <source>SCANCORE %1 is available</source>
-            <translation>SCANCORE %1 พร้อมให้ใช้งาน</translation>
+            <source>MAN %1 is available</source>
+            <translation>MAN %1 พร้อมให้ใช้งาน</translation>
         </message>
         <message>
             <source>See what is new and update.</source>
@@ -14574,8 +14602,8 @@
     <context>
         <name>sc::Lock</name>
         <message>
-            <source>Unlock SCANCORE</source>
-            <translation>ปลดล็อก SCANCORE</translation>
+            <source>Unlock MAN</source>
+            <translation>ปลดล็อก MAN</translation>
         </message>
         <message>
             <source>Use PIN</source>
@@ -15650,6 +15678,24 @@
         <message>
             <source>Unpin</source>
             <translation>เลิกปักหมุด</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfilesSettings</name>
+        <message>
+            <source>Each profile has its own library, progress, history, settings, sync account and site sign-ins. Extensions are shared. Switching starts MAN again.</source>
+            <translation>แต่ละโปรไฟล์มีคลัง ความคืบหน้า ประวัติ การตั้งค่า บัญชีซิงก์ และการเข้าสู่ระบบไซต์ของตัวเอง ส่วนขยายใช้ร่วมกัน เมื่อสลับ MAN จะเริ่มใหม่</translation>
+        </message>
+        <message>
+            <source> On this device MAN closes, and opens on the new profile.</source>
+            <translation> บนอุปกรณ์นี้ MAN จะปิดแล้วเปิดด้วยโปรไฟล์ใหม่</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundCloudHub</name>
+        <message>
+            <source>Enter the eight digits from your browser. This session ends when you close MAN.</source>
+            <translation>ป้อนตัวเลขแปดหลักจากเบราว์เซอร์ของคุณ เซสชันนี้จะสิ้นสุดเมื่อคุณปิด MAN</translation>
         </message>
     </context>
 </TS>

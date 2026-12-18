@@ -50,7 +50,7 @@ QVariantMap account(const QString &key) { return Database::pref(QStringLiteral("
 void setAccount(const QString &key, const QVariantMap &value) { Database::setPref(QStringLiteral("tracker.") + key, value); }
 
 Error signedOut(const QString &label) {
-    return Error(QStringLiteral("%1 signed SCANCORE out. Connect again in Settings → Connections.").arg(label), 401);
+    return Error(QStringLiteral("%1 signed MAN out. Connect again in Settings → Connections.").arg(label), 401);
 }
 
 // Shikimori and Bangumi ask every app to say who it is.

@@ -80,8 +80,8 @@
             <translation>Yardım ve topluluk</translation>
         </message>
         <message>
-            <source>The SCANCORE website</source>
-            <translation>SCANCORE web sitesi</translation>
+            <source>The MAN website</source>
+            <translation>MAN web sitesi</translation>
         </message>
         <message>
             <source>Discord</source>
@@ -112,8 +112,8 @@
             <translation>Lisanslar</translation>
         </message>
         <message>
-            <source>The open-source software inside SCANCORE</source>
-            <translation>SCANCORE&apos;un içindeki açık kaynak yazılımlar</translation>
+            <source>The open-source software inside MAN</source>
+            <translation>MAN&apos;un içindeki açık kaynak yazılımlar</translation>
         </message>
         <message>
             <source>Keyboard shortcuts</source>
@@ -170,6 +170,10 @@
         <message>
             <source>To send to the developer when something goes wrong</source>
             <translation>Bir şeyler ters gittiğinde geliştiriciye göndermek için</translation>
+        </message>
+        <message>
+            <source>M: manga, manhwa, manhua &amp; music · A: anime · N: novels</source>
+            <translation>M: manga, manhwa, manhua ve müzik · A: anime · N: romanlar</translation>
         </message>
     </context>
     <context>
@@ -267,8 +271,8 @@
             <translation>Kitaplığın ve okuma ilerlemen bu cihazda kalır. Yeniden oturum açana kadar eşitleme durur.</translation>
         </message>
         <message>
-            <source>The SCANCORE sync server keeps your account, library, progress and activity on a computer, NAS or server of your own. </source>
-            <translation>SCANCORE eşitleme sunucusu hesabını, kitaplığını, ilerlemeni ve etkinliğini kendi bilgisayarında, NAS&apos;ında veya sunucunda tutar. </translation>
+            <source>The MAN sync server keeps your account, library, progress and activity on a computer, NAS or server of your own. </source>
+            <translation>MAN eşitleme sunucusu hesabını, kitaplığını, ilerlemeni ve etkinliğini kendi bilgisayarında, NAS&apos;ında veya sunucunda tutar. </translation>
         </message>
         <message>
             <source>Start it with one Docker command (see How to set it up), then enter its address and sign in here.</source>
@@ -355,8 +359,8 @@
             <translation>. Oradakiler kalır, bu yüzden diğer cihazlar kendi kopyalarını korur.</translation>
         </message>
         <message>
-            <source>Keep a SCANCORE folder on any WebDAV server, such as Nextcloud, ownCloud, Synology or Koofr. </source>
-            <translation>Nextcloud, ownCloud, Synology veya Koofr gibi herhangi bir WebDAV sunucusunda bir SCANCORE klasörü tut. </translation>
+            <source>Keep a MAN folder on any WebDAV server, such as Nextcloud, ownCloud, Synology or Koofr. </source>
+            <translation>Nextcloud, ownCloud, Synology veya Koofr gibi herhangi bir WebDAV sunucusunda bir MAN klasörü tut. </translation>
         </message>
         <message>
             <source>Every device you connect to it syncs with the others, no account needed.</source>
@@ -395,8 +399,8 @@
             <translation>Syncthing, Dropbox, OneDrive, iCloud Drive veya Nextcloud&apos;un bilgisayarlarında aynı tuttuğu bir klasör seç. </translation>
         </message>
         <message>
-            <source>SCANCORE keeps a small file for each device in it and reads the others&apos;.</source>
-            <translation>SCANCORE içinde her cihaz için küçük bir dosya tutar ve diğerlerininkini okur.</translation>
+            <source>MAN keeps a small file for each device in it and reads the others&apos;.</source>
+            <translation>MAN içinde her cihaz için küçük bir dosya tutar ve diğerlerininkini okur.</translation>
         </message>
         <message>
             <source>Choose folder</source>
@@ -598,8 +602,8 @@
             <translation>12 ay</translation>
         </message>
         <message>
-            <source>Time counts while SCANCORE is in use: in a reader, playing an episode, or browsing. Chapters finished before time was kept come from your reading history.</source>
-            <translation>SCANCORE kullanılırken süre sayılır: okuyucuda, bir bölüm oynatırken veya göz atarken. Süre tutulmadan önce bitirilen bölümler okuma geçmişinden gelir.</translation>
+            <source>Time counts while MAN is in use: in a reader, playing an episode, or browsing. Chapters finished before time was kept come from your reading history.</source>
+            <translation>MAN kullanılırken süre sayılır: okuyucuda, bir bölüm oynatırken veya göz atarken. Süre tutulmadan önce bitirilen bölümler okuma geçmişinden gelir.</translation>
         </message>
         <message>
             <source>Friends</source>
@@ -811,8 +815,8 @@
             <translation>Bağlanıyor…</translation>
         </message>
         <message>
-            <source>Sign in and allow SCANCORE; this page closes by itself.</source>
-            <translation>Giriş yap ve SCANCORE'a izin ver; bu sayfa kendiliğinden kapanır.</translation>
+            <source>Sign in and allow MAN; this page closes by itself.</source>
+            <translation>Giriş yap ve MAN'a izin ver; bu sayfa kendiliğinden kapanır.</translation>
         </message>
     </context>
     <context>
@@ -1197,8 +1201,8 @@
             <translation>İzlendi: izlenmedi olarak işaretle</translation>
         </message>
         <message>
-            <source>Added to your library. SCANCORE checks it for new episodes.</source>
-            <translation>Kitaplığına eklendi. SCANCORE yeni bölümleri kontrol edecek.</translation>
+            <source>Added to your library. MAN checks it for new episodes.</source>
+            <translation>Kitaplığına eklendi. MAN yeni bölümleri kontrol edecek.</translation>
         </message>
         <message>
             <source>View</source>
@@ -1486,8 +1490,8 @@
             <translation>Altyazılar</translation>
         </message>
         <message>
-            <source>For SCANCORE's player. Subtitles with their own styling keep it, apart from the size.</source>
-            <translation>SCANCORE oynatıcısı için. Kendi stili olan altyazılar boyut dışında stillerini korur.</translation>
+            <source>For MAN's player. Subtitles with their own styling keep it, apart from the size.</source>
+            <translation>MAN oynatıcısı için. Kendi stili olan altyazılar boyut dışında stillerini korur.</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1622,8 +1626,8 @@
             <translation>Hareketler</translation>
         </message>
         <message>
-            <source>A tap shows or hides the controls. Brightness changes only while SCANCORE is open.</source>
-            <translation>Bir dokunuş kontrolleri gösterir veya gizler. Parlaklık yalnızca SCANCORE açıkken değişir.</translation>
+            <source>A tap shows or hides the controls. Brightness changes only while MAN is open.</source>
+            <translation>Bir dokunuş kontrolleri gösterir veya gizler. Parlaklık yalnızca MAN açıkken değişir.</translation>
         </message>
         <message>
             <source>Swipe for brightness, volume and seeking</source>
@@ -3063,8 +3067,8 @@
             <translation>Gizli modu aç</translation>
         </message>
         <message>
-            <source>Lock SCANCORE</source>
-            <translation>SCANCORE&apos;u kilitle</translation>
+            <source>Lock MAN</source>
+            <translation>MAN&apos;u kilitle</translation>
         </message>
         <message>
             <source>Sync with scancore.onl</source>
@@ -3156,8 +3160,8 @@
             <translation>Bir bölümü bitirmek, bağladığın her takip hizmetinde seriyi ilerletir. Animeler AniList kaydıyla, çizgi romanlar ve romanlar katalog kaydı veya adıyla eşleştirilir; birini sayfasından elle bağlayabilirsin.</translation>
         </message>
         <message>
-            <source>This copy of SCANCORE was built without AniList, MyAnimeList and Comick ids, so tracking is off. Official downloads have them.</source>
-            <translation>Bu SCANCORE kopyası AniList, MyAnimeList ve Comick kimlikleri olmadan derlendi, bu yüzden takip kapalı. Resmî indirmelerde vardır.</translation>
+            <source>This copy of MAN was built without AniList, MyAnimeList and Comick ids, so tracking is off. Official downloads have them.</source>
+            <translation>Bu MAN kopyası AniList, MyAnimeList ve Comick kimlikleri olmadan derlendi, bu yüzden takip kapalı. Resmî indirmelerde vardır.</translation>
         </message>
         <message>
             <source>Comics catalogue</source>
@@ -3196,8 +3200,8 @@
             <translation>Comick</translation>
         </message>
         <message>
-            <source>Keep your Comick library up to date, and bring it into SCANCORE.</source>
-            <translation>Comick kitaplığını güncel tut ve SCANCORE&apos;a getir.</translation>
+            <source>Keep your Comick library up to date, and bring it into MAN.</source>
+            <translation>Comick kitaplığını güncel tut ve MAN&apos;a getir.</translation>
         </message>
         <message>
             <source>Discord</source>
@@ -3514,8 +3518,8 @@
             <translation>Kopyalandı. Discord ya da GitHub'da geliştiriciye yazacağın mesaja yapıştır.</translation>
         </message>
         <message>
-            <source>SCANCORE closed unexpectedly</source>
-            <translation>SCANCORE beklenmedik şekilde kapandı</translation>
+            <source>MAN closed unexpectedly</source>
+            <translation>MAN beklenmedik şekilde kapandı</translation>
         </message>
         <message>
             <source>Crash report</source>
@@ -3530,8 +3534,8 @@
             <translation>Bu raporu geliştiriciye göndermek sorunun düzeltilmesine yardım eder. Uygulama sürümünü, sistemini, nerede durduğunu ve son günlüğü içerir: kütüphane, geçmiş ya da hesap bilgisi yok.</translation>
         </message>
         <message>
-            <source>Reports from times SCANCORE closed unexpectedly. Diagnostics hold the app's recent log, for problems that are not crashes.</source>
-            <translation>SCANCORE'un beklenmedik şekilde kapandığı zamanların raporları. Tanılama, çökme olmayan sorunlar için uygulamanın son günlüğünü içerir.</translation>
+            <source>Reports from times MAN closed unexpectedly. Diagnostics hold the app's recent log, for problems that are not crashes.</source>
+            <translation>MAN'un beklenmedik şekilde kapandığı zamanların raporları. Tanılama, çökme olmayan sorunlar için uygulamanın son günlüğünü içerir.</translation>
         </message>
         <message>
             <source>No crash reports. Good news.</source>
@@ -3550,8 +3554,8 @@
             <translation>Kopyala</translation>
         </message>
         <message>
-            <source>SCANCORE crash report</source>
-            <translation>SCANCORE çökme raporu</translation>
+            <source>MAN crash report</source>
+            <translation>MAN çökme raporu</translation>
         </message>
         <message>
             <source>Report on GitHub</source>
@@ -3566,8 +3570,8 @@
             <translation>Tanılamayı kopyala</translation>
         </message>
         <message>
-            <source>SCANCORE diagnostics</source>
-            <translation>SCANCORE tanılaması</translation>
+            <source>MAN diagnostics</source>
+            <translation>MAN tanılaması</translation>
         </message>
     </context>
     <context>
@@ -3830,8 +3834,8 @@
             <translation>Klasörü aç</translation>
         </message>
         <message>
-            <source>Battery optimisation pauses downloads when you leave SCANCORE.</source>
-            <translation>Pil optimizasyonu, SCANCORE&apos;dan çıktığında indirmeleri duraklatır.</translation>
+            <source>Battery optimisation pauses downloads when you leave MAN.</source>
+            <translation>Pil optimizasyonu, MAN&apos;dan çıktığında indirmeleri duraklatır.</translation>
         </message>
         <message>
             <source>Allow</source>
@@ -4103,8 +4107,8 @@
             <translation>Kaldır: </translation>
         </message>
         <message>
-            <source>Its sources disappear from SCANCORE. Series in your library stay, and come back when you install it again.</source>
-            <translation>Kaynakları SCANCORE&apos;dan kaybolur. Kitaplığındaki seriler kalır ve yeniden yüklediğinde geri gelir.</translation>
+            <source>Its sources disappear from MAN. Series in your library stay, and come back when you install it again.</source>
+            <translation>Kaynakları MAN&apos;dan kaybolur. Kitaplığındaki seriler kalır ve yeniden yüklediğinde geri gelir.</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -4119,8 +4123,8 @@
             <translation>” kaldırılsın mı?</translation>
         </message>
         <message>
-            <source>Installed extensions stay installed, but they no longer get updates from it, and SCANCORE asks before trusting them again.</source>
-            <translation>Yüklü eklentiler yüklü kalır ama artık buradan güncelleme almaz ve SCANCORE onlara yeniden güvenmeden önce sorar.</translation>
+            <source>Installed extensions stay installed, but they no longer get updates from it, and MAN asks before trusting them again.</source>
+            <translation>Yüklü eklentiler yüklü kalır ama artık buradan güncelleme almaz ve MAN onlara yeniden güvenmeden önce sorar.</translation>
         </message>
         <message>
             <source>Trust </source>
@@ -4223,8 +4227,8 @@
             <translation>Henüz depo yok</translation>
         </message>
         <message>
-            <source>Extensions come from repositories that other people run. Have a repository link? Paste it here, or open it from the repository&apos;s page with SCANCORE.</source>
-            <translation>Eklentiler başka kişilerin işlettiği depolardan gelir. Bir depo bağlantın mı var? Buraya yapıştır ya da deponun sayfasından SCANCORE ile aç.</translation>
+            <source>Extensions come from repositories that other people run. Have a repository link? Paste it here, or open it from the repository&apos;s page with MAN.</source>
+            <translation>Eklentiler başka kişilerin işlettiği depolardan gelir. Bir depo bağlantın mı var? Buraya yapıştır ya da deponun sayfasından MAN ile aç.</translation>
         </message>
         <message>
             <source>Repository link</source>
@@ -4409,6 +4413,10 @@
         <message>
             <source>Sources</source>
             <translation>Kaynaklar</translation>
+        </message>
+        <message>
+            <source>My MAN extensions</source>
+            <translation>MAN uzantılarım</translation>
         </message>
     </context>
     <context>
@@ -4604,8 +4612,8 @@
             <translation>Kitaplığından bir liste paylaş</translation>
         </message>
         <message>
-            <source>Anyone with the link sees it, and can add it all to their library in SCANCORE.</source>
-            <translation>Bağlantıya sahip olan herkes onu görür ve hepsini SCANCORE'daki kitaplığına ekleyebilir.</translation>
+            <source>Anyone with the link sees it, and can add it all to their library in MAN.</source>
+            <translation>Bağlantıya sahip olan herkes onu görür ve hepsini MAN'daki kitaplığına ekleyebilir.</translation>
         </message>
         <message>
             <source>Share</source>
@@ -4967,6 +4975,10 @@
             <source>Chapter %1</source>
             <translation>Bölüm %1</translation>
         </message>
+        <message>
+            <source>Open MAN</source>
+            <translation>MAN'u aç</translation>
+        </message>
     </context>
     <context>
         <name>InterfaceSettings</name>
@@ -4983,8 +4995,8 @@
             <translation>Dil</translation>
         </message>
         <message>
-            <source>Help translate SCANCORE: the translations are the .ts files in the i18n folder of the repository.</source>
-            <translation>SCANCORE&apos;u çevirmeye yardım et: çeviriler deponun i18n klasöründeki .ts dosyalarıdır.</translation>
+            <source>Help translate MAN: the translations are the .ts files in the i18n folder of the repository.</source>
+            <translation>MAN&apos;u çevirmeye yardım et: çeviriler deponun i18n klasöründeki .ts dosyalarıdır.</translation>
         </message>
         <message>
             <source>Titles and chapter names stay as the sites write them.</source>
@@ -5203,8 +5215,8 @@
             <translation>Başlangıç</translation>
         </message>
         <message>
-            <source>Open SCANCORE on</source>
-            <translation>SCANCORE&apos;u şurada aç</translation>
+            <source>Open MAN on</source>
+            <translation>MAN&apos;u şurada aç</translation>
         </message>
         <message>
             <source>The page you see when the app starts.</source>
@@ -6093,8 +6105,8 @@
             <translation>%1 içinde hiçbir şey yok</translation>
         </message>
         <message>
-            <source>Open any comic, novel or anime and choose “Add to library” to keep it here. SCANCORE checks saved series for new chapters in the background.</source>
-            <translation>Herhangi bir çizgi roman, roman veya anime aç ve burada tutmak için “Kitaplığa ekle”yi seç. SCANCORE kayıtlı serilerin yeni bölümlerini arka planda denetler.</translation>
+            <source>Open any comic, novel or anime and choose “Add to library” to keep it here. MAN checks saved series for new chapters in the background.</source>
+            <translation>Herhangi bir çizgi roman, roman veya anime aç ve burada tutmak için “Kitaplığa ekle”yi seç. MAN kayıtlı serilerin yeni bölümlerini arka planda denetler.</translation>
         </message>
         <message>
             <source>Tap the heart on a saved series to keep it here.</source>
@@ -6229,6 +6241,10 @@
             <source>In Music, an anime's page or Now Playing, choose “Save to library” on a song to keep it here.</source>
             <translation>Müzik'te, bir animenin sayfasında ya da Şimdi Çalıyor'da bir şarkıda “Kitaplığa kaydet”i seçerek burada tut.</translation>
         </message>
+        <message>
+            <source>Open any comic, novel or show and choose “Add to library” to keep it here. MAN checks saved series for new chapters in the background.</source>
+            <translation>Herhangi bir çizgi roman, roman veya dizi açın ve burada tutmak için “Kitaplığa ekle”yi seçin. MAN, kayıtlı dizilerin yeni bölümlerini arka planda denetler.</translation>
+        </message>
     </context>
     <context>
         <name>LibrarySettings</name>
@@ -6249,8 +6265,8 @@
             <translation>Yeni bölümleri denetle</translation>
         </message>
         <message>
-            <source>Saved comics and novels are checked in the background while SCANCORE is open.</source>
-            <translation>SCANCORE açıkken kayıtlı çizgi romanlar ve romanlar arka planda denetlenir.</translation>
+            <source>Saved comics and novels are checked in the background while MAN is open.</source>
+            <translation>MAN açıkken kayıtlı çizgi romanlar ve romanlar arka planda denetlenir.</translation>
         </message>
         <message>
             <source>Never</source>
@@ -6281,12 +6297,12 @@
             <translation>Her zaman Bildirimler&apos;de listelenirler; bu, onları sistem bildirimlerinde de gösterir.</translation>
         </message>
         <message>
-            <source>Announcements from SCANCORE</source>
-            <translation>SCANCORE duyuruları</translation>
+            <source>Announcements from MAN</source>
+            <translation>MAN duyuruları</translation>
         </message>
         <message>
-            <source>News about SCANCORE from scancore.onl, in Notifications as soon as they are posted.</source>
-            <translation>scancore.onl&apos;dan SCANCORE haberleri, yayınlanır yayınlanmaz Bildirimler&apos;de.</translation>
+            <source>News about MAN from scancore.onl, in Notifications as soon as they are posted.</source>
+            <translation>scancore.onl&apos;dan MAN haberleri, yayınlanır yayınlanmaz Bildirimler&apos;de.</translation>
         </message>
         <message>
             <source>Which series are checked</source>
@@ -6369,12 +6385,12 @@
             <translation>Güncelleme denetimlerinin ve indirmelerin arka planda sürmesini sağlar.</translation>
         </message>
         <message>
-            <source>Battery optimisation stops SCANCORE in the background</source>
-            <translation>Pil optimizasyonu SCANCORE&apos;u arka planda durduruyor</translation>
+            <source>Battery optimisation stops MAN in the background</source>
+            <translation>Pil optimizasyonu MAN&apos;u arka planda durduruyor</translation>
         </message>
         <message>
-            <source>SCANCORE can run in the background</source>
-            <translation>SCANCORE arka planda çalışabilir</translation>
+            <source>MAN can run in the background</source>
+            <translation>MAN arka planda çalışabilir</translation>
         </message>
         <message>
             <source>Android closes it soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops.</source>
@@ -6493,20 +6509,20 @@
             <translation>Yeni bölümleri kontrol et</translation>
         </message>
         <message>
-            <source>Saved comics, novels and anime are checked in the background while SCANCORE is open.</source>
-            <translation>Kaydedilen çizgi romanlar, romanlar ve animeler SCANCORE açıkken arka planda kontrol edilir.</translation>
+            <source>Saved comics, novels and anime are checked in the background while MAN is open.</source>
+            <translation>Kaydedilen çizgi romanlar, romanlar ve animeler MAN açıkken arka planda kontrol edilir.</translation>
         </message>
         <message>
             <source>Notify me about new chapters and episodes</source>
             <translation>Yeni bölümleri bildir</translation>
         </message>
         <message>
-            <source>Android is not showing SCANCORE's notifications</source>
-            <translation>Android, SCANCORE bildirimlerini göstermiyor</translation>
+            <source>Android is not showing MAN's notifications</source>
+            <translation>Android, MAN bildirimlerini göstermiyor</translation>
         </message>
         <message>
-            <source>Allow them, or switch them back on in Android's settings for SCANCORE.</source>
-            <translation>İzin ver ya da SCANCORE için Android ayarlarından yeniden aç.</translation>
+            <source>Allow them, or switch them back on in Android's settings for MAN.</source>
+            <translation>İzin ver ya da MAN için Android ayarlarından yeniden aç.</translation>
         </message>
         <message>
             <source>Skip series not due a chapter yet</source>
@@ -6519,6 +6535,10 @@
         <message>
             <source>Rename, reorder or hide any list, and add your own. A hidden list's series stay on it and under All. Reading, Plan to read, On hold, Completed and Dropped keep their meaning for trackers and backups whatever they are called.</source>
             <translation>Herhangi bir listeyi yeniden adlandır, sırala veya gizle, kendi listelerini ekle. Gizli bir listenin serileri üzerinde ve Tümü altında kalır. Okuma, Okuyacağım, Beklemede, Tamamlandı ve Bırakıldı adları ne olursa olsun takipçiler ve yedekler için anlamlarını korur.</translation>
+        </message>
+        <message>
+            <source>Saved comics, novels and shows are checked in the background while MAN is open.</source>
+            <translation>Kayıtlı çizgi romanlar, romanlar ve diziler MAN açıkken arka planda denetlenir.</translation>
         </message>
     </context>
     <context>
@@ -6536,15 +6556,15 @@
             <translation>Kapat</translation>
         </message>
         <message>
-            <source>SCANCORE is built with this open-source software. Choose one to read its licence.</source>
-            <translation>SCANCORE bu açık kaynak yazılımlarla yapıldı. Lisansını okumak için birini seç.</translation>
+            <source>MAN is built with this open-source software. Choose one to read its licence.</source>
+            <translation>MAN bu açık kaynak yazılımlarla yapıldı. Lisansını okumak için birini seç.</translation>
         </message>
     </context>
     <context>
         <name>LockScreen</name>
         <message>
-            <source>SCANCORE is locked</source>
-            <translation>SCANCORE kilitli</translation>
+            <source>MAN is locked</source>
+            <translation>MAN kilitli</translation>
         </message>
         <message>
             <source>Too many tries. Try again in %1 s.</source>
@@ -6625,20 +6645,20 @@
             <translation>Bu tema kullanılsın mı?</translation>
         </message>
         <message>
-            <source> replaces your custom theme and switches SCANCORE to it.</source>
-            <translation> özel temanın yerine geçer ve SCANCORE&apos;u ona geçirir.</translation>
+            <source> replaces your custom theme and switches MAN to it.</source>
+            <translation> özel temanın yerine geçer ve MAN&apos;u ona geçirir.</translation>
         </message>
         <message>
             <source>Use theme</source>
             <translation>Temayı kullan</translation>
         </message>
         <message>
-            <source>Let SCANCORE run in the background?</source>
-            <translation>SCANCORE arka planda çalışsın mı?</translation>
+            <source>Let MAN run in the background?</source>
+            <translation>MAN arka planda çalışsın mı?</translation>
         </message>
         <message>
-            <source>Android&apos;s battery optimisation closes SCANCORE soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops. Android will ask you to allow it; you can change it later in Settings → Library.</source>
-            <translation>Android&apos;in pil optimizasyonu, ayrıldıktan kısa süre sonra SCANCORE&apos;u kapatır; bu yüzden yeni bölümler denetlenmez, indirmeler duraklar ve sesli okuma durur. Android izin vermeni isteyecek; bunu daha sonra Ayarlar → Kitaplık&apos;tan değiştirebilirsin.</translation>
+            <source>Android&apos;s battery optimisation closes MAN soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops. Android will ask you to allow it; you can change it later in Settings → Library.</source>
+            <translation>Android&apos;in pil optimizasyonu, ayrıldıktan kısa süre sonra MAN&apos;u kapatır; bu yüzden yeni bölümler denetlenmez, indirmeler duraklar ve sesli okuma durur. Android izin vermeni isteyecek; bunu daha sonra Ayarlar → Kitaplık&apos;tan değiştirebilirsin.</translation>
         </message>
         <message>
             <source>Allow</source>
@@ -7068,8 +7088,8 @@
             <translation>Bir şarkı ara</translation>
         </message>
         <message>
-            <source>Add a repository of music extensions in Extensions, then install one. SCANCORE doesn't come with any.</source>
-            <translation>Uzantılar bölümünde bir müzik uzantısı deposu ekle, sonra birini yükle. SCANCORE hiçbiriyle birlikte gelmez.</translation>
+            <source>Add a repository of music extensions in Extensions, then install one. MAN doesn't come with any.</source>
+            <translation>Uzantılar bölümünde bir müzik uzantısı deposu ekle, sonra birini yükle. MAN hiçbiriyle birlikte gelmez.</translation>
         </message>
         <message>
             <source>These extensions have no list of their own; search them above.</source>
@@ -7083,8 +7103,8 @@
     <context>
         <name>NativePlayer</name>
         <message>
-            <source>This copy of SCANCORE has no video player for anime from extensions.</source>
-            <translation>Bu SCANCORE kopyasında eklenti animeleri için video oynatıcı yok.</translation>
+            <source>This copy of MAN has no video player for anime from extensions.</source>
+            <translation>Bu MAN kopyasında eklenti animeleri için video oynatıcı yok.</translation>
         </message>
         <message>
             <source>Play</source>
@@ -7205,6 +7225,10 @@
         <message>
             <source>Sharpen (Anime4K)</source>
             <translation>Keskinleştir (Anime4K)</translation>
+        </message>
+        <message>
+            <source>This copy of MAN has no video player for shows from extensions.</source>
+            <translation>MAN'ın bu kopyasında uzantılardaki diziler için video oynatıcı yok.</translation>
         </message>
     </context>
     <context>
@@ -8071,8 +8095,8 @@
             <translation>Her şeyi aramak veya herhangi bir yere gitmek için Ctrl+K&apos;ye bas.</translation>
         </message>
         <message>
-            <source>Add series to your library and SCANCORE checks them for new chapters.</source>
-            <translation>Serileri kitaplığına ekle, SCANCORE yeni bölümleri denetlesin.</translation>
+            <source>Add series to your library and MAN checks them for new chapters.</source>
+            <translation>Serileri kitaplığına ekle, MAN yeni bölümleri denetlesin.</translation>
         </message>
         <message>
             <source>Download chapters to read without a connection.</source>
@@ -8087,8 +8111,8 @@
             <translation>Keşfetmeye başla</translation>
         </message>
         <message>
-            <source>This is optional. SCANCORE comes with its own built-in sources for comics, novels and anime, so you can skip this step and add a repository later if you want more.</source>
-            <translation>Bu isteğe bağlıdır. SCANCORE'un çizgi roman, roman ve anime için kendi yerleşik kaynakları var; bu adımı atlayıp daha fazlasını isterseniz sonra bir depo ekleyebilirsiniz.</translation>
+            <source>This is optional. MAN comes with its own built-in sources for comics, novels and anime, so you can skip this step and add a repository later if you want more.</source>
+            <translation>Bu isteğe bağlıdır. MAN'un çizgi roman, roman ve anime için kendi yerleşik kaynakları var; bu adımı atlayıp daha fazlasını isterseniz sonra bir depo ekleyebilirsiniz.</translation>
         </message>
         <message>
             <source>Reading comics</source>
@@ -8123,8 +8147,8 @@
             <translation>Kitaplığındaki serilere yeni bölüm veya bölümler geldiğinde.</translation>
         </message>
         <message>
-            <source>News from SCANCORE</source>
-            <translation>SCANCORE'dan haberler</translation>
+            <source>News from MAN</source>
+            <translation>MAN'dan haberler</translation>
         </message>
         <message>
             <source>Announcements from scancore.onl.</source>
@@ -8195,8 +8219,8 @@
             <translation>Atla</translation>
         </message>
         <message>
-            <source>Close the welcome and start using SCANCORE</source>
-            <translation>Karşılamayı kapat ve SCANCORE'u kullanmaya başla</translation>
+            <source>Close the welcome and start using MAN</source>
+            <translation>Karşılamayı kapat ve MAN'u kullanmaya başla</translation>
         </message>
         <message>
             <source>not now</source>
@@ -8319,8 +8343,8 @@
             <translation>Serilerinin geldiği eklentiler ve depolar yedekle birlikte sunulur, böylece aynı kaynaklarda açılırlar.</translation>
         </message>
         <message>
-            <source>SCANCORE comes with its own sources for comics, novels and anime. If you have a link to an extension repository, it can go here; the Extensions page takes one any time.</source>
-            <translation>SCANCORE çizgi roman, roman ve anime için kendi kaynaklarıyla gelir. Bir eklenti deposu bağlantın varsa buraya ekleyebilirsin; Eklentiler sayfası onu her zaman alır.</translation>
+            <source>MAN comes with its own sources for comics, novels and anime. If you have a link to an extension repository, it can go here; the Extensions page takes one any time.</source>
+            <translation>MAN çizgi roman, roman ve anime için kendi kaynaklarıyla gelir. Bir eklenti deposu bağlantın varsa buraya ekleyebilirsin; Eklentiler sayfası onu her zaman alır.</translation>
         </message>
         <message>
             <source>Glass</source>
@@ -8371,8 +8395,8 @@
             <translation>Giriş yap ya da hesap oluştur</translation>
         </message>
         <message>
-            <source>New chapters of what you follow, and news from SCANCORE.</source>
-            <translation>Takip ettiklerinin yeni bölümleri ve SCANCORE'dan haberler.</translation>
+            <source>New chapters of what you follow, and news from MAN.</source>
+            <translation>Takip ettiklerinin yeni bölümleri ve MAN'dan haberler.</translation>
         </message>
         <message>
             <source>New chapters and episodes</source>
@@ -8783,8 +8807,8 @@
             <translation>Paylaş</translation>
         </message>
         <message>
-            <source>Watch %1 with me in SCANCORE: join the party with the code %2</source>
-            <translation>SCANCORE'da %1'i benimle izle: %2 koduyla partiye katıl</translation>
+            <source>Watch %1 with me in MAN: join the party with the code %2</source>
+            <translation>MAN'da %1'i benimle izle: %2 koduyla partiye katıl</translation>
         </message>
         <message>
             <source>Watch party</source>
@@ -8880,8 +8904,8 @@
             <translation>Uygulama kilidi</translation>
         </message>
         <message>
-            <source>Ask for a PIN when SCANCORE starts and after it has been away for a while.</source>
-            <translation>SCANCORE açılırken ve bir süre uzakta kaldıktan sonra PIN iste.</translation>
+            <source>Ask for a PIN when MAN starts and after it has been away for a while.</source>
+            <translation>MAN açılırken ve bir süre uzakta kaldıktan sonra PIN iste.</translation>
         </message>
         <message>
             <source> Fingerprint or face can unlock it too.</source>
@@ -8916,8 +8940,8 @@
             <translation>Yeniden kilitle</translation>
         </message>
         <message>
-            <source>After SCANCORE has been in the background this long.</source>
-            <translation>SCANCORE bu kadar süre arka planda kaldıktan sonra.</translation>
+            <source>After MAN has been in the background this long.</source>
+            <translation>MAN bu kadar süre arka planda kaldıktan sonra.</translation>
         </message>
         <message>
             <source>Only when it starts</source>
@@ -9150,8 +9174,8 @@
             <translation>Bu bir seri klasörü: görmek için bu kaynağın filtrelerinde Bölüm altından seç.</translation>
         </message>
         <message>
-            <source>This folder has no comics SCANCORE can read (CBZ, CBR, CB7, PDF or streamed pages). Books in EPUB are under Novels.</source>
-            <translation>Bu klasörde SCANCORE'un okuyabileceği çizgi roman yok (CBZ, CBR, CB7, PDF veya akışlı sayfalar). EPUB kitaplar Romanlar'da.</translation>
+            <source>This folder has no comics MAN can read (CBZ, CBR, CB7, PDF or streamed pages). Books in EPUB are under Novels.</source>
+            <translation>Bu klasörde MAN'un okuyabileceği çizgi roman yok (CBZ, CBR, CB7, PDF veya akışlı sayfalar). EPUB kitaplar Romanlar'da.</translation>
         </message>
         <message>
             <source>This book is not in EPUB.</source>
@@ -10325,8 +10349,8 @@
             <translation>Kapat</translation>
         </message>
         <message>
-            <source>SCANCORE · MUSIC</source>
-            <translation>SCANCORE · MÜZİK</translation>
+            <source>MAN · MUSIC</source>
+            <translation>MAN · MÜZİK</translation>
         </message>
         <message>
             <source>Position</source>
@@ -10531,16 +10555,16 @@
             <translation>Tema</translation>
         </message>
         <message>
-            <source> is on. Restart SCANCORE to make the window see-through.</source>
-            <translation> açık. Pencerenin saydam olması için SCANCORE&apos;u yeniden başlat.</translation>
+            <source> is on. Restart MAN to make the window see-through.</source>
+            <translation> açık. Pencerenin saydam olması için MAN&apos;u yeniden başlat.</translation>
         </message>
         <message>
             <source> is on</source>
             <translation> açık</translation>
         </message>
         <message>
-            <source>SCANCORE does not open browser checks for its own site or your sync server.</source>
-            <translation>SCANCORE kendi sitesi veya senkronizasyon sunucun için tarayıcı denetimi açmaz.</translation>
+            <source>MAN does not open browser checks for its own site or your sync server.</source>
+            <translation>MAN kendi sitesi veya senkronizasyon sunucun için tarayıcı denetimi açmaz.</translation>
         </message>
         <message>
             <source>Popular ongoing</source>
@@ -10607,8 +10631,8 @@
             <translation>Henüz bir şey yok: okuduğun ve izlediğin şeyler burada görünür.</translation>
         </message>
         <message>
-            <source>Open SCANCORE</source>
-            <translation>SCANCORE'u aç</translation>
+            <source>Open MAN</source>
+            <translation>MAN'u aç</translation>
         </message>
         <message>
             <source>1 new chapter</source>
@@ -11067,8 +11091,8 @@
             <translation>%1 bölüm</translation>
         </message>
         <message>
-            <source>Added to your library. SCANCORE checks it for new chapters.</source>
-            <translation>Kitaplığına eklendi. SCANCORE yeni bölümleri kontrol edecek.</translation>
+            <source>Added to your library. MAN checks it for new chapters.</source>
+            <translation>Kitaplığına eklendi. MAN yeni bölümleri kontrol edecek.</translation>
         </message>
         <message>
             <source>View</source>
@@ -11305,8 +11329,8 @@
             <translation>Kaynaklar</translation>
         </message>
         <message>
-            <source>The sites SCANCORE reads from</source>
-            <translation>SCANCORE&apos;un okuduğu siteler</translation>
+            <source>The sites MAN reads from</source>
+            <translation>MAN&apos;un okuduğu siteler</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -11517,8 +11541,8 @@
             <translation> hesabı</translation>
         </message>
         <message>
-            <source>SCANCORE </source>
-            <translation>SCANCORE </translation>
+            <source>MAN </source>
+            <translation>MAN </translation>
         </message>
         <message>
             <source> · Medium Dev</source>
@@ -11789,8 +11813,8 @@
             <translation>Kaynaklar</translation>
         </message>
         <message>
-            <source>The sites SCANCORE reads from</source>
-            <translation>SCANCORE&apos;un okuduğu siteler</translation>
+            <source>The sites MAN reads from</source>
+            <translation>MAN&apos;un okuduğu siteler</translation>
         </message>
         <message>
             <source>Sources updated to version </source>
@@ -11837,8 +11861,8 @@
             <translation>Depo ekle</translation>
         </message>
         <message>
-            <source>Paste a repository link, or open one from a repository&apos;s page with SCANCORE.</source>
-            <translation>Bir depo bağlantısı yapıştır ya da deponun sayfasından SCANCORE ile aç.</translation>
+            <source>Paste a repository link, or open one from a repository&apos;s page with MAN.</source>
+            <translation>Bir depo bağlantısı yapıştır ya da deponun sayfasından MAN ile aç.</translation>
         </message>
         <message>
             <source>Add</source>
@@ -11849,8 +11873,8 @@
             <translation>Eklentileri otomatik güncelle</translation>
         </message>
         <message>
-            <source>Installs updates signed by keys you already trust when SCANCORE checks its repositories.</source>
-            <translation>SCANCORE depolarını denetlerken, zaten güvendiğin anahtarlarla imzalanmış güncellemeleri yükler.</translation>
+            <source>Installs updates signed by keys you already trust when MAN checks its repositories.</source>
+            <translation>MAN depolarını denetlerken, zaten güvendiğin anahtarlarla imzalanmış güncellemeleri yükler.</translation>
         </message>
         <message>
             <source>On this device</source>
@@ -11877,8 +11901,8 @@
             <translation>Klasör ekle</translation>
         </message>
         <message>
-            <source>Nothing is copied: SCANCORE reads the files where they are.</source>
-            <translation>Hiçbir şey kopyalanmaz: SCANCORE dosyaları bulundukları yerden okur.</translation>
+            <source>Nothing is copied: MAN reads the files where they are.</source>
+            <translation>Hiçbir şey kopyalanmaz: MAN dosyaları bulundukları yerden okur.</translation>
         </message>
         <message>
             <source>Add folder</source>
@@ -11901,8 +11925,8 @@
             <translation>Kaynak listesi</translation>
         </message>
         <message>
-            <source>Site addresses and availability come from the SCANCORE repository, so a moved or broken site can be fixed without a new release.</source>
-            <translation>Site adresleri ve erişilebilirlik SCANCORE deposundan gelir; böylece taşınan veya bozulan bir site yeni sürüm olmadan düzeltilebilir.</translation>
+            <source>Site addresses and availability come from the MAN repository, so a moved or broken site can be fixed without a new release.</source>
+            <translation>Site adresleri ve erişilebilirlik MAN deposundan gelir; böylece taşınan veya bozulan bir site yeni sürüm olmadan düzeltilebilir.</translation>
         </message>
         <message>
             <source>Version </source>
@@ -11957,8 +11981,8 @@
             <translation>Yüklü. Eklediğin depolardaki eklentiler onun içinde çalışır.</translation>
         </message>
         <message>
-            <source>About 100 MB. Needed to run extensions on this computer; SCANCORE downloads it into the app data folder.</source>
-            <translation>Yaklaşık 100 MB. Bu bilgisayarda eklenti çalıştırmak için gerekli; SCANCORE onu uygulama veri klasörüne indirir.</translation>
+            <source>About 100 MB. Needed to run extensions on this computer; MAN downloads it into the app data folder.</source>
+            <translation>Yaklaşık 100 MB. Bu bilgisayarda eklenti çalıştırmak için gerekli; MAN onu uygulama veri klasörüne indirir.</translation>
         </message>
         <message>
             <source>Install</source>
@@ -12141,8 +12165,8 @@
             <translation>Hepsi tek ızgarada</translation>
         </message>
         <message>
-            <source>Extensions come from repositories you add. SCANCORE has none of its own.</source>
-            <translation>Uzantılar eklediğiniz depolardan gelir. SCANCORE&apos;un kendi deposu yoktur.</translation>
+            <source>Extensions come from repositories you add. MAN has none of its own.</source>
+            <translation>Uzantılar eklediğiniz depolardan gelir. MAN&apos;un kendi deposu yoktur.</translation>
         </message>
         <message>
             <source>Pick them from “More sources” on the Novels page; pasted book links from any of them open directly.</source>
@@ -12294,8 +12318,8 @@
             <translation>Yedek</translation>
         </message>
         <message>
-            <source>Restoring replaces what is on this device when SCANCORE next starts.</source>
-            <translation>Geri yükleme, SCANCORE bir sonraki açılışta bu cihazdakilerin yerine geçer.</translation>
+            <source>Restoring replaces what is on this device when MAN next starts.</source>
+            <translation>Geri yükleme, MAN bir sonraki açılışta bu cihazdakilerin yerine geçer.</translation>
         </message>
         <message>
             <source>Back up everything</source>
@@ -12314,8 +12338,8 @@
             <translation>Geri yükle</translation>
         </message>
         <message>
-            <source>SCANCORE backup (*.scancore)</source>
-            <translation>SCANCORE yedeği (*.scancore)</translation>
+            <source>MAN backup (*.scancore)</source>
+            <translation>MAN yedeği (*.scancore)</translation>
         </message>
         <message>
             <source>Backup saved</source>
@@ -12328,6 +12352,10 @@
         <message>
             <source>Covers and pages you have viewed, kept so they load instantly next time. The oldest are removed first when it is full. Covers of your library and of what you read lately are kept apart and stay.</source>
             <translation>Gördüğün kapaklar ve sayfalar, bir dahaki sefere hemen açılsın diye saklanır. Dolunca önce en eskiler silinir. Kitaplığındaki ve son okuduklarının kapakları ayrı tutulur ve kalır.</translation>
+        </message>
+        <message>
+            <source>Your library, history, reading positions and settings in a MAN backup. Downloaded media files are stored separately.</source>
+            <translation>Kitaplığınız, geçmişiniz, okuma konumlarınız ve ayarlarınız bir MAN yedeğinde. İndirilen medya dosyaları ayrı saklanır.</translation>
         </message>
     </context>
     <context>
@@ -12456,8 +12484,8 @@
             <translation>%1 sonrasında %2 itibarıyla devam et</translation>
         </message>
         <message>
-            <source>From SCANCORE's list</source>
-            <translation>SCANCORE listesinden</translation>
+            <source>From MAN's list</source>
+            <translation>MAN listesinden</translation>
         </message>
         <message>
             <source>Suggested by readers</source>
@@ -12741,8 +12769,8 @@
             <translation>Masaüstünü pencerenin içinden gör.</translation>
         </message>
         <message>
-            <source>Takes effect when SCANCORE restarts.</source>
-            <translation>SCANCORE yeniden başlayınca geçerli olur.</translation>
+            <source>Takes effect when MAN restarts.</source>
+            <translation>MAN yeniden başlayınca geçerli olur.</translation>
         </message>
         <message>
             <source>See your desktop through the window. Takes effect after a restart.</source>
@@ -12761,8 +12789,8 @@
             <translation>Arka plan</translation>
         </message>
         <message>
-            <source>PNG, JPEG, GIF or WebP, up to 40 MB. SCANCORE keeps its own copy. Animated backgrounds pause while a reader or the player is open.</source>
-            <translation>PNG, JPEG, GIF veya WebP, en fazla 40 MB. SCANCORE kendi kopyasını tutar. Okuyucu veya oynatıcı açıkken hareketli arka planlar duraklar.</translation>
+            <source>PNG, JPEG, GIF or WebP, up to 40 MB. MAN keeps its own copy. Animated backgrounds pause while a reader or the player is open.</source>
+            <translation>PNG, JPEG, GIF veya WebP, en fazla 40 MB. MAN kendi kopyasını tutar. Okuyucu veya oynatıcı açıkken hareketli arka planlar duraklar.</translation>
         </message>
         <message>
             <source>Background picture</source>
@@ -12825,8 +12853,8 @@
             <translation>Galeri</translation>
         </message>
         <message>
-            <source>the themes folder of the SCANCORE repository.</source>
-            <translation>SCANCORE deposundaki themes klasörü.</translation>
+            <source>the themes folder of the MAN repository.</source>
+            <translation>MAN deposundaki themes klasörü.</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -12889,8 +12917,8 @@
             <translation>Tüm dosyalar (*)</translation>
         </message>
         <message>
-            <source>SCANCORE theme (*.sct)</source>
-            <translation>SCANCORE teması (*.sct)</translation>
+            <source>MAN theme (*.sct)</source>
+            <translation>MAN teması (*.sct)</translation>
         </message>
         <message>
             <source>Saved </source>
@@ -12944,8 +12972,8 @@
             <translation>Açılan sayfada oturum aç, sonra gösterdiği belirteci yapıştır.</translation>
         </message>
         <message>
-            <source>Waiting for you to allow SCANCORE on the page that opened…</source>
-            <translation>Açılan sayfada SCANCORE&apos;a izin vermen bekleniyor…</translation>
+            <source>Waiting for you to allow MAN on the page that opened…</source>
+            <translation>Açılan sayfada MAN&apos;a izin vermen bekleniyor…</translation>
         </message>
         <message>
             <source>Waiting for you to sign in on the page that opened…</source>
@@ -12988,12 +13016,12 @@
             <translation>Oturumu kullan</translation>
         </message>
         <message>
-            <source>%1 signed SCANCORE out, so progress is not reaching it. Connect again.</source>
-            <translation>%1, SCANCORE oturumunu kapattı; ilerleme oraya ulaşmıyor. Yeniden bağla.</translation>
+            <source>%1 signed MAN out, so progress is not reaching it. Connect again.</source>
+            <translation>%1, MAN oturumunu kapattı; ilerleme oraya ulaşmıyor. Yeniden bağla.</translation>
         </message>
         <message>
-            <source>Sign in to AniList and allow SCANCORE; this closes by itself.</source>
-            <translation>AniList'e giriş yap ve SCANCORE'a izin ver; kendiliğinden kapanır.</translation>
+            <source>Sign in to AniList and allow MAN; this closes by itself.</source>
+            <translation>AniList'e giriş yap ve MAN'a izin ver; kendiliğinden kapanır.</translation>
         </message>
         <message>
             <source>Connect again</source>
@@ -13259,8 +13287,8 @@
     <context>
         <name>UpdateBanner</name>
         <message>
-            <source>SCANCORE </source>
-            <translation>SCANCORE </translation>
+            <source>MAN </source>
+            <translation>MAN </translation>
         </message>
         <message>
             <source> is ready</source>
@@ -13291,8 +13319,8 @@
             <translation>Sonra</translation>
         </message>
         <message>
-            <source>SCANCORE %1 is installed in another folder</source>
-            <translation>SCANCORE %1 başka bir klasörde kurulu</translation>
+            <source>MAN %1 is installed in another folder</source>
+            <translation>MAN %1 başka bir klasörde kurulu</translation>
         </message>
         <message>
             <source>This copy is %1. Open the new one; you can uninstall this one after.</source>
@@ -13385,8 +13413,8 @@
             <translation>Yerleşik sunucular</translation>
         </message>
         <message>
-            <source>The player SCANCORE has without extensions</source>
-            <translation>SCANCORE&apos;un eklentisiz oynatıcısı</translation>
+            <source>The player MAN has without extensions</source>
+            <translation>MAN&apos;un eklentisiz oynatıcısı</translation>
         </message>
         <message>
             <source>Back</source>
@@ -13436,32 +13464,32 @@
             <translation>Şuradan devam edildi: </translation>
         </message>
         <message>
-            <source>This copy of SCANCORE cannot play this video</source>
-            <translation>Bu SCANCORE kopyası bu videoyu oynatamıyor</translation>
+            <source>This copy of MAN cannot play this video</source>
+            <translation>Bu MAN kopyası bu videoyu oynatamıyor</translation>
         </message>
         <message>
             <source>Its built-in browser lacks the H.264 video codec. Watch this episode in your browser, or use </source>
             <translation>Yerleşik tarayıcısında H.264 video kodeği yok. Bu bölümü tarayıcında izle ya da </translation>
         </message>
         <message>
-            <source>the SCANCORE Flatpak or your distribution&apos;s package, which include it.</source>
-            <translation>bunu içeren SCANCORE Flatpak&apos;ını veya dağıtımının paketini kullan.</translation>
+            <source>the MAN Flatpak or your distribution&apos;s package, which include it.</source>
+            <translation>bunu içeren MAN Flatpak&apos;ını veya dağıtımının paketini kullan.</translation>
         </message>
         <message>
             <source>Open in browser</source>
             <translation>Tarayıcıda aç</translation>
         </message>
         <message>
-            <source>Get SCANCORE</source>
-            <translation>SCANCORE&apos;u edin</translation>
+            <source>Get MAN</source>
+            <translation>MAN&apos;u edin</translation>
         </message>
         <message>
             <source>Looking for %1 on your anime sources…</source>
             <translation>%1 anime kaynaklarında aranıyor…</translation>
         </message>
         <message>
-            <source>This build of SCANCORE has no embedded browser, which the ReAnime player needs.</source>
-            <translation>Bu SCANCORE derlemesinde, ReAnime oynatıcısının ihtiyaç duyduğu yerleşik tarayıcı yok.</translation>
+            <source>This build of MAN has no embedded browser, which the ReAnime player needs.</source>
+            <translation>Bu MAN derlemesinde, ReAnime oynatıcısının ihtiyaç duyduğu yerleşik tarayıcı yok.</translation>
         </message>
         <message>
             <source>Try again</source>
@@ -13596,8 +13624,8 @@
             <translation>Daha fazla…</translation>
         </message>
         <message>
-            <source>Keep SCANCORE open while it plays there: the video comes through it.</source>
-            <translation>Orada oynatılırken SCANCORE'u açık tut: video onun üzerinden gelir.</translation>
+            <source>Keep MAN open while it plays there: the video comes through it.</source>
+            <translation>Orada oynatılırken MAN'u açık tut: video onun üzerinden gelir.</translation>
         </message>
         <message>
             <source>The party is over.</source>
@@ -13819,8 +13847,8 @@
             <translation>%1 %2</translation>
         </message>
         <message>
-            <source>SCANCORE Wrapped </source>
-            <translation>SCANCORE Wrapped </translation>
+            <source>MAN Wrapped </source>
+            <translation>MAN Wrapped </translation>
         </message>
         <message>
             <source>Close</source>
@@ -13951,8 +13979,8 @@
             <translation>bir şeyi ilk bitirdiğin seri, tarih: </translation>
         </message>
         <message>
-            <source>My %1 in SCANCORE</source>
-            <translation>SCANCORE'da %1 yılım</translation>
+            <source>My %1 in MAN</source>
+            <translation>MAN'da %1 yılım</translation>
         </message>
         <message>
             <source>Top series</source>
@@ -14397,8 +14425,8 @@
             <translation>Bitirdiğin bölümler ve okuyup izlemeye harcadığın süre burada görünür.</translation>
         </message>
         <message>
-            <source> in SCANCORE</source>
-            <translation> SCANCORE&apos;da</translation>
+            <source> in MAN</source>
+            <translation> MAN&apos;da</translation>
         </message>
         <message>
             <source>You spent </source>
@@ -14504,8 +14532,8 @@
     <context>
         <name>sc::App</name>
         <message>
-            <source>SCANCORE %1 is available</source>
-            <translation>SCANCORE %1 kullanılabilir</translation>
+            <source>MAN %1 is available</source>
+            <translation>MAN %1 kullanılabilir</translation>
         </message>
         <message>
             <source>See what is new and update.</source>
@@ -14582,8 +14610,8 @@
     <context>
         <name>sc::Lock</name>
         <message>
-            <source>Unlock SCANCORE</source>
-            <translation>SCANCORE kilidini aç</translation>
+            <source>Unlock MAN</source>
+            <translation>MAN kilidini aç</translation>
         </message>
         <message>
             <source>Use PIN</source>
@@ -15658,6 +15686,24 @@
         <message>
             <source>Unpin</source>
             <translation>Sabitlemeyi kaldır</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfilesSettings</name>
+        <message>
+            <source>Each profile has its own library, progress, history, settings, sync account and site sign-ins. Extensions are shared. Switching starts MAN again.</source>
+            <translation>Her profilin kendi kitaplığı, ilerlemesi, geçmişi, ayarları, eşitleme hesabı ve site oturumları vardır. Uzantılar paylaşılır. Geçişte MAN yeniden başlatılır.</translation>
+        </message>
+        <message>
+            <source> On this device MAN closes, and opens on the new profile.</source>
+            <translation> Bu cihazda MAN kapanır ve yeni profille açılır.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundCloudHub</name>
+        <message>
+            <source>Enter the eight digits from your browser. This session ends when you close MAN.</source>
+            <translation>Tarayıcınızdaki sekiz haneyi girin. Bu oturum MAN'ı kapattığınızda sona erer.</translation>
         </message>
     </context>
 </TS>

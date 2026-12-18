@@ -3,7 +3,7 @@ import Scancore
 
 // The tracker catalogue a page browses and searches, per media (settings
 // "catalogComic", "catalogNovel" and "catalogAnime"). Comick has only
-// comics; MyAnimeList needs SCANCORE's client id and is left out of builds
+// comics; MyAnimeList needs MAN's client id and is left out of builds
 // without it. Anime always browse a catalogue (AniList or MyAnimeList).
 Segmented {
     property string media: "comic"

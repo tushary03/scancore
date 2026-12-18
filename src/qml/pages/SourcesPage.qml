@@ -2,7 +2,7 @@ import QtQuick
 import QtQuick.Controls.Basic
 import Scancore
 
-// Mihon-style source management: every source SCANCORE can read from,
+// Mihon-style source management: every source MAN can read from,
 // grouped by its extension (or the built-in sites), with an on/off switch
 // each, pins, health, settings and browsing. A search and media/state
 // filters narrow the list; a group or the whole list switches on or off

@@ -600,7 +600,9 @@ int main(int argc, char *argv[]) {
     Application::setOrganizationName(QStringLiteral("Medium Dev"));
     Application::setOrganizationDomain(QStringLiteral("mediumdev.com"));
     Application::setApplicationName(QStringLiteral("SCANCORE"));
-    Application::setApplicationDisplayName(QStringLiteral("SCANCORE"));
+    // Keep applicationName (data folders and single-instance identity)
+    // unchanged; only the name shown to people becomes MAN.
+    Application::setApplicationDisplayName(QStringLiteral("MAN"));
     Application::setApplicationVersion(QStringLiteral(SCANCORE_VERSION));
     // Development hook for testing updates.
     if (qEnvironmentVariableIsSet("SCANCORE_PRETEND_VERSION"))
@@ -710,11 +712,11 @@ int main(int argc, char *argv[]) {
 #ifndef SCANCORE_PHONE
     QSystemTrayIcon tray(QApplication::windowIcon());
     QMenu trayMenu;
-    trayMenu.addAction(QStringLiteral("Open SCANCORE"), appState, &App::activateRequested);
+    trayMenu.addAction(QStringLiteral("Open MAN"), appState, &App::activateRequested);
     trayMenu.addSeparator();
     trayMenu.addAction(QStringLiteral("Quit"), &app, &QApplication::quit);
     tray.setContextMenu(&trayMenu);
-    tray.setToolTip(QStringLiteral("SCANCORE"));
+    tray.setToolTip(QStringLiteral("MAN"));
     QObject::connect(&tray, &QSystemTrayIcon::activated, appState, [appState](QSystemTrayIcon::ActivationReason reason) {
         if (reason == QSystemTrayIcon::Trigger)
             emit appState->activateRequested();

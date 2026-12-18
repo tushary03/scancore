@@ -4,7 +4,7 @@ import Scancore
 // A site's browser check or a sign-in page in the system's browser engine
 // (WebView2 on Windows, WKWebView on macOS; NativeBrowser). Set `check`
 // before `startUrl` for a check: the page stays on its site, ads are
-// blocked, and the cookies it gets go to SCANCORE's own requests. A native
+// blocked, and the cookies it gets go to MAN's own requests. A native
 // view: it is drawn over anything else in its area.
 Item {
     id: view

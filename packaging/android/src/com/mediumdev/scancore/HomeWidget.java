@@ -97,7 +97,7 @@ public final class HomeWidget extends AppWidgetProvider {
 
     private static RemoteViews views(Context context, JSONObject data, int fit) {
         RemoteViews views = new RemoteViews(context.getPackageName(), R.layout.scancore_widget);
-        views.setTextViewText(R.id.heading, data.optString("title", "SCANCORE"));
+        views.setTextViewText(R.id.heading, data.optString("title", "MAN"));
         views.setOnClickPendingIntent(R.id.widget, open(context, null, 100));
         views.setOnClickPendingIntent(R.id.header, open(context, null, 101));
         String updates = data.optString("updates", "");

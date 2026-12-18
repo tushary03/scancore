@@ -2,7 +2,7 @@ import QtQuick
 import QtQuick.Controls.Basic
 import Scancore
 
-// Time spent in SCANCORE and chapters and episodes finished, on every synced
+// Time spent in MAN and chapters and episodes finished, on every synced
 // device: today, this week, this month and all time, the streak, a year of
 // days as a heat map, and a graph. Comics, novels and anime share one heat
 // map: each day is coloured by what filled it.
@@ -722,7 +722,7 @@ Item {
                         width: parent.width
                         wrapMode: Text.Wrap
                         text: page.stats && page.stats.since
-                            ? qsTr("Time counts while SCANCORE is in use: in a reader, playing an episode, or browsing. Chapters finished before time was kept come from your reading history.")
+                            ? qsTr("Time counts while MAN is in use: in a reader, playing an episode, or browsing. Chapters finished before time was kept come from your reading history.")
                             : ""
                         color: Theme.textFaint
                         font.family: Theme.fontSans

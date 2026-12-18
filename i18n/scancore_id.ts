@@ -80,8 +80,8 @@
             <translation>Bantuan dan komunitas</translation>
         </message>
         <message>
-            <source>The SCANCORE website</source>
-            <translation>Situs web SCANCORE</translation>
+            <source>The MAN website</source>
+            <translation>Situs web MAN</translation>
         </message>
         <message>
             <source>Discord</source>
@@ -112,8 +112,8 @@
             <translation>Lisensi</translation>
         </message>
         <message>
-            <source>The open-source software inside SCANCORE</source>
-            <translation>Perangkat lunak sumber terbuka di dalam SCANCORE</translation>
+            <source>The open-source software inside MAN</source>
+            <translation>Perangkat lunak sumber terbuka di dalam MAN</translation>
         </message>
         <message>
             <source>Keyboard shortcuts</source>
@@ -170,6 +170,10 @@
         <message>
             <source>To send to the developer when something goes wrong</source>
             <translation>Untuk dikirim ke pengembang saat ada masalah</translation>
+        </message>
+        <message>
+            <source>M: manga, manhwa, manhua &amp; music · A: anime · N: novels</source>
+            <translation>M: manga, manhwa, manhua &amp; musik · A: anime · N: novel</translation>
         </message>
     </context>
     <context>
@@ -275,8 +279,8 @@
             <translation>Gunakan scancore.onl</translation>
         </message>
         <message>
-            <source>The SCANCORE sync server keeps your account, library, progress and activity on a computer, NAS or server of your own. </source>
-            <translation>Server sinkronisasi SCANCORE menyimpan akun, pustaka, progres, dan aktivitas Anda di komputer, NAS, atau server milik Anda sendiri. </translation>
+            <source>The MAN sync server keeps your account, library, progress and activity on a computer, NAS or server of your own. </source>
+            <translation>Server sinkronisasi MAN menyimpan akun, pustaka, progres, dan aktivitas Anda di komputer, NAS, atau server milik Anda sendiri. </translation>
         </message>
         <message>
             <source>Start it with one Docker command (see How to set it up), then enter its address and sign in here.</source>
@@ -355,8 +359,8 @@
             <translation>. Isinya tetap ada, jadi perangkat lain menyimpan salinannya.</translation>
         </message>
         <message>
-            <source>Keep a SCANCORE folder on any WebDAV server, such as Nextcloud, ownCloud, Synology or Koofr. </source>
-            <translation>Simpan folder SCANCORE di server WebDAV mana pun, seperti Nextcloud, ownCloud, Synology, atau Koofr. </translation>
+            <source>Keep a MAN folder on any WebDAV server, such as Nextcloud, ownCloud, Synology or Koofr. </source>
+            <translation>Simpan folder MAN di server WebDAV mana pun, seperti Nextcloud, ownCloud, Synology, atau Koofr. </translation>
         </message>
         <message>
             <source>Every device you connect to it syncs with the others, no account needed.</source>
@@ -395,8 +399,8 @@
             <translation>Pilih folder yang dijaga sama oleh Syncthing, Dropbox, OneDrive, iCloud Drive, atau Nextcloud di komputer Anda. </translation>
         </message>
         <message>
-            <source>SCANCORE keeps a small file for each device in it and reads the others&apos;.</source>
-            <translation>SCANCORE menyimpan file kecil untuk setiap perangkat di sana dan membaca milik yang lain.</translation>
+            <source>MAN keeps a small file for each device in it and reads the others&apos;.</source>
+            <translation>MAN menyimpan file kecil untuk setiap perangkat di sana dan membaca milik yang lain.</translation>
         </message>
         <message>
             <source>Choose folder</source>
@@ -598,8 +602,8 @@
             <translation>12 bulan</translation>
         </message>
         <message>
-            <source>Time counts while SCANCORE is in use: in a reader, playing an episode, or browsing. Chapters finished before time was kept come from your reading history.</source>
-            <translation>Waktu dihitung saat SCANCORE digunakan: di pembaca, memutar episode, atau menjelajah. Bab yang selesai sebelum waktu dicatat berasal dari riwayat baca Anda.</translation>
+            <source>Time counts while MAN is in use: in a reader, playing an episode, or browsing. Chapters finished before time was kept come from your reading history.</source>
+            <translation>Waktu dihitung saat MAN digunakan: di pembaca, memutar episode, atau menjelajah. Bab yang selesai sebelum waktu dicatat berasal dari riwayat baca Anda.</translation>
         </message>
         <message>
             <source>Friends</source>
@@ -811,8 +815,8 @@
             <translation>Menghubungkan…</translation>
         </message>
         <message>
-            <source>Sign in and allow SCANCORE; this page closes by itself.</source>
-            <translation>Masuk dan izinkan SCANCORE; halaman ini menutup sendiri.</translation>
+            <source>Sign in and allow MAN; this page closes by itself.</source>
+            <translation>Masuk dan izinkan MAN; halaman ini menutup sendiri.</translation>
         </message>
     </context>
     <context>
@@ -1197,8 +1201,8 @@
             <translation>Sudah ditonton: tandai belum ditonton</translation>
         </message>
         <message>
-            <source>Added to your library. SCANCORE checks it for new episodes.</source>
-            <translation>Ditambahkan ke pustakamu. SCANCORE akan memeriksa episode barunya.</translation>
+            <source>Added to your library. MAN checks it for new episodes.</source>
+            <translation>Ditambahkan ke pustakamu. MAN akan memeriksa episode barunya.</translation>
         </message>
         <message>
             <source>View</source>
@@ -1486,8 +1490,8 @@
             <translation>Subtitle</translation>
         </message>
         <message>
-            <source>For SCANCORE's player. Subtitles with their own styling keep it, apart from the size.</source>
-            <translation>Untuk pemutar SCANCORE. Subtitel dengan gayanya sendiri tetap memakainya, kecuali ukuran.</translation>
+            <source>For MAN's player. Subtitles with their own styling keep it, apart from the size.</source>
+            <translation>Untuk pemutar MAN. Subtitel dengan gayanya sendiri tetap memakainya, kecuali ukuran.</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1622,8 +1626,8 @@
             <translation>Gestur</translation>
         </message>
         <message>
-            <source>A tap shows or hides the controls. Brightness changes only while SCANCORE is open.</source>
-            <translation>Ketuk untuk menampilkan atau menyembunyikan kontrol. Kecerahan hanya berubah selama SCANCORE terbuka.</translation>
+            <source>A tap shows or hides the controls. Brightness changes only while MAN is open.</source>
+            <translation>Ketuk untuk menampilkan atau menyembunyikan kontrol. Kecerahan hanya berubah selama MAN terbuka.</translation>
         </message>
         <message>
             <source>Swipe for brightness, volume and seeking</source>
@@ -3063,8 +3067,8 @@
             <translation>Nyalakan mode penyamaran</translation>
         </message>
         <message>
-            <source>Lock SCANCORE</source>
-            <translation>Kunci SCANCORE</translation>
+            <source>Lock MAN</source>
+            <translation>Kunci MAN</translation>
         </message>
         <message>
             <source>Sync with scancore.onl</source>
@@ -3152,8 +3156,8 @@
             <translation>Pelacakan</translation>
         </message>
         <message>
-            <source>This copy of SCANCORE was built without AniList, MyAnimeList and Comick ids, so tracking is off. Official downloads have them.</source>
-            <translation>Salinan SCANCORE ini dibuat tanpa ID AniList, MyAnimeList, dan Comick, jadi pelacakan mati. Unduhan resmi memilikinya.</translation>
+            <source>This copy of MAN was built without AniList, MyAnimeList and Comick ids, so tracking is off. Official downloads have them.</source>
+            <translation>Salinan MAN ini dibuat tanpa ID AniList, MyAnimeList, dan Comick, jadi pelacakan mati. Unduhan resmi memilikinya.</translation>
         </message>
         <message>
             <source>Keep your AniList lists up to date.</source>
@@ -3168,8 +3172,8 @@
             <translation>Comick</translation>
         </message>
         <message>
-            <source>Keep your Comick library up to date, and bring it into SCANCORE.</source>
-            <translation>Jaga pustaka Comick Anda tetap terbaru dan bawa ke SCANCORE.</translation>
+            <source>Keep your Comick library up to date, and bring it into MAN.</source>
+            <translation>Jaga pustaka Comick Anda tetap terbaru dan bawa ke MAN.</translation>
         </message>
         <message>
             <source>Comics catalogue</source>
@@ -3514,8 +3518,8 @@
             <translation>Tersalin. Tempel di pesan untuk pengembang, di Discord atau GitHub.</translation>
         </message>
         <message>
-            <source>SCANCORE closed unexpectedly</source>
-            <translation>SCANCORE tertutup tiba-tiba</translation>
+            <source>MAN closed unexpectedly</source>
+            <translation>MAN tertutup tiba-tiba</translation>
         </message>
         <message>
             <source>Crash report</source>
@@ -3530,8 +3534,8 @@
             <translation>Mengirim laporan ini ke pengembang membantu memperbaikinya. Isinya versi aplikasi, sistem Anda, di mana berhentinya, dan log terbaru aplikasi: tanpa pustaka, riwayat, atau detail akun.</translation>
         </message>
         <message>
-            <source>Reports from times SCANCORE closed unexpectedly. Diagnostics hold the app's recent log, for problems that are not crashes.</source>
-            <translation>Laporan saat SCANCORE tertutup tiba-tiba. Diagnostik berisi log terbaru aplikasi, untuk masalah yang bukan crash.</translation>
+            <source>Reports from times MAN closed unexpectedly. Diagnostics hold the app's recent log, for problems that are not crashes.</source>
+            <translation>Laporan saat MAN tertutup tiba-tiba. Diagnostik berisi log terbaru aplikasi, untuk masalah yang bukan crash.</translation>
         </message>
         <message>
             <source>No crash reports. Good news.</source>
@@ -3550,8 +3554,8 @@
             <translation>Salin</translation>
         </message>
         <message>
-            <source>SCANCORE crash report</source>
-            <translation>Laporan crash SCANCORE</translation>
+            <source>MAN crash report</source>
+            <translation>Laporan crash MAN</translation>
         </message>
         <message>
             <source>Report on GitHub</source>
@@ -3566,8 +3570,8 @@
             <translation>Salin diagnostik</translation>
         </message>
         <message>
-            <source>SCANCORE diagnostics</source>
-            <translation>Diagnostik SCANCORE</translation>
+            <source>MAN diagnostics</source>
+            <translation>Diagnostik MAN</translation>
         </message>
     </context>
     <context>
@@ -3830,8 +3834,8 @@
             <translation>Buka folder</translation>
         </message>
         <message>
-            <source>Battery optimisation pauses downloads when you leave SCANCORE.</source>
-            <translation>Pengoptimalan baterai menjeda unduhan saat Anda meninggalkan SCANCORE.</translation>
+            <source>Battery optimisation pauses downloads when you leave MAN.</source>
+            <translation>Pengoptimalan baterai menjeda unduhan saat Anda meninggalkan MAN.</translation>
         </message>
         <message>
             <source>Allow</source>
@@ -4103,8 +4107,8 @@
             <translation>Hapus </translation>
         </message>
         <message>
-            <source>Its sources disappear from SCANCORE. Series in your library stay, and come back when you install it again.</source>
-            <translation>Sumbernya hilang dari SCANCORE. Seri di pustaka Anda tetap ada dan kembali saat Anda memasangnya lagi.</translation>
+            <source>Its sources disappear from MAN. Series in your library stay, and come back when you install it again.</source>
+            <translation>Sumbernya hilang dari MAN. Seri di pustaka Anda tetap ada dan kembali saat Anda memasangnya lagi.</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -4119,8 +4123,8 @@
             <translation>”?</translation>
         </message>
         <message>
-            <source>Installed extensions stay installed, but they no longer get updates from it, and SCANCORE asks before trusting them again.</source>
-            <translation>Ekstensi yang terpasang tetap ada, tetapi tidak lagi mendapat pembaruan darinya, dan SCANCORE bertanya sebelum memercayainya lagi.</translation>
+            <source>Installed extensions stay installed, but they no longer get updates from it, and MAN asks before trusting them again.</source>
+            <translation>Ekstensi yang terpasang tetap ada, tetapi tidak lagi mendapat pembaruan darinya, dan MAN bertanya sebelum memercayainya lagi.</translation>
         </message>
         <message>
             <source>Trust </source>
@@ -4223,8 +4227,8 @@
             <translation>Belum ada repositori</translation>
         </message>
         <message>
-            <source>Extensions come from repositories that other people run. Have a repository link? Paste it here, or open it from the repository&apos;s page with SCANCORE.</source>
-            <translation>Ekstensi berasal dari repositori yang dikelola orang lain. Punya tautan repositori? Tempel di sini, atau buka dengan SCANCORE dari halaman repositori.</translation>
+            <source>Extensions come from repositories that other people run. Have a repository link? Paste it here, or open it from the repository&apos;s page with MAN.</source>
+            <translation>Ekstensi berasal dari repositori yang dikelola orang lain. Punya tautan repositori? Tempel di sini, atau buka dengan MAN dari halaman repositori.</translation>
         </message>
         <message>
             <source>Repository link</source>
@@ -4409,6 +4413,10 @@
         <message>
             <source>Sources</source>
             <translation>Sumber</translation>
+        </message>
+        <message>
+            <source>My MAN extensions</source>
+            <translation>Ekstensi MAN saya</translation>
         </message>
     </context>
     <context>
@@ -4604,8 +4612,8 @@
             <translation>Bagikan daftar dari pustaka Anda</translation>
         </message>
         <message>
-            <source>Anyone with the link sees it, and can add it all to their library in SCANCORE.</source>
-            <translation>Siapa pun yang punya tautannya bisa melihatnya dan menambahkan semuanya ke pustakanya di SCANCORE.</translation>
+            <source>Anyone with the link sees it, and can add it all to their library in MAN.</source>
+            <translation>Siapa pun yang punya tautannya bisa melihatnya dan menambahkan semuanya ke pustakanya di MAN.</translation>
         </message>
         <message>
             <source>Share</source>
@@ -4967,6 +4975,10 @@
             <source>Chapter %1</source>
             <translation>Bab %1</translation>
         </message>
+        <message>
+            <source>Open MAN</source>
+            <translation>Buka MAN</translation>
+        </message>
     </context>
     <context>
         <name>InterfaceSettings</name>
@@ -4983,8 +4995,8 @@
             <translation>Bahasa</translation>
         </message>
         <message>
-            <source>Help translate SCANCORE: the translations are the .ts files in the i18n folder of the repository.</source>
-            <translation>Bantu terjemahkan SCANCORE: terjemahannya adalah file .ts di folder i18n repositori.</translation>
+            <source>Help translate MAN: the translations are the .ts files in the i18n folder of the repository.</source>
+            <translation>Bantu terjemahkan MAN: terjemahannya adalah file .ts di folder i18n repositori.</translation>
         </message>
         <message>
             <source>Titles and chapter names stay as the sites write them.</source>
@@ -5203,8 +5215,8 @@
             <translation>Mulai</translation>
         </message>
         <message>
-            <source>Open SCANCORE on</source>
-            <translation>Buka SCANCORE di</translation>
+            <source>Open MAN on</source>
+            <translation>Buka MAN di</translation>
         </message>
         <message>
             <source>The page you see when the app starts.</source>
@@ -6101,8 +6113,8 @@
             <translation>Tidak ada di %1</translation>
         </message>
         <message>
-            <source>Open any comic, novel or anime and choose “Add to library” to keep it here. SCANCORE checks saved series for new chapters in the background.</source>
-            <translation>Buka komik, novel, atau anime apa pun lalu pilih “Tambah ke pustaka” untuk menyimpannya di sini. SCANCORE memeriksa bab baru dari seri tersimpan di latar belakang.</translation>
+            <source>Open any comic, novel or anime and choose “Add to library” to keep it here. MAN checks saved series for new chapters in the background.</source>
+            <translation>Buka komik, novel, atau anime apa pun lalu pilih “Tambah ke pustaka” untuk menyimpannya di sini. MAN memeriksa bab baru dari seri tersimpan di latar belakang.</translation>
         </message>
         <message>
             <source>Upcoming</source>
@@ -6229,6 +6241,10 @@
             <source>In Music, an anime's page or Now Playing, choose “Save to library” on a song to keep it here.</source>
             <translation>Di Musik, halaman anime, atau Sedang Diputar, pilih “Simpan ke perpustakaan” pada lagu agar ada di sini.</translation>
         </message>
+        <message>
+            <source>Open any comic, novel or show and choose “Add to library” to keep it here. MAN checks saved series for new chapters in the background.</source>
+            <translation>Buka komik, novel, atau acara apa pun lalu pilih “Tambahkan ke pustaka” untuk menyimpannya di sini. MAN memeriksa seri tersimpan untuk bab baru di latar belakang.</translation>
+        </message>
     </context>
     <context>
         <name>LibrarySettings</name>
@@ -6249,8 +6265,8 @@
             <translation>Periksa bab baru</translation>
         </message>
         <message>
-            <source>Saved comics and novels are checked in the background while SCANCORE is open.</source>
-            <translation>Komik dan novel tersimpan diperiksa di latar belakang saat SCANCORE terbuka.</translation>
+            <source>Saved comics and novels are checked in the background while MAN is open.</source>
+            <translation>Komik dan novel tersimpan diperiksa di latar belakang saat MAN terbuka.</translation>
         </message>
         <message>
             <source>Never</source>
@@ -6281,12 +6297,12 @@
             <translation>Selalu tercantum di Notifikasi; ini juga menampilkannya di notifikasi sistem.</translation>
         </message>
         <message>
-            <source>Announcements from SCANCORE</source>
-            <translation>Pengumuman dari SCANCORE</translation>
+            <source>Announcements from MAN</source>
+            <translation>Pengumuman dari MAN</translation>
         </message>
         <message>
-            <source>News about SCANCORE from scancore.onl, in Notifications as soon as they are posted.</source>
-            <translation>Kabar tentang SCANCORE dari scancore.onl, di Notifikasi segera setelah diterbitkan.</translation>
+            <source>News about MAN from scancore.onl, in Notifications as soon as they are posted.</source>
+            <translation>Kabar tentang MAN dari scancore.onl, di Notifikasi segera setelah diterbitkan.</translation>
         </message>
         <message>
             <source>Which series are checked</source>
@@ -6369,12 +6385,12 @@
             <translation>Membiarkan pemeriksaan pembaruan dan unduhan tetap berjalan di latar belakang.</translation>
         </message>
         <message>
-            <source>Battery optimisation stops SCANCORE in the background</source>
-            <translation>Pengoptimalan baterai menghentikan SCANCORE di latar belakang</translation>
+            <source>Battery optimisation stops MAN in the background</source>
+            <translation>Pengoptimalan baterai menghentikan MAN di latar belakang</translation>
         </message>
         <message>
-            <source>SCANCORE can run in the background</source>
-            <translation>SCANCORE dapat berjalan di latar belakang</translation>
+            <source>MAN can run in the background</source>
+            <translation>MAN dapat berjalan di latar belakang</translation>
         </message>
         <message>
             <source>Android closes it soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops.</source>
@@ -6493,20 +6509,20 @@
             <translation>Periksa bab dan episode baru</translation>
         </message>
         <message>
-            <source>Saved comics, novels and anime are checked in the background while SCANCORE is open.</source>
-            <translation>Komik, novel, dan anime yang disimpan diperiksa di latar belakang selama SCANCORE terbuka.</translation>
+            <source>Saved comics, novels and anime are checked in the background while MAN is open.</source>
+            <translation>Komik, novel, dan anime yang disimpan diperiksa di latar belakang selama MAN terbuka.</translation>
         </message>
         <message>
             <source>Notify me about new chapters and episodes</source>
             <translation>Beri tahu saya bab dan episode baru</translation>
         </message>
         <message>
-            <source>Android is not showing SCANCORE's notifications</source>
-            <translation>Android tidak menampilkan notifikasi SCANCORE</translation>
+            <source>Android is not showing MAN's notifications</source>
+            <translation>Android tidak menampilkan notifikasi MAN</translation>
         </message>
         <message>
-            <source>Allow them, or switch them back on in Android's settings for SCANCORE.</source>
-            <translation>Izinkan, atau aktifkan lagi di pengaturan Android untuk SCANCORE.</translation>
+            <source>Allow them, or switch them back on in Android's settings for MAN.</source>
+            <translation>Izinkan, atau aktifkan lagi di pengaturan Android untuk MAN.</translation>
         </message>
         <message>
             <source>Skip series not due a chapter yet</source>
@@ -6519,6 +6535,10 @@
         <message>
             <source>Rename, reorder or hide any list, and add your own. A hidden list's series stay on it and under All. Reading, Plan to read, On hold, Completed and Dropped keep their meaning for trackers and backups whatever they are called.</source>
             <translation>Ganti nama, urutkan ulang, atau sembunyikan daftar mana pun, dan tambahkan milikmu sendiri. Seri dari daftar tersembunyi tetap di sana dan di Semua. Membaca, Rencana dibaca, Ditunda, Selesai, dan Dihentikan tetap bermakna sama untuk pelacak dan cadangan, apa pun namanya.</translation>
+        </message>
+        <message>
+            <source>Saved comics, novels and shows are checked in the background while MAN is open.</source>
+            <translation>Komik, novel, dan acara tersimpan diperiksa di latar belakang saat MAN terbuka.</translation>
         </message>
     </context>
     <context>
@@ -6536,15 +6556,15 @@
             <translation>Tutup</translation>
         </message>
         <message>
-            <source>SCANCORE is built with this open-source software. Choose one to read its licence.</source>
-            <translation>SCANCORE dibuat dengan perangkat lunak sumber terbuka ini. Pilih salah satu untuk membaca lisensinya.</translation>
+            <source>MAN is built with this open-source software. Choose one to read its licence.</source>
+            <translation>MAN dibuat dengan perangkat lunak sumber terbuka ini. Pilih salah satu untuk membaca lisensinya.</translation>
         </message>
     </context>
     <context>
         <name>LockScreen</name>
         <message>
-            <source>SCANCORE is locked</source>
-            <translation>SCANCORE terkunci</translation>
+            <source>MAN is locked</source>
+            <translation>MAN terkunci</translation>
         </message>
         <message>
             <source>Too many tries. Try again in %1 s.</source>
@@ -6625,20 +6645,20 @@
             <translation>Gunakan tema ini?</translation>
         </message>
         <message>
-            <source> replaces your custom theme and switches SCANCORE to it.</source>
-            <translation> menggantikan tema kustom Anda dan menerapkannya ke SCANCORE.</translation>
+            <source> replaces your custom theme and switches MAN to it.</source>
+            <translation> menggantikan tema kustom Anda dan menerapkannya ke MAN.</translation>
         </message>
         <message>
             <source>Use theme</source>
             <translation>Gunakan tema</translation>
         </message>
         <message>
-            <source>Let SCANCORE run in the background?</source>
-            <translation>Izinkan SCANCORE berjalan di latar belakang?</translation>
+            <source>Let MAN run in the background?</source>
+            <translation>Izinkan MAN berjalan di latar belakang?</translation>
         </message>
         <message>
-            <source>Android&apos;s battery optimisation closes SCANCORE soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops. Android will ask you to allow it; you can change it later in Settings → Library.</source>
-            <translation>Pengoptimalan baterai Android menutup SCANCORE tak lama setelah Anda meninggalkannya, sehingga bab baru tidak diperiksa, unduhan dijeda, dan pembacaan suara berhenti. Android akan meminta Anda mengizinkannya; Anda dapat mengubahnya nanti di Pengaturan → Pustaka.</translation>
+            <source>Android&apos;s battery optimisation closes MAN soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops. Android will ask you to allow it; you can change it later in Settings → Library.</source>
+            <translation>Pengoptimalan baterai Android menutup MAN tak lama setelah Anda meninggalkannya, sehingga bab baru tidak diperiksa, unduhan dijeda, dan pembacaan suara berhenti. Android akan meminta Anda mengizinkannya; Anda dapat mengubahnya nanti di Pengaturan → Pustaka.</translation>
         </message>
         <message>
             <source>Allow</source>
@@ -7068,8 +7088,8 @@
             <translation>Cari lagu</translation>
         </message>
         <message>
-            <source>Add a repository of music extensions in Extensions, then install one. SCANCORE doesn't come with any.</source>
-            <translation>Tambahkan repositori ekstensi musik di Ekstensi, lalu pasang salah satunya. SCANCORE tidak menyertakan satu pun.</translation>
+            <source>Add a repository of music extensions in Extensions, then install one. MAN doesn't come with any.</source>
+            <translation>Tambahkan repositori ekstensi musik di Ekstensi, lalu pasang salah satunya. MAN tidak menyertakan satu pun.</translation>
         </message>
         <message>
             <source>These extensions have no list of their own; search them above.</source>
@@ -7083,8 +7103,8 @@
     <context>
         <name>NativePlayer</name>
         <message>
-            <source>This copy of SCANCORE has no video player for anime from extensions.</source>
-            <translation>Salinan SCANCORE ini tidak memiliki pemutar video untuk anime dari ekstensi.</translation>
+            <source>This copy of MAN has no video player for anime from extensions.</source>
+            <translation>Salinan MAN ini tidak memiliki pemutar video untuk anime dari ekstensi.</translation>
         </message>
         <message>
             <source>Play</source>
@@ -7205,6 +7225,10 @@
         <message>
             <source>Sharpen (Anime4K)</source>
             <translation>Pertajam (Anime4K)</translation>
+        </message>
+        <message>
+            <source>This copy of MAN has no video player for shows from extensions.</source>
+            <translation>Salinan MAN ini tidak memiliki pemutar video untuk acara dari ekstensi.</translation>
         </message>
     </context>
     <context>
@@ -8071,8 +8095,8 @@
             <translation>Tekan Ctrl+K untuk mencari apa saja atau pindah ke mana saja.</translation>
         </message>
         <message>
-            <source>Add series to your library and SCANCORE checks them for new chapters.</source>
-            <translation>Tambahkan seri ke pustaka dan SCANCORE akan memeriksa bab baru.</translation>
+            <source>Add series to your library and MAN checks them for new chapters.</source>
+            <translation>Tambahkan seri ke pustaka dan MAN akan memeriksa bab baru.</translation>
         </message>
         <message>
             <source>Download chapters to read without a connection.</source>
@@ -8087,8 +8111,8 @@
             <translation>Mulai menjelajah</translation>
         </message>
         <message>
-            <source>This is optional. SCANCORE comes with its own built-in sources for comics, novels and anime, so you can skip this step and add a repository later if you want more.</source>
-            <translation>Ini opsional. SCANCORE punya sumber bawaan sendiri untuk komik, novel, dan anime, jadi kamu bisa melewati langkah ini dan menambahkan repositori nanti kalau ingin lebih.</translation>
+            <source>This is optional. MAN comes with its own built-in sources for comics, novels and anime, so you can skip this step and add a repository later if you want more.</source>
+            <translation>Ini opsional. MAN punya sumber bawaan sendiri untuk komik, novel, dan anime, jadi kamu bisa melewati langkah ini dan menambahkan repositori nanti kalau ingin lebih.</translation>
         </message>
         <message>
             <source>Reading comics</source>
@@ -8123,8 +8147,8 @@
             <translation>Saat seri di pustakamu mendapat bab atau episode baru.</translation>
         </message>
         <message>
-            <source>News from SCANCORE</source>
-            <translation>Berita dari SCANCORE</translation>
+            <source>News from MAN</source>
+            <translation>Berita dari MAN</translation>
         </message>
         <message>
             <source>Announcements from scancore.onl.</source>
@@ -8195,8 +8219,8 @@
             <translation>Lewati</translation>
         </message>
         <message>
-            <source>Close the welcome and start using SCANCORE</source>
-            <translation>Tutup sambutan dan mulai pakai SCANCORE</translation>
+            <source>Close the welcome and start using MAN</source>
+            <translation>Tutup sambutan dan mulai pakai MAN</translation>
         </message>
         <message>
             <source>not now</source>
@@ -8319,8 +8343,8 @@
             <translation>Ekstensi dan repositori asal seri-serimu ditawarkan bersama cadangan, jadi seri itu terbuka di sumber yang sama.</translation>
         </message>
         <message>
-            <source>SCANCORE comes with its own sources for comics, novels and anime. If you have a link to an extension repository, it can go here; the Extensions page takes one any time.</source>
-            <translation>SCANCORE punya sumber sendiri untuk komik, novel, dan anime. Kalau kamu punya tautan repositori ekstensi, bisa ditaruh di sini; halaman Ekstensi juga menerimanya kapan saja.</translation>
+            <source>MAN comes with its own sources for comics, novels and anime. If you have a link to an extension repository, it can go here; the Extensions page takes one any time.</source>
+            <translation>MAN punya sumber sendiri untuk komik, novel, dan anime. Kalau kamu punya tautan repositori ekstensi, bisa ditaruh di sini; halaman Ekstensi juga menerimanya kapan saja.</translation>
         </message>
         <message>
             <source>Glass</source>
@@ -8371,8 +8395,8 @@
             <translation>Masuk atau buat akun</translation>
         </message>
         <message>
-            <source>New chapters of what you follow, and news from SCANCORE.</source>
-            <translation>Bab baru dari yang kamu ikuti, dan kabar dari SCANCORE.</translation>
+            <source>New chapters of what you follow, and news from MAN.</source>
+            <translation>Bab baru dari yang kamu ikuti, dan kabar dari MAN.</translation>
         </message>
         <message>
             <source>New chapters and episodes</source>
@@ -8783,8 +8807,8 @@
             <translation>Bagikan</translation>
         </message>
         <message>
-            <source>Watch %1 with me in SCANCORE: join the party with the code %2</source>
-            <translation>Tonton %1 bersamaku di SCANCORE: gabung ke pesta dengan kode %2</translation>
+            <source>Watch %1 with me in MAN: join the party with the code %2</source>
+            <translation>Tonton %1 bersamaku di MAN: gabung ke pesta dengan kode %2</translation>
         </message>
         <message>
             <source>Watch party</source>
@@ -8880,8 +8904,8 @@
             <translation>Kunci aplikasi</translation>
         </message>
         <message>
-            <source>Ask for a PIN when SCANCORE starts and after it has been away for a while.</source>
-            <translation>Minta PIN saat SCANCORE dibuka dan setelah ditinggal beberapa saat.</translation>
+            <source>Ask for a PIN when MAN starts and after it has been away for a while.</source>
+            <translation>Minta PIN saat MAN dibuka dan setelah ditinggal beberapa saat.</translation>
         </message>
         <message>
             <source> Fingerprint or face can unlock it too.</source>
@@ -8916,8 +8940,8 @@
             <translation>Kunci lagi</translation>
         </message>
         <message>
-            <source>After SCANCORE has been in the background this long.</source>
-            <translation>Setelah SCANCORE berada di latar belakang selama ini.</translation>
+            <source>After MAN has been in the background this long.</source>
+            <translation>Setelah MAN berada di latar belakang selama ini.</translation>
         </message>
         <message>
             <source>Only when it starts</source>
@@ -9150,8 +9174,8 @@
             <translation>Ini folder seri: pilih di Bagian pada filter sumber ini untuk melihatnya.</translation>
         </message>
         <message>
-            <source>This folder has no comics SCANCORE can read (CBZ, CBR, CB7, PDF or streamed pages). Books in EPUB are under Novels.</source>
-            <translation>Folder ini tidak berisi komik yang bisa dibaca SCANCORE (CBZ, CBR, CB7, PDF, atau halaman streaming). Buku EPUB ada di Novel.</translation>
+            <source>This folder has no comics MAN can read (CBZ, CBR, CB7, PDF or streamed pages). Books in EPUB are under Novels.</source>
+            <translation>Folder ini tidak berisi komik yang bisa dibaca MAN (CBZ, CBR, CB7, PDF, atau halaman streaming). Buku EPUB ada di Novel.</translation>
         </message>
         <message>
             <source>This book is not in EPUB.</source>
@@ -10325,8 +10349,8 @@
             <translation>Tutup</translation>
         </message>
         <message>
-            <source>SCANCORE · MUSIC</source>
-            <translation>SCANCORE · MUSIK</translation>
+            <source>MAN · MUSIC</source>
+            <translation>MAN · MUSIK</translation>
         </message>
         <message>
             <source>Position</source>
@@ -10531,16 +10555,16 @@
             <translation>Tema itu</translation>
         </message>
         <message>
-            <source> is on. Restart SCANCORE to make the window see-through.</source>
-            <translation> aktif. Mulai ulang SCANCORE agar jendela tembus pandang.</translation>
+            <source> is on. Restart MAN to make the window see-through.</source>
+            <translation> aktif. Mulai ulang MAN agar jendela tembus pandang.</translation>
         </message>
         <message>
             <source> is on</source>
             <translation> aktif</translation>
         </message>
         <message>
-            <source>SCANCORE does not open browser checks for its own site or your sync server.</source>
-            <translation>SCANCORE tidak membuka pemeriksaan browser untuk situsnya sendiri atau server sinkronisasi Anda.</translation>
+            <source>MAN does not open browser checks for its own site or your sync server.</source>
+            <translation>MAN tidak membuka pemeriksaan browser untuk situsnya sendiri atau server sinkronisasi Anda.</translation>
         </message>
         <message>
             <source>Popular ongoing</source>
@@ -10607,8 +10631,8 @@
             <translation>Belum ada: yang kamu baca dan tonton muncul di sini.</translation>
         </message>
         <message>
-            <source>Open SCANCORE</source>
-            <translation>Buka SCANCORE</translation>
+            <source>Open MAN</source>
+            <translation>Buka MAN</translation>
         </message>
         <message>
             <source>1 new chapter</source>
@@ -11067,8 +11091,8 @@
             <translation>%1 bab</translation>
         </message>
         <message>
-            <source>Added to your library. SCANCORE checks it for new chapters.</source>
-            <translation>Ditambahkan ke pustakamu. SCANCORE akan memeriksa bab barunya.</translation>
+            <source>Added to your library. MAN checks it for new chapters.</source>
+            <translation>Ditambahkan ke pustakamu. MAN akan memeriksa bab barunya.</translation>
         </message>
         <message>
             <source>View</source>
@@ -11305,8 +11329,8 @@
             <translation>Sumber</translation>
         </message>
         <message>
-            <source>The sites SCANCORE reads from</source>
-            <translation>Situs yang dibaca SCANCORE</translation>
+            <source>The sites MAN reads from</source>
+            <translation>Situs yang dibaca MAN</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -11517,8 +11541,8 @@
             <translation> akun</translation>
         </message>
         <message>
-            <source>SCANCORE </source>
-            <translation>SCANCORE </translation>
+            <source>MAN </source>
+            <translation>MAN </translation>
         </message>
         <message>
             <source> · Medium Dev</source>
@@ -11789,8 +11813,8 @@
             <translation>Sumber</translation>
         </message>
         <message>
-            <source>The sites SCANCORE reads from</source>
-            <translation>Situs yang dibaca SCANCORE</translation>
+            <source>The sites MAN reads from</source>
+            <translation>Situs yang dibaca MAN</translation>
         </message>
         <message>
             <source>Sources updated to version </source>
@@ -11833,8 +11857,8 @@
             <translation>Tambahkan repositori</translation>
         </message>
         <message>
-            <source>Paste a repository link, or open one from a repository&apos;s page with SCANCORE.</source>
-            <translation>Tempel tautan repositori, atau buka dengan SCANCORE dari halaman repositori.</translation>
+            <source>Paste a repository link, or open one from a repository&apos;s page with MAN.</source>
+            <translation>Tempel tautan repositori, atau buka dengan MAN dari halaman repositori.</translation>
         </message>
         <message>
             <source>Add</source>
@@ -11845,8 +11869,8 @@
             <translation>Perbarui ekstensi otomatis</translation>
         </message>
         <message>
-            <source>Installs updates signed by keys you already trust when SCANCORE checks its repositories.</source>
-            <translation>Memasang pembaruan yang ditandatangani kunci yang sudah Anda percayai saat SCANCORE memeriksa repositorinya.</translation>
+            <source>Installs updates signed by keys you already trust when MAN checks its repositories.</source>
+            <translation>Memasang pembaruan yang ditandatangani kunci yang sudah Anda percayai saat MAN memeriksa repositorinya.</translation>
         </message>
         <message>
             <source>On this device</source>
@@ -11873,8 +11897,8 @@
             <translation>Tambah folder</translation>
         </message>
         <message>
-            <source>Nothing is copied: SCANCORE reads the files where they are.</source>
-            <translation>Tidak ada yang disalin: SCANCORE membaca file di tempatnya.</translation>
+            <source>Nothing is copied: MAN reads the files where they are.</source>
+            <translation>Tidak ada yang disalin: MAN membaca file di tempatnya.</translation>
         </message>
         <message>
             <source>Add folder</source>
@@ -11897,8 +11921,8 @@
             <translation>Daftar sumber</translation>
         </message>
         <message>
-            <source>Site addresses and availability come from the SCANCORE repository, so a moved or broken site can be fixed without a new release.</source>
-            <translation>Alamat dan ketersediaan situs berasal dari repositori SCANCORE, jadi situs yang pindah atau rusak bisa diperbaiki tanpa rilis baru.</translation>
+            <source>Site addresses and availability come from the MAN repository, so a moved or broken site can be fixed without a new release.</source>
+            <translation>Alamat dan ketersediaan situs berasal dari repositori MAN, jadi situs yang pindah atau rusak bisa diperbaiki tanpa rilis baru.</translation>
         </message>
         <message>
             <source>Version </source>
@@ -11969,8 +11993,8 @@
             <translation>Terpasang. Ekstensi dari repositori yang Anda tambahkan berjalan di dalamnya.</translation>
         </message>
         <message>
-            <source>About 100 MB. Needed to run extensions on this computer; SCANCORE downloads it into the app data folder.</source>
-            <translation>Sekitar 100 MB. Diperlukan untuk menjalankan ekstensi di komputer ini; SCANCORE mengunduhnya ke folder data aplikasi.</translation>
+            <source>About 100 MB. Needed to run extensions on this computer; MAN downloads it into the app data folder.</source>
+            <translation>Sekitar 100 MB. Diperlukan untuk menjalankan ekstensi di komputer ini; MAN mengunduhnya ke folder data aplikasi.</translation>
         </message>
         <message>
             <source>Extensions runtime installed</source>
@@ -12141,8 +12165,8 @@
             <translation>Semua dalam satu kisi</translation>
         </message>
         <message>
-            <source>Extensions come from repositories you add. SCANCORE has none of its own.</source>
-            <translation>Ekstensi berasal dari repositori yang Anda tambahkan. SCANCORE tidak punya repositori sendiri.</translation>
+            <source>Extensions come from repositories you add. MAN has none of its own.</source>
+            <translation>Ekstensi berasal dari repositori yang Anda tambahkan. MAN tidak punya repositori sendiri.</translation>
         </message>
         <message>
             <source>Pick them from “More sources” on the Novels page; pasted book links from any of them open directly.</source>
@@ -12294,8 +12318,8 @@
             <translation>Cadangan</translation>
         </message>
         <message>
-            <source>Restoring replaces what is on this device when SCANCORE next starts.</source>
-            <translation>Memulihkan akan mengganti isi perangkat ini saat SCANCORE dimulai berikutnya.</translation>
+            <source>Restoring replaces what is on this device when MAN next starts.</source>
+            <translation>Memulihkan akan mengganti isi perangkat ini saat MAN dimulai berikutnya.</translation>
         </message>
         <message>
             <source>Back up everything</source>
@@ -12314,8 +12338,8 @@
             <translation>Pulihkan</translation>
         </message>
         <message>
-            <source>SCANCORE backup (*.scancore)</source>
-            <translation>Cadangan SCANCORE (*.scancore)</translation>
+            <source>MAN backup (*.scancore)</source>
+            <translation>Cadangan MAN (*.scancore)</translation>
         </message>
         <message>
             <source>Backup saved</source>
@@ -12328,6 +12352,10 @@
         <message>
             <source>Covers and pages you have viewed, kept so they load instantly next time. The oldest are removed first when it is full. Covers of your library and of what you read lately are kept apart and stay.</source>
             <translation>Sampul dan halaman yang sudah kamu lihat, disimpan agar langsung termuat lain kali. Yang paling lama dihapus lebih dulu saat penuh. Sampul pustakamu dan bacaan terakhirmu disimpan terpisah dan tetap ada.</translation>
+        </message>
+        <message>
+            <source>Your library, history, reading positions and settings in a MAN backup. Downloaded media files are stored separately.</source>
+            <translation>Pustaka, riwayat, posisi baca, dan pengaturan Anda dalam cadangan MAN. File media yang diunduh disimpan terpisah.</translation>
         </message>
     </context>
     <context>
@@ -12456,8 +12484,8 @@
             <translation>Setelah %1, lanjutkan dari %2</translation>
         </message>
         <message>
-            <source>From SCANCORE's list</source>
-            <translation>Dari daftar SCANCORE</translation>
+            <source>From MAN's list</source>
+            <translation>Dari daftar MAN</translation>
         </message>
         <message>
             <source>Suggested by readers</source>
@@ -12741,8 +12769,8 @@
             <translation>Lihat desktop Anda melalui jendela.</translation>
         </message>
         <message>
-            <source>Takes effect when SCANCORE restarts.</source>
-            <translation>Berlaku saat SCANCORE dimulai ulang.</translation>
+            <source>Takes effect when MAN restarts.</source>
+            <translation>Berlaku saat MAN dimulai ulang.</translation>
         </message>
         <message>
             <source>See your desktop through the window. Takes effect after a restart.</source>
@@ -12761,8 +12789,8 @@
             <translation>Latar</translation>
         </message>
         <message>
-            <source>PNG, JPEG, GIF or WebP, up to 40 MB. SCANCORE keeps its own copy. Animated backgrounds pause while a reader or the player is open.</source>
-            <translation>PNG, JPEG, GIF, atau WebP, hingga 40 MB. SCANCORE menyimpan salinannya sendiri. Latar animasi berhenti saat pembaca atau pemutar terbuka.</translation>
+            <source>PNG, JPEG, GIF or WebP, up to 40 MB. MAN keeps its own copy. Animated backgrounds pause while a reader or the player is open.</source>
+            <translation>PNG, JPEG, GIF, atau WebP, hingga 40 MB. MAN menyimpan salinannya sendiri. Latar animasi berhenti saat pembaca atau pemutar terbuka.</translation>
         </message>
         <message>
             <source>Background picture</source>
@@ -12825,8 +12853,8 @@
             <translation>Galeri</translation>
         </message>
         <message>
-            <source>the themes folder of the SCANCORE repository.</source>
-            <translation>folder themes di repositori SCANCORE.</translation>
+            <source>the themes folder of the MAN repository.</source>
+            <translation>folder themes di repositori MAN.</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -12889,8 +12917,8 @@
             <translation>Semua file (*)</translation>
         </message>
         <message>
-            <source>SCANCORE theme (*.sct)</source>
-            <translation>Tema SCANCORE (*.sct)</translation>
+            <source>MAN theme (*.sct)</source>
+            <translation>Tema MAN (*.sct)</translation>
         </message>
         <message>
             <source>Saved </source>
@@ -12944,8 +12972,8 @@
             <translation>Masuk di halaman yang terbuka, lalu tempel token yang ditampilkan.</translation>
         </message>
         <message>
-            <source>Waiting for you to allow SCANCORE on the page that opened…</source>
-            <translation>Menunggu Anda mengizinkan SCANCORE di halaman yang terbuka…</translation>
+            <source>Waiting for you to allow MAN on the page that opened…</source>
+            <translation>Menunggu Anda mengizinkan MAN di halaman yang terbuka…</translation>
         </message>
         <message>
             <source>Waiting for you to sign in on the page that opened…</source>
@@ -12988,12 +13016,12 @@
             <translation>Gunakan sesi masuk</translation>
         </message>
         <message>
-            <source>%1 signed SCANCORE out, so progress is not reaching it. Connect again.</source>
-            <translation>%1 mengeluarkan SCANCORE, jadi progres tidak sampai ke sana. Hubungkan lagi.</translation>
+            <source>%1 signed MAN out, so progress is not reaching it. Connect again.</source>
+            <translation>%1 mengeluarkan MAN, jadi progres tidak sampai ke sana. Hubungkan lagi.</translation>
         </message>
         <message>
-            <source>Sign in to AniList and allow SCANCORE; this closes by itself.</source>
-            <translation>Masuk ke AniList dan izinkan SCANCORE; ini menutup sendiri.</translation>
+            <source>Sign in to AniList and allow MAN; this closes by itself.</source>
+            <translation>Masuk ke AniList dan izinkan MAN; ini menutup sendiri.</translation>
         </message>
         <message>
             <source>Connect again</source>
@@ -13259,8 +13287,8 @@
     <context>
         <name>UpdateBanner</name>
         <message>
-            <source>SCANCORE </source>
-            <translation>SCANCORE </translation>
+            <source>MAN </source>
+            <translation>MAN </translation>
         </message>
         <message>
             <source> is ready</source>
@@ -13291,8 +13319,8 @@
             <translation>Nanti</translation>
         </message>
         <message>
-            <source>SCANCORE %1 is installed in another folder</source>
-            <translation>SCANCORE %1 terpasang di folder lain</translation>
+            <source>MAN %1 is installed in another folder</source>
+            <translation>MAN %1 terpasang di folder lain</translation>
         </message>
         <message>
             <source>This copy is %1. Open the new one; you can uninstall this one after.</source>
@@ -13385,8 +13413,8 @@
             <translation>Server bawaan</translation>
         </message>
         <message>
-            <source>The player SCANCORE has without extensions</source>
-            <translation>Pemutar bawaan SCANCORE tanpa ekstensi</translation>
+            <source>The player MAN has without extensions</source>
+            <translation>Pemutar bawaan MAN tanpa ekstensi</translation>
         </message>
         <message>
             <source>Back</source>
@@ -13436,32 +13464,32 @@
             <translation>Dilanjutkan pada </translation>
         </message>
         <message>
-            <source>This copy of SCANCORE cannot play this video</source>
-            <translation>Salinan SCANCORE ini tidak dapat memutar video ini</translation>
+            <source>This copy of MAN cannot play this video</source>
+            <translation>Salinan MAN ini tidak dapat memutar video ini</translation>
         </message>
         <message>
             <source>Its built-in browser lacks the H.264 video codec. Watch this episode in your browser, or use </source>
             <translation>Peramban bawaannya tidak punya codec video H.264. Tonton episode ini di peramban Anda, atau gunakan </translation>
         </message>
         <message>
-            <source>the SCANCORE Flatpak or your distribution&apos;s package, which include it.</source>
-            <translation>Flatpak SCANCORE atau paket distribusi Anda, yang menyertakannya.</translation>
+            <source>the MAN Flatpak or your distribution&apos;s package, which include it.</source>
+            <translation>Flatpak MAN atau paket distribusi Anda, yang menyertakannya.</translation>
         </message>
         <message>
             <source>Open in browser</source>
             <translation>Buka di peramban</translation>
         </message>
         <message>
-            <source>Get SCANCORE</source>
-            <translation>Dapatkan SCANCORE</translation>
+            <source>Get MAN</source>
+            <translation>Dapatkan MAN</translation>
         </message>
         <message>
             <source>Looking for %1 on your anime sources…</source>
             <translation>Mencari %1 di sumber anime Anda…</translation>
         </message>
         <message>
-            <source>This build of SCANCORE has no embedded browser, which the ReAnime player needs.</source>
-            <translation>Build SCANCORE ini tidak punya peramban bawaan yang dibutuhkan pemutar ReAnime.</translation>
+            <source>This build of MAN has no embedded browser, which the ReAnime player needs.</source>
+            <translation>Build MAN ini tidak punya peramban bawaan yang dibutuhkan pemutar ReAnime.</translation>
         </message>
         <message>
             <source>Try again</source>
@@ -13596,8 +13624,8 @@
             <translation>Lainnya…</translation>
         </message>
         <message>
-            <source>Keep SCANCORE open while it plays there: the video comes through it.</source>
-            <translation>Biarkan SCANCORE terbuka selama diputar di sana: videonya lewat SCANCORE.</translation>
+            <source>Keep MAN open while it plays there: the video comes through it.</source>
+            <translation>Biarkan MAN terbuka selama diputar di sana: videonya lewat MAN.</translation>
         </message>
         <message>
             <source>The party is over.</source>
@@ -13819,8 +13847,8 @@
             <translation>%1 %2</translation>
         </message>
         <message>
-            <source>SCANCORE Wrapped </source>
-            <translation>SCANCORE Wrapped </translation>
+            <source>MAN Wrapped </source>
+            <translation>MAN Wrapped </translation>
         </message>
         <message>
             <source>Close</source>
@@ -13951,8 +13979,8 @@
             <translation>seri pertama tempat Anda menyelesaikan sesuatu, pada </translation>
         </message>
         <message>
-            <source>My %1 in SCANCORE</source>
-            <translation>%1 saya di SCANCORE</translation>
+            <source>My %1 in MAN</source>
+            <translation>%1 saya di MAN</translation>
         </message>
         <message>
             <source>Top series</source>
@@ -14397,8 +14425,8 @@
             <translation>Bab yang selesai dan waktu membaca serta menonton muncul di sini.</translation>
         </message>
         <message>
-            <source> in SCANCORE</source>
-            <translation> di SCANCORE</translation>
+            <source> in MAN</source>
+            <translation> di MAN</translation>
         </message>
         <message>
             <source>You spent </source>
@@ -14504,8 +14532,8 @@
     <context>
         <name>sc::App</name>
         <message>
-            <source>SCANCORE %1 is available</source>
-            <translation>SCANCORE %1 tersedia</translation>
+            <source>MAN %1 is available</source>
+            <translation>MAN %1 tersedia</translation>
         </message>
         <message>
             <source>See what is new and update.</source>
@@ -14582,8 +14610,8 @@
     <context>
         <name>sc::Lock</name>
         <message>
-            <source>Unlock SCANCORE</source>
-            <translation>Buka kunci SCANCORE</translation>
+            <source>Unlock MAN</source>
+            <translation>Buka kunci MAN</translation>
         </message>
         <message>
             <source>Use PIN</source>
@@ -15658,6 +15686,24 @@
         <message>
             <source>Unpin</source>
             <translation>Lepas sematan</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfilesSettings</name>
+        <message>
+            <source>Each profile has its own library, progress, history, settings, sync account and site sign-ins. Extensions are shared. Switching starts MAN again.</source>
+            <translation>Setiap profil memiliki pustaka, progres, riwayat, pengaturan, akun sinkronisasi, dan login situs sendiri. Ekstensi digunakan bersama. MAN dimulai ulang saat berpindah profil.</translation>
+        </message>
+        <message>
+            <source> On this device MAN closes, and opens on the new profile.</source>
+            <translation> Di perangkat ini, MAN ditutup lalu dibuka dengan profil baru.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundCloudHub</name>
+        <message>
+            <source>Enter the eight digits from your browser. This session ends when you close MAN.</source>
+            <translation>Masukkan delapan digit dari browser Anda. Sesi ini berakhir saat Anda menutup MAN.</translation>
         </message>
     </context>
 </TS>

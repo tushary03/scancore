@@ -129,7 +129,7 @@ Rectangle {
         Text {
             x: 10 * pv.u
             y: 4 * pv.u
-            text: "scancore"
+            text: "man"
             color: Theme.text
             font.family: Theme.fontSans
             font.pixelSize: 64 * pv.u

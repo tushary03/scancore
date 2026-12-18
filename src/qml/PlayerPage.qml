@@ -2,7 +2,7 @@ pragma Singleton
 import QtQuick
 
 // The small page web players load around a provider's player (an iframe):
-// it reads the player's time through getTime/seek messages, so SCANCORE can
+// it reads the player's time through getTime/seek messages, so MAN can
 // resume, skip intros and play the next episode. Taps go to the player
 // itself, its own controls and menus; nothing of ours lies over it.
 // Pop-ups are refused by the web views (WebPlayer, WebPlayer.java), and if

@@ -35,7 +35,7 @@ Column {
             .map(k => encodeURIComponent(k) + "=" + encodeURIComponent(params[k])).join("&")
     }
 
-    // Only the website keeps comments; a SCANCORE sync server does not.
+    // Only the website keeps comments; a MAN sync server does not.
     function load() {
         if (!active || !title) return
         state = "loading"

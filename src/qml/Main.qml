@@ -18,7 +18,7 @@ ApplicationWindow {
     // On Windows main.cpp shows it once its first frame is ready, so it does
     // not open white.
     visible: Qt.platform.os !== "windows"
-    title: "SCANCORE"
+    title: "MAN"
     // Android: the window reaches under the status and navigation bars (the
     // pages pad by SafeArea). Qt 6.12 no longer does this by itself, which
     // left the Android theme's dark grey in the bars over a light theme.
@@ -419,7 +419,7 @@ ApplicationWindow {
         function systemBack() {
             // The welcome: its previous step. On its first step, Back closes
             // it when Settings showed it again, or, on the first run, sends
-            // SCANCORE to the background as on any first screen (nothing
+            // MAN to the background as on any first screen (nothing
             // behind it moves).
             if (onboarding.item) {
                 if (!onboarding.item.back()) {
@@ -435,7 +435,7 @@ ApplicationWindow {
             if (back() || App.platform !== "android") return
             // A TV (as its own apps do): Back first takes the focus to the
             // sidebar's current section, and leaves only from there (Back
-            // was pressed to get out of a row and SCANCORE went away).
+            // was pressed to get out of a row and MAN went away).
             const remote = spatialFocus.owner
             if (App.tv && remote.active && sidebar.visible && sidebar.currentButton && remote.current !== sidebar.currentButton) {
                 remote.focusOn(sidebar.currentButton)
@@ -999,7 +999,7 @@ ApplicationWindow {
         id: themeConfirm
         heading: qsTr("Use this theme?")
         message: decodeURIComponent(String(window.pendingTheme).replace(/^.*\//, ""))
-            + qsTr(" replaces your custom theme and switches SCANCORE to it.")
+            + qsTr(" replaces your custom theme and switches MAN to it.")
         confirmText: qsTr("Use theme")
         onConfirmed: window.importTheme(window.pendingTheme)
     }
@@ -1048,8 +1048,8 @@ ApplicationWindow {
     // soon after the app leaves the screen. Settings → Library has it later.
     ConfirmDialog {
         id: batteryAsk
-        heading: qsTr("Let SCANCORE run in the background?")
-        message: qsTr("Android's battery optimisation closes SCANCORE soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops. Android will ask you to allow it; you can change it later in Settings → Library.")
+        heading: qsTr("Let MAN run in the background?")
+        message: qsTr("Android's battery optimisation closes MAN soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops. Android will ask you to allow it; you can change it later in Settings → Library.")
         confirmText: qsTr("Allow")
         onConfirmed: App.askBatteryUnrestricted()
     }

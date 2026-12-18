@@ -378,7 +378,7 @@ bool Piper::ensurePlayer() {
     static const std::pair<const char *, const char *> options[]{
         {"vo", "null"}, {"vid", "no"}, {"audio-display", "no"}, {"idle", "yes"}, {"config", "no"}, {"load-scripts", "no"},
         {"ytdl", "no"}, {"terminal", "no"}, {"input-default-bindings", "no"}, {"keep-open", "no"}, {"cache", "no"},
-        {"audio-client-name", "SCANCORE"}};
+        {"audio-client-name", "MAN"}};
     for (const auto &[name, value] : options)
         mpv_set_option_string(mpv, name, value);
     // Development hook: SCANCORE_PIPER_AO=null speaks in silence, with the

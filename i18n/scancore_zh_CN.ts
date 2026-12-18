@@ -80,8 +80,8 @@
             <translation>帮助与社区</translation>
         </message>
         <message>
-            <source>The SCANCORE website</source>
-            <translation>SCANCORE 网站</translation>
+            <source>The MAN website</source>
+            <translation>MAN 网站</translation>
         </message>
         <message>
             <source>Discord</source>
@@ -112,8 +112,8 @@
             <translation>许可证</translation>
         </message>
         <message>
-            <source>The open-source software inside SCANCORE</source>
-            <translation>SCANCORE 中的开源软件</translation>
+            <source>The open-source software inside MAN</source>
+            <translation>MAN 中的开源软件</translation>
         </message>
         <message>
             <source>Keyboard shortcuts</source>
@@ -170,6 +170,10 @@
         <message>
             <source>To send to the developer when something goes wrong</source>
             <translation>出问题时发给开发者</translation>
+        </message>
+        <message>
+            <source>M: manga, manhwa, manhua &amp; music · A: anime · N: novels</source>
+            <translation>M：漫画、韩漫、国漫和音乐 · A：动画 · N：小说</translation>
         </message>
     </context>
     <context>
@@ -267,8 +271,8 @@
             <translation>你的书库和阅读进度会保留在此设备上。重新登录前将停止同步。</translation>
         </message>
         <message>
-            <source>The SCANCORE sync server keeps your account, library, progress and activity on a computer, NAS or server of your own. </source>
-            <translation>SCANCORE 同步服务器会把你的账号、书库、进度和动态保存在你自己的电脑、NAS 或服务器上。 </translation>
+            <source>The MAN sync server keeps your account, library, progress and activity on a computer, NAS or server of your own. </source>
+            <translation>MAN 同步服务器会把你的账号、书库、进度和动态保存在你自己的电脑、NAS 或服务器上。 </translation>
         </message>
         <message>
             <source>Start it with one Docker command (see How to set it up), then enter its address and sign in here.</source>
@@ -355,8 +359,8 @@
             <translation>。里面的内容会保留，其他设备仍有各自的副本。</translation>
         </message>
         <message>
-            <source>Keep a SCANCORE folder on any WebDAV server, such as Nextcloud, ownCloud, Synology or Koofr. </source>
-            <translation>在任意 WebDAV 服务器（如 Nextcloud、ownCloud、Synology 或 Koofr）上放一个 SCANCORE 文件夹。 </translation>
+            <source>Keep a MAN folder on any WebDAV server, such as Nextcloud, ownCloud, Synology or Koofr. </source>
+            <translation>在任意 WebDAV 服务器（如 Nextcloud、ownCloud、Synology 或 Koofr）上放一个 MAN 文件夹。 </translation>
         </message>
         <message>
             <source>Every device you connect to it syncs with the others, no account needed.</source>
@@ -395,8 +399,8 @@
             <translation>选择一个由 Syncthing、Dropbox、OneDrive、iCloud Drive 或 Nextcloud 在你的电脑之间保持一致的文件夹。 </translation>
         </message>
         <message>
-            <source>SCANCORE keeps a small file for each device in it and reads the others&apos;.</source>
-            <translation>SCANCORE 会在其中为每台设备保存一个小文件，并读取其他设备的文件。</translation>
+            <source>MAN keeps a small file for each device in it and reads the others&apos;.</source>
+            <translation>MAN 会在其中为每台设备保存一个小文件，并读取其他设备的文件。</translation>
         </message>
         <message>
             <source>Choose folder</source>
@@ -598,8 +602,8 @@
             <translation>12 个月</translation>
         </message>
         <message>
-            <source>Time counts while SCANCORE is in use: in a reader, playing an episode, or browsing. Chapters finished before time was kept come from your reading history.</source>
-            <translation>使用 SCANCORE 时会计时：在阅读器中、播放剧集或浏览时。开始计时之前读完的章节来自你的阅读记录。</translation>
+            <source>Time counts while MAN is in use: in a reader, playing an episode, or browsing. Chapters finished before time was kept come from your reading history.</source>
+            <translation>使用 MAN 时会计时：在阅读器中、播放剧集或浏览时。开始计时之前读完的章节来自你的阅读记录。</translation>
         </message>
         <message>
             <source>Friends</source>
@@ -811,8 +815,8 @@
             <translation>正在连接…</translation>
         </message>
         <message>
-            <source>Sign in and allow SCANCORE; this page closes by itself.</source>
-            <translation>登录并允许 SCANCORE；此页面会自动关闭。</translation>
+            <source>Sign in and allow MAN; this page closes by itself.</source>
+            <translation>登录并允许 MAN；此页面会自动关闭。</translation>
         </message>
     </context>
     <context>
@@ -1197,8 +1201,8 @@
             <translation>已看：标为未看</translation>
         </message>
         <message>
-            <source>Added to your library. SCANCORE checks it for new episodes.</source>
-            <translation>已加入书库。SCANCORE 会检查新剧集。</translation>
+            <source>Added to your library. MAN checks it for new episodes.</source>
+            <translation>已加入书库。MAN 会检查新剧集。</translation>
         </message>
         <message>
             <source>View</source>
@@ -1486,8 +1490,8 @@
             <translation>字幕</translation>
         </message>
         <message>
-            <source>For SCANCORE's player. Subtitles with their own styling keep it, apart from the size.</source>
-            <translation>用于 SCANCORE 播放器。自带样式的字幕会保留其样式，大小除外。</translation>
+            <source>For MAN's player. Subtitles with their own styling keep it, apart from the size.</source>
+            <translation>用于 MAN 播放器。自带样式的字幕会保留其样式，大小除外。</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1622,8 +1626,8 @@
             <translation>手势</translation>
         </message>
         <message>
-            <source>A tap shows or hides the controls. Brightness changes only while SCANCORE is open.</source>
-            <translation>轻点显示或隐藏控件。亮度仅在 SCANCORE 打开时改变。</translation>
+            <source>A tap shows or hides the controls. Brightness changes only while MAN is open.</source>
+            <translation>轻点显示或隐藏控件。亮度仅在 MAN 打开时改变。</translation>
         </message>
         <message>
             <source>Swipe for brightness, volume and seeking</source>
@@ -3063,8 +3067,8 @@
             <translation>开启无痕模式</translation>
         </message>
         <message>
-            <source>Lock SCANCORE</source>
-            <translation>锁定 SCANCORE</translation>
+            <source>Lock MAN</source>
+            <translation>锁定 MAN</translation>
         </message>
         <message>
             <source>Sync with scancore.onl</source>
@@ -3156,8 +3160,8 @@
             <translation>读完一章或看完一集，会在你连接的每个追踪平台上更新进度。动画按 AniList 条目匹配，漫画和小说按目录条目或标题匹配；也可以在作品页面手动关联。</translation>
         </message>
         <message>
-            <source>This copy of SCANCORE was built without AniList, MyAnimeList and Comick ids, so tracking is off. Official downloads have them.</source>
-            <translation>这份 SCANCORE 构建时没有 AniList、MyAnimeList 和 Comick 的 ID，因此追踪已关闭。官方下载版包含它们。</translation>
+            <source>This copy of MAN was built without AniList, MyAnimeList and Comick ids, so tracking is off. Official downloads have them.</source>
+            <translation>这份 MAN 构建时没有 AniList、MyAnimeList 和 Comick 的 ID，因此追踪已关闭。官方下载版包含它们。</translation>
         </message>
         <message>
             <source>Comics catalogue</source>
@@ -3196,8 +3200,8 @@
             <translation>Comick</translation>
         </message>
         <message>
-            <source>Keep your Comick library up to date, and bring it into SCANCORE.</source>
-            <translation>让你的 Comick 书库保持最新，并导入 SCANCORE。</translation>
+            <source>Keep your Comick library up to date, and bring it into MAN.</source>
+            <translation>让你的 Comick 书库保持最新，并导入 MAN。</translation>
         </message>
         <message>
             <source>Discord</source>
@@ -3514,8 +3518,8 @@
             <translation>已复制。请粘贴到发给开发者的消息中，Discord 或 GitHub 均可。</translation>
         </message>
         <message>
-            <source>SCANCORE closed unexpectedly</source>
-            <translation>SCANCORE 意外关闭</translation>
+            <source>MAN closed unexpectedly</source>
+            <translation>MAN 意外关闭</translation>
         </message>
         <message>
             <source>Crash report</source>
@@ -3530,8 +3534,8 @@
             <translation>把这份报告发给开发者有助于修复问题。其中包含应用版本、你的系统、停止的位置和应用最近的日志，不含书库、历史或账号信息。</translation>
         </message>
         <message>
-            <source>Reports from times SCANCORE closed unexpectedly. Diagnostics hold the app's recent log, for problems that are not crashes.</source>
-            <translation>SCANCORE 意外关闭时生成的报告。诊断信息包含应用最近的日志，用于非崩溃类问题。</translation>
+            <source>Reports from times MAN closed unexpectedly. Diagnostics hold the app's recent log, for problems that are not crashes.</source>
+            <translation>MAN 意外关闭时生成的报告。诊断信息包含应用最近的日志，用于非崩溃类问题。</translation>
         </message>
         <message>
             <source>No crash reports. Good news.</source>
@@ -3550,8 +3554,8 @@
             <translation>复制</translation>
         </message>
         <message>
-            <source>SCANCORE crash report</source>
-            <translation>SCANCORE 崩溃报告</translation>
+            <source>MAN crash report</source>
+            <translation>MAN 崩溃报告</translation>
         </message>
         <message>
             <source>Report on GitHub</source>
@@ -3566,8 +3570,8 @@
             <translation>复制诊断信息</translation>
         </message>
         <message>
-            <source>SCANCORE diagnostics</source>
-            <translation>SCANCORE 诊断信息</translation>
+            <source>MAN diagnostics</source>
+            <translation>MAN 诊断信息</translation>
         </message>
     </context>
     <context>
@@ -3830,8 +3834,8 @@
             <translation>打开文件夹</translation>
         </message>
         <message>
-            <source>Battery optimisation pauses downloads when you leave SCANCORE.</source>
-            <translation>离开 SCANCORE 后，电池优化会暂停下载。</translation>
+            <source>Battery optimisation pauses downloads when you leave MAN.</source>
+            <translation>离开 MAN 后，电池优化会暂停下载。</translation>
         </message>
         <message>
             <source>Allow</source>
@@ -4103,8 +4107,8 @@
             <translation>移除 </translation>
         </message>
         <message>
-            <source>Its sources disappear from SCANCORE. Series in your library stay, and come back when you install it again.</source>
-            <translation>它的来源会从 SCANCORE 中消失。书库里的作品会保留，重新安装后就会回来。</translation>
+            <source>Its sources disappear from MAN. Series in your library stay, and come back when you install it again.</source>
+            <translation>它的来源会从 MAN 中消失。书库里的作品会保留，重新安装后就会回来。</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -4119,8 +4123,8 @@
             <translation>”？</translation>
         </message>
         <message>
-            <source>Installed extensions stay installed, but they no longer get updates from it, and SCANCORE asks before trusting them again.</source>
-            <translation>已安装的扩展仍会保留，但不再从这里获得更新，并且 SCANCORE 会在再次信任前询问你。</translation>
+            <source>Installed extensions stay installed, but they no longer get updates from it, and MAN asks before trusting them again.</source>
+            <translation>已安装的扩展仍会保留，但不再从这里获得更新，并且 MAN 会在再次信任前询问你。</translation>
         </message>
         <message>
             <source>Trust </source>
@@ -4223,8 +4227,8 @@
             <translation>还没有仓库</translation>
         </message>
         <message>
-            <source>Extensions come from repositories that other people run. Have a repository link? Paste it here, or open it from the repository&apos;s page with SCANCORE.</source>
-            <translation>扩展来自别人运营的仓库。有仓库链接吗？粘贴到这里，或在仓库页面上用 SCANCORE 打开。</translation>
+            <source>Extensions come from repositories that other people run. Have a repository link? Paste it here, or open it from the repository&apos;s page with MAN.</source>
+            <translation>扩展来自别人运营的仓库。有仓库链接吗？粘贴到这里，或在仓库页面上用 MAN 打开。</translation>
         </message>
         <message>
             <source>Repository link</source>
@@ -4409,6 +4413,10 @@
         <message>
             <source>Sources</source>
             <translation>来源</translation>
+        </message>
+        <message>
+            <source>My MAN extensions</source>
+            <translation>我的 MAN 扩展</translation>
         </message>
     </context>
     <context>
@@ -4604,8 +4612,8 @@
             <translation>从书库分享一个列表</translation>
         </message>
         <message>
-            <source>Anyone with the link sees it, and can add it all to their library in SCANCORE.</source>
-            <translation>任何拿到链接的人都能看到它，并可在 SCANCORE 中将其全部加入自己的书库。</translation>
+            <source>Anyone with the link sees it, and can add it all to their library in MAN.</source>
+            <translation>任何拿到链接的人都能看到它，并可在 MAN 中将其全部加入自己的书库。</translation>
         </message>
         <message>
             <source>Share</source>
@@ -4967,6 +4975,10 @@
             <source>Chapter %1</source>
             <translation>第%1章</translation>
         </message>
+        <message>
+            <source>Open MAN</source>
+            <translation>打开 MAN</translation>
+        </message>
     </context>
     <context>
         <name>InterfaceSettings</name>
@@ -4983,8 +4995,8 @@
             <translation>语言</translation>
         </message>
         <message>
-            <source>Help translate SCANCORE: the translations are the .ts files in the i18n folder of the repository.</source>
-            <translation>帮助翻译 SCANCORE：翻译文件是仓库 i18n 文件夹中的 .ts 文件。</translation>
+            <source>Help translate MAN: the translations are the .ts files in the i18n folder of the repository.</source>
+            <translation>帮助翻译 MAN：翻译文件是仓库 i18n 文件夹中的 .ts 文件。</translation>
         </message>
         <message>
             <source>Titles and chapter names stay as the sites write them.</source>
@@ -5203,8 +5215,8 @@
             <translation>启动</translation>
         </message>
         <message>
-            <source>Open SCANCORE on</source>
-            <translation>SCANCORE 启动时打开</translation>
+            <source>Open MAN on</source>
+            <translation>MAN 启动时打开</translation>
         </message>
         <message>
             <source>The page you see when the app starts.</source>
@@ -6093,8 +6105,8 @@
             <translation>%1 中没有内容</translation>
         </message>
         <message>
-            <source>Open any comic, novel or anime and choose “Add to library” to keep it here. SCANCORE checks saved series for new chapters in the background.</source>
-            <translation>打开任意漫画、小说或动画，选择“加入书库”即可保存在这里。SCANCORE 会在后台检查已保存作品的新章节。</translation>
+            <source>Open any comic, novel or anime and choose “Add to library” to keep it here. MAN checks saved series for new chapters in the background.</source>
+            <translation>打开任意漫画、小说或动画，选择“加入书库”即可保存在这里。MAN 会在后台检查已保存作品的新章节。</translation>
         </message>
         <message>
             <source>Tap the heart on a saved series to keep it here.</source>
@@ -6229,6 +6241,10 @@
             <source>In Music, an anime's page or Now Playing, choose “Save to library” on a song to keep it here.</source>
             <translation>在音乐、动画页面或正在播放中，对歌曲选择“保存到书库”即可保留在这里。</translation>
         </message>
+        <message>
+            <source>Open any comic, novel or show and choose “Add to library” to keep it here. MAN checks saved series for new chapters in the background.</source>
+            <translation>打开任意漫画、小说或节目，然后选择“添加到媒体库”即可保存在这里。MAN 会在后台检查已收藏系列的新章节。</translation>
+        </message>
     </context>
     <context>
         <name>LibrarySettings</name>
@@ -6249,8 +6265,8 @@
             <translation>检查新章节</translation>
         </message>
         <message>
-            <source>Saved comics and novels are checked in the background while SCANCORE is open.</source>
-            <translation>SCANCORE 打开时，会在后台检查已保存的漫画和小说。</translation>
+            <source>Saved comics and novels are checked in the background while MAN is open.</source>
+            <translation>MAN 打开时，会在后台检查已保存的漫画和小说。</translation>
         </message>
         <message>
             <source>Never</source>
@@ -6281,12 +6297,12 @@
             <translation>它们总会列在“通知”中；开启后还会显示在系统通知里。</translation>
         </message>
         <message>
-            <source>Announcements from SCANCORE</source>
-            <translation>SCANCORE 公告</translation>
+            <source>Announcements from MAN</source>
+            <translation>MAN 公告</translation>
         </message>
         <message>
-            <source>News about SCANCORE from scancore.onl, in Notifications as soon as they are posted.</source>
-            <translation>来自 scancore.onl 的 SCANCORE 消息，一发布就会出现在“通知”中。</translation>
+            <source>News about MAN from scancore.onl, in Notifications as soon as they are posted.</source>
+            <translation>来自 scancore.onl 的 MAN 消息，一发布就会出现在“通知”中。</translation>
         </message>
         <message>
             <source>Which series are checked</source>
@@ -6369,12 +6385,12 @@
             <translation>让更新检查和下载在后台继续进行。</translation>
         </message>
         <message>
-            <source>Battery optimisation stops SCANCORE in the background</source>
-            <translation>电池优化会在后台停止 SCANCORE</translation>
+            <source>Battery optimisation stops MAN in the background</source>
+            <translation>电池优化会在后台停止 MAN</translation>
         </message>
         <message>
-            <source>SCANCORE can run in the background</source>
-            <translation>SCANCORE 可以在后台运行</translation>
+            <source>MAN can run in the background</source>
+            <translation>MAN 可以在后台运行</translation>
         </message>
         <message>
             <source>Android closes it soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops.</source>
@@ -6493,20 +6509,20 @@
             <translation>检查新章节和剧集</translation>
         </message>
         <message>
-            <source>Saved comics, novels and anime are checked in the background while SCANCORE is open.</source>
-            <translation>SCANCORE 打开时，会在后台检查已保存的漫画、小说和动画。</translation>
+            <source>Saved comics, novels and anime are checked in the background while MAN is open.</source>
+            <translation>MAN 打开时，会在后台检查已保存的漫画、小说和动画。</translation>
         </message>
         <message>
             <source>Notify me about new chapters and episodes</source>
             <translation>有新章节和剧集时通知我</translation>
         </message>
         <message>
-            <source>Android is not showing SCANCORE's notifications</source>
-            <translation>Android 没有显示 SCANCORE 的通知</translation>
+            <source>Android is not showing MAN's notifications</source>
+            <translation>Android 没有显示 MAN 的通知</translation>
         </message>
         <message>
-            <source>Allow them, or switch them back on in Android's settings for SCANCORE.</source>
-            <translation>请允许通知，或在 Android 设置中为 SCANCORE 重新开启。</translation>
+            <source>Allow them, or switch them back on in Android's settings for MAN.</source>
+            <translation>请允许通知，或在 Android 设置中为 MAN 重新开启。</translation>
         </message>
         <message>
             <source>Skip series not due a chapter yet</source>
@@ -6519,6 +6535,10 @@
         <message>
             <source>Rename, reorder or hide any list, and add your own. A hidden list's series stay on it and under All. Reading, Plan to read, On hold, Completed and Dropped keep their meaning for trackers and backups whatever they are called.</source>
             <translation>可重命名、排序或隐藏任意列表，也可添加自己的列表。隐藏列表中的作品仍在该列表和“全部”中。阅读、想读、搁置、已完成和已弃无论叫什么名字，对追踪和备份的含义都不变。</translation>
+        </message>
+        <message>
+            <source>Saved comics, novels and shows are checked in the background while MAN is open.</source>
+            <translation>MAN 打开时，会在后台检查已保存的漫画、小说和节目。</translation>
         </message>
     </context>
     <context>
@@ -6536,15 +6556,15 @@
             <translation>关闭</translation>
         </message>
         <message>
-            <source>SCANCORE is built with this open-source software. Choose one to read its licence.</source>
-            <translation>SCANCORE 由这些开源软件构建。选择一项即可阅读其许可证。</translation>
+            <source>MAN is built with this open-source software. Choose one to read its licence.</source>
+            <translation>MAN 由这些开源软件构建。选择一项即可阅读其许可证。</translation>
         </message>
     </context>
     <context>
         <name>LockScreen</name>
         <message>
-            <source>SCANCORE is locked</source>
-            <translation>SCANCORE 已锁定</translation>
+            <source>MAN is locked</source>
+            <translation>MAN 已锁定</translation>
         </message>
         <message>
             <source>Too many tries. Try again in %1 s.</source>
@@ -6625,20 +6645,20 @@
             <translation>使用这个主题？</translation>
         </message>
         <message>
-            <source> replaces your custom theme and switches SCANCORE to it.</source>
-            <translation> 会替换你的自定义主题，并让 SCANCORE 切换到它。</translation>
+            <source> replaces your custom theme and switches MAN to it.</source>
+            <translation> 会替换你的自定义主题，并让 MAN 切换到它。</translation>
         </message>
         <message>
             <source>Use theme</source>
             <translation>使用主题</translation>
         </message>
         <message>
-            <source>Let SCANCORE run in the background?</source>
-            <translation>让 SCANCORE 在后台运行？</translation>
+            <source>Let MAN run in the background?</source>
+            <translation>让 MAN 在后台运行？</translation>
         </message>
         <message>
-            <source>Android&apos;s battery optimisation closes SCANCORE soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops. Android will ask you to allow it; you can change it later in Settings → Library.</source>
-            <translation>Android 的电池优化会在你离开后很快关闭 SCANCORE，因此不会检查新章节，下载会暂停，朗读会停止。Android 会请你允许；之后可以在“设置 → 书库”中更改。</translation>
+            <source>Android&apos;s battery optimisation closes MAN soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops. Android will ask you to allow it; you can change it later in Settings → Library.</source>
+            <translation>Android 的电池优化会在你离开后很快关闭 MAN，因此不会检查新章节，下载会暂停，朗读会停止。Android 会请你允许；之后可以在“设置 → 书库”中更改。</translation>
         </message>
         <message>
             <source>Allow</source>
@@ -7068,8 +7088,8 @@
             <translation>搜索歌曲</translation>
         </message>
         <message>
-            <source>Add a repository of music extensions in Extensions, then install one. SCANCORE doesn't come with any.</source>
-            <translation>在“扩展”中添加音乐扩展仓库，然后安装一个。SCANCORE 不自带任何扩展。</translation>
+            <source>Add a repository of music extensions in Extensions, then install one. MAN doesn't come with any.</source>
+            <translation>在“扩展”中添加音乐扩展仓库，然后安装一个。MAN 不自带任何扩展。</translation>
         </message>
         <message>
             <source>These extensions have no list of their own; search them above.</source>
@@ -7083,8 +7103,8 @@
     <context>
         <name>NativePlayer</name>
         <message>
-            <source>This copy of SCANCORE has no video player for anime from extensions.</source>
-            <translation>这份 SCANCORE 没有用于扩展动画的视频播放器。</translation>
+            <source>This copy of MAN has no video player for anime from extensions.</source>
+            <translation>这份 MAN 没有用于扩展动画的视频播放器。</translation>
         </message>
         <message>
             <source>Play</source>
@@ -7205,6 +7225,10 @@
         <message>
             <source>Sharpen (Anime4K)</source>
             <translation>锐化 (Anime4K)</translation>
+        </message>
+        <message>
+            <source>This copy of MAN has no video player for shows from extensions.</source>
+            <translation>此 MAN 副本没有用于播放扩展节目的视频播放器。</translation>
         </message>
     </context>
     <context>
@@ -8071,8 +8095,8 @@
             <translation>按 Ctrl+K 搜索任何内容或跳转到任何地方。</translation>
         </message>
         <message>
-            <source>Add series to your library and SCANCORE checks them for new chapters.</source>
-            <translation>把作品加入书库，SCANCORE 会检查新章节。</translation>
+            <source>Add series to your library and MAN checks them for new chapters.</source>
+            <translation>把作品加入书库，MAN 会检查新章节。</translation>
         </message>
         <message>
             <source>Download chapters to read without a connection.</source>
@@ -8087,8 +8111,8 @@
             <translation>开始探索</translation>
         </message>
         <message>
-            <source>This is optional. SCANCORE comes with its own built-in sources for comics, novels and anime, so you can skip this step and add a repository later if you want more.</source>
-            <translation>这是可选的。SCANCORE 自带漫画、小说和动画的内置来源，你可以跳过这一步，以后想要更多时再添加仓库。</translation>
+            <source>This is optional. MAN comes with its own built-in sources for comics, novels and anime, so you can skip this step and add a repository later if you want more.</source>
+            <translation>这是可选的。MAN 自带漫画、小说和动画的内置来源，你可以跳过这一步，以后想要更多时再添加仓库。</translation>
         </message>
         <message>
             <source>Reading comics</source>
@@ -8123,8 +8147,8 @@
             <translation>当书库中的作品有新章节或新剧集时。</translation>
         </message>
         <message>
-            <source>News from SCANCORE</source>
-            <translation>来自 SCANCORE 的消息</translation>
+            <source>News from MAN</source>
+            <translation>来自 MAN 的消息</translation>
         </message>
         <message>
             <source>Announcements from scancore.onl.</source>
@@ -8195,8 +8219,8 @@
             <translation>跳过</translation>
         </message>
         <message>
-            <source>Close the welcome and start using SCANCORE</source>
-            <translation>关闭欢迎页并开始使用 SCANCORE</translation>
+            <source>Close the welcome and start using MAN</source>
+            <translation>关闭欢迎页并开始使用 MAN</translation>
         </message>
         <message>
             <source>not now</source>
@@ -8319,8 +8343,8 @@
             <translation>你作品所在的扩展和仓库会随备份一起提供,让它们在相同的来源打开。</translation>
         </message>
         <message>
-            <source>SCANCORE comes with its own sources for comics, novels and anime. If you have a link to an extension repository, it can go here; the Extensions page takes one any time.</source>
-            <translation>SCANCORE 自带漫画、小说和动画的来源。如果你有扩展仓库的链接,可以填在这里;扩展页面也随时可以添加。</translation>
+            <source>MAN comes with its own sources for comics, novels and anime. If you have a link to an extension repository, it can go here; the Extensions page takes one any time.</source>
+            <translation>MAN 自带漫画、小说和动画的来源。如果你有扩展仓库的链接,可以填在这里;扩展页面也随时可以添加。</translation>
         </message>
         <message>
             <source>Glass</source>
@@ -8371,8 +8395,8 @@
             <translation>登录或创建帐号</translation>
         </message>
         <message>
-            <source>New chapters of what you follow, and news from SCANCORE.</source>
-            <translation>你关注作品的新章节,以及 SCANCORE 的消息。</translation>
+            <source>New chapters of what you follow, and news from MAN.</source>
+            <translation>你关注作品的新章节,以及 MAN 的消息。</translation>
         </message>
         <message>
             <source>New chapters and episodes</source>
@@ -8783,8 +8807,8 @@
             <translation>分享</translation>
         </message>
         <message>
-            <source>Watch %1 with me in SCANCORE: join the party with the code %2</source>
-            <translation>来 SCANCORE 和我一起看 %1：用代码 %2 加入派对</translation>
+            <source>Watch %1 with me in MAN: join the party with the code %2</source>
+            <translation>来 MAN 和我一起看 %1：用代码 %2 加入派对</translation>
         </message>
         <message>
             <source>Watch party</source>
@@ -8880,8 +8904,8 @@
             <translation>应用锁</translation>
         </message>
         <message>
-            <source>Ask for a PIN when SCANCORE starts and after it has been away for a while.</source>
-            <translation>SCANCORE 启动时以及离开一段时间后要求输入 PIN。</translation>
+            <source>Ask for a PIN when MAN starts and after it has been away for a while.</source>
+            <translation>MAN 启动时以及离开一段时间后要求输入 PIN。</translation>
         </message>
         <message>
             <source> Fingerprint or face can unlock it too.</source>
@@ -8916,8 +8940,8 @@
             <translation>再次锁定</translation>
         </message>
         <message>
-            <source>After SCANCORE has been in the background this long.</source>
-            <translation>SCANCORE 在后台停留这么久之后。</translation>
+            <source>After MAN has been in the background this long.</source>
+            <translation>MAN 在后台停留这么久之后。</translation>
         </message>
         <message>
             <source>Only when it starts</source>
@@ -9150,8 +9174,8 @@
             <translation>这是系列文件夹：在此来源的筛选器“分区”中选择它即可查看。</translation>
         </message>
         <message>
-            <source>This folder has no comics SCANCORE can read (CBZ, CBR, CB7, PDF or streamed pages). Books in EPUB are under Novels.</source>
-            <translation>此文件夹中没有 SCANCORE 能读取的漫画（CBZ、CBR、CB7、PDF 或流式页面）。EPUB 书籍在“小说”中。</translation>
+            <source>This folder has no comics MAN can read (CBZ, CBR, CB7, PDF or streamed pages). Books in EPUB are under Novels.</source>
+            <translation>此文件夹中没有 MAN 能读取的漫画（CBZ、CBR、CB7、PDF 或流式页面）。EPUB 书籍在“小说”中。</translation>
         </message>
         <message>
             <source>This book is not in EPUB.</source>
@@ -10325,8 +10349,8 @@
             <translation>关闭</translation>
         </message>
         <message>
-            <source>SCANCORE · MUSIC</source>
-            <translation>SCANCORE · 音乐</translation>
+            <source>MAN · MUSIC</source>
+            <translation>MAN · 音乐</translation>
         </message>
         <message>
             <source>Position</source>
@@ -10531,16 +10555,16 @@
             <translation>主题</translation>
         </message>
         <message>
-            <source> is on. Restart SCANCORE to make the window see-through.</source>
-            <translation> 已开启。重启 SCANCORE 后窗口才会透明。</translation>
+            <source> is on. Restart MAN to make the window see-through.</source>
+            <translation> 已开启。重启 MAN 后窗口才会透明。</translation>
         </message>
         <message>
             <source> is on</source>
             <translation> 已开启</translation>
         </message>
         <message>
-            <source>SCANCORE does not open browser checks for its own site or your sync server.</source>
-            <translation>SCANCORE 不会为自己的网站或你的同步服务器打开浏览器验证。</translation>
+            <source>MAN does not open browser checks for its own site or your sync server.</source>
+            <translation>MAN 不会为自己的网站或你的同步服务器打开浏览器验证。</translation>
         </message>
         <message>
             <source>Popular ongoing</source>
@@ -10607,8 +10631,8 @@
             <translation>还没有内容：你阅读和观看的内容会显示在这里。</translation>
         </message>
         <message>
-            <source>Open SCANCORE</source>
-            <translation>打开 SCANCORE</translation>
+            <source>Open MAN</source>
+            <translation>打开 MAN</translation>
         </message>
         <message>
             <source>1 new chapter</source>
@@ -11067,8 +11091,8 @@
             <translation>%1 章</translation>
         </message>
         <message>
-            <source>Added to your library. SCANCORE checks it for new chapters.</source>
-            <translation>已加入书库。SCANCORE 会检查新章节。</translation>
+            <source>Added to your library. MAN checks it for new chapters.</source>
+            <translation>已加入书库。MAN 会检查新章节。</translation>
         </message>
         <message>
             <source>View</source>
@@ -11305,8 +11329,8 @@
             <translation>来源</translation>
         </message>
         <message>
-            <source>The sites SCANCORE reads from</source>
-            <translation>SCANCORE 读取内容的网站</translation>
+            <source>The sites MAN reads from</source>
+            <translation>MAN 读取内容的网站</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -11517,8 +11541,8 @@
             <translation> 账号</translation>
         </message>
         <message>
-            <source>SCANCORE </source>
-            <translation>SCANCORE </translation>
+            <source>MAN </source>
+            <translation>MAN </translation>
         </message>
         <message>
             <source> · Medium Dev</source>
@@ -11789,8 +11813,8 @@
             <translation>来源</translation>
         </message>
         <message>
-            <source>The sites SCANCORE reads from</source>
-            <translation>SCANCORE 读取内容的网站</translation>
+            <source>The sites MAN reads from</source>
+            <translation>MAN 读取内容的网站</translation>
         </message>
         <message>
             <source>Sources updated to version </source>
@@ -11837,8 +11861,8 @@
             <translation>添加仓库</translation>
         </message>
         <message>
-            <source>Paste a repository link, or open one from a repository&apos;s page with SCANCORE.</source>
-            <translation>粘贴仓库链接，或在仓库页面上用 SCANCORE 打开。</translation>
+            <source>Paste a repository link, or open one from a repository&apos;s page with MAN.</source>
+            <translation>粘贴仓库链接，或在仓库页面上用 MAN 打开。</translation>
         </message>
         <message>
             <source>Add</source>
@@ -11849,8 +11873,8 @@
             <translation>自动更新扩展</translation>
         </message>
         <message>
-            <source>Installs updates signed by keys you already trust when SCANCORE checks its repositories.</source>
-            <translation>SCANCORE 检查仓库时，自动安装由你已信任的密钥签名的更新。</translation>
+            <source>Installs updates signed by keys you already trust when MAN checks its repositories.</source>
+            <translation>MAN 检查仓库时，自动安装由你已信任的密钥签名的更新。</translation>
         </message>
         <message>
             <source>On this device</source>
@@ -11877,8 +11901,8 @@
             <translation>添加文件夹</translation>
         </message>
         <message>
-            <source>Nothing is copied: SCANCORE reads the files where they are.</source>
-            <translation>不会复制任何内容：SCANCORE 直接在原位置读取文件。</translation>
+            <source>Nothing is copied: MAN reads the files where they are.</source>
+            <translation>不会复制任何内容：MAN 直接在原位置读取文件。</translation>
         </message>
         <message>
             <source>Add folder</source>
@@ -11901,8 +11925,8 @@
             <translation>来源列表</translation>
         </message>
         <message>
-            <source>Site addresses and availability come from the SCANCORE repository, so a moved or broken site can be fixed without a new release.</source>
-            <translation>网站地址和可用性来自 SCANCORE 仓库，所以搬家或失效的网站无需发布新版本就能修复。</translation>
+            <source>Site addresses and availability come from the MAN repository, so a moved or broken site can be fixed without a new release.</source>
+            <translation>网站地址和可用性来自 MAN 仓库，所以搬家或失效的网站无需发布新版本就能修复。</translation>
         </message>
         <message>
             <source>Version </source>
@@ -11957,8 +11981,8 @@
             <translation>已安装。你添加的仓库中的扩展在其中运行。</translation>
         </message>
         <message>
-            <source>About 100 MB. Needed to run extensions on this computer; SCANCORE downloads it into the app data folder.</source>
-            <translation>约 100 MB。在这台电脑上运行扩展需要它；SCANCORE 会把它下载到应用数据文件夹。</translation>
+            <source>About 100 MB. Needed to run extensions on this computer; MAN downloads it into the app data folder.</source>
+            <translation>约 100 MB。在这台电脑上运行扩展需要它；MAN 会把它下载到应用数据文件夹。</translation>
         </message>
         <message>
             <source>Install</source>
@@ -12141,8 +12165,8 @@
             <translation>全部放在一个网格中</translation>
         </message>
         <message>
-            <source>Extensions come from repositories you add. SCANCORE has none of its own.</source>
-            <translation>扩展来自你添加的仓库。SCANCORE 没有自己的仓库。</translation>
+            <source>Extensions come from repositories you add. MAN has none of its own.</source>
+            <translation>扩展来自你添加的仓库。MAN 没有自己的仓库。</translation>
         </message>
         <message>
             <source>Pick them from “More sources” on the Novels page; pasted book links from any of them open directly.</source>
@@ -12294,8 +12318,8 @@
             <translation>备份</translation>
         </message>
         <message>
-            <source>Restoring replaces what is on this device when SCANCORE next starts.</source>
-            <translation>恢复后，下次启动 SCANCORE 时会替换此设备上的内容。</translation>
+            <source>Restoring replaces what is on this device when MAN next starts.</source>
+            <translation>恢复后，下次启动 MAN 时会替换此设备上的内容。</translation>
         </message>
         <message>
             <source>Back up everything</source>
@@ -12314,8 +12338,8 @@
             <translation>恢复</translation>
         </message>
         <message>
-            <source>SCANCORE backup (*.scancore)</source>
-            <translation>SCANCORE 备份 (*.scancore)</translation>
+            <source>MAN backup (*.scancore)</source>
+            <translation>MAN 备份 (*.scancore)</translation>
         </message>
         <message>
             <source>Backup saved</source>
@@ -12328,6 +12352,10 @@
         <message>
             <source>Covers and pages you have viewed, kept so they load instantly next time. The oldest are removed first when it is full. Covers of your library and of what you read lately are kept apart and stay.</source>
             <translation>你看过的封面和页面，留着下次立即加载。存满时先删除最旧的。书库和最近阅读的封面单独保存，不会删除。</translation>
+        </message>
+        <message>
+            <source>Your library, history, reading positions and settings in a MAN backup. Downloaded media files are stored separately.</source>
+            <translation>您的媒体库、历史记录、阅读位置和设置保存在 MAN 备份中。下载的媒体文件单独存储。</translation>
         </message>
     </context>
     <context>
@@ -12456,8 +12484,8 @@
             <translation>看完%1后，从%2继续</translation>
         </message>
         <message>
-            <source>From SCANCORE's list</source>
-            <translation>来自 SCANCORE 列表</translation>
+            <source>From MAN's list</source>
+            <translation>来自 MAN 列表</translation>
         </message>
         <message>
             <source>Suggested by readers</source>
@@ -12741,8 +12769,8 @@
             <translation>透过窗口看到你的桌面。</translation>
         </message>
         <message>
-            <source>Takes effect when SCANCORE restarts.</source>
-            <translation>重启 SCANCORE 后生效。</translation>
+            <source>Takes effect when MAN restarts.</source>
+            <translation>重启 MAN 后生效。</translation>
         </message>
         <message>
             <source>See your desktop through the window. Takes effect after a restart.</source>
@@ -12761,8 +12789,8 @@
             <translation>后台</translation>
         </message>
         <message>
-            <source>PNG, JPEG, GIF or WebP, up to 40 MB. SCANCORE keeps its own copy. Animated backgrounds pause while a reader or the player is open.</source>
-            <translation>PNG、JPEG、GIF 或 WebP，最大 40 MB。SCANCORE 会保留自己的副本。阅读器或播放器打开时，动态背景会暂停。</translation>
+            <source>PNG, JPEG, GIF or WebP, up to 40 MB. MAN keeps its own copy. Animated backgrounds pause while a reader or the player is open.</source>
+            <translation>PNG、JPEG、GIF 或 WebP，最大 40 MB。MAN 会保留自己的副本。阅读器或播放器打开时，动态背景会暂停。</translation>
         </message>
         <message>
             <source>Background picture</source>
@@ -12825,8 +12853,8 @@
             <translation>主题库</translation>
         </message>
         <message>
-            <source>the themes folder of the SCANCORE repository.</source>
-            <translation>SCANCORE 仓库中的 themes 文件夹。</translation>
+            <source>the themes folder of the MAN repository.</source>
+            <translation>MAN 仓库中的 themes 文件夹。</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -12889,8 +12917,8 @@
             <translation>所有文件 (*)</translation>
         </message>
         <message>
-            <source>SCANCORE theme (*.sct)</source>
-            <translation>SCANCORE 主题 (*.sct)</translation>
+            <source>MAN theme (*.sct)</source>
+            <translation>MAN 主题 (*.sct)</translation>
         </message>
         <message>
             <source>Saved </source>
@@ -12944,8 +12972,8 @@
             <translation>在打开的页面上登录，然后粘贴它显示的令牌。</translation>
         </message>
         <message>
-            <source>Waiting for you to allow SCANCORE on the page that opened…</source>
-            <translation>正在等待你在打开的页面上允许 SCANCORE…</translation>
+            <source>Waiting for you to allow MAN on the page that opened…</source>
+            <translation>正在等待你在打开的页面上允许 MAN…</translation>
         </message>
         <message>
             <source>Waiting for you to sign in on the page that opened…</source>
@@ -12988,12 +13016,12 @@
             <translation>使用登录</translation>
         </message>
         <message>
-            <source>%1 signed SCANCORE out, so progress is not reaching it. Connect again.</source>
-            <translation>%1 已将 SCANCORE 登出，进度无法同步过去。请重新连接。</translation>
+            <source>%1 signed MAN out, so progress is not reaching it. Connect again.</source>
+            <translation>%1 已将 MAN 登出，进度无法同步过去。请重新连接。</translation>
         </message>
         <message>
-            <source>Sign in to AniList and allow SCANCORE; this closes by itself.</source>
-            <translation>登录 AniList 并允许 SCANCORE；会自动关闭。</translation>
+            <source>Sign in to AniList and allow MAN; this closes by itself.</source>
+            <translation>登录 AniList 并允许 MAN；会自动关闭。</translation>
         </message>
         <message>
             <source>Connect again</source>
@@ -13259,8 +13287,8 @@
     <context>
         <name>UpdateBanner</name>
         <message>
-            <source>SCANCORE </source>
-            <translation>SCANCORE </translation>
+            <source>MAN </source>
+            <translation>MAN </translation>
         </message>
         <message>
             <source> is ready</source>
@@ -13291,8 +13319,8 @@
             <translation>稍后</translation>
         </message>
         <message>
-            <source>SCANCORE %1 is installed in another folder</source>
-            <translation>SCANCORE %1 安装在另一个文件夹中</translation>
+            <source>MAN %1 is installed in another folder</source>
+            <translation>MAN %1 安装在另一个文件夹中</translation>
         </message>
         <message>
             <source>This copy is %1. Open the new one; you can uninstall this one after.</source>
@@ -13385,8 +13413,8 @@
             <translation>内置服务器</translation>
         </message>
         <message>
-            <source>The player SCANCORE has without extensions</source>
-            <translation>SCANCORE 不依赖扩展的播放器</translation>
+            <source>The player MAN has without extensions</source>
+            <translation>MAN 不依赖扩展的播放器</translation>
         </message>
         <message>
             <source>Back</source>
@@ -13436,32 +13464,32 @@
             <translation>已从这里继续： </translation>
         </message>
         <message>
-            <source>This copy of SCANCORE cannot play this video</source>
-            <translation>这份 SCANCORE 无法播放此视频</translation>
+            <source>This copy of MAN cannot play this video</source>
+            <translation>这份 MAN 无法播放此视频</translation>
         </message>
         <message>
             <source>Its built-in browser lacks the H.264 video codec. Watch this episode in your browser, or use </source>
             <translation>它的内置浏览器缺少 H.264 视频编解码器。请在浏览器中观看这一集，或使用 </translation>
         </message>
         <message>
-            <source>the SCANCORE Flatpak or your distribution&apos;s package, which include it.</source>
-            <translation>包含该编解码器的 SCANCORE Flatpak 或发行版软件包。</translation>
+            <source>the MAN Flatpak or your distribution&apos;s package, which include it.</source>
+            <translation>包含该编解码器的 MAN Flatpak 或发行版软件包。</translation>
         </message>
         <message>
             <source>Open in browser</source>
             <translation>在浏览器中打开</translation>
         </message>
         <message>
-            <source>Get SCANCORE</source>
-            <translation>获取 SCANCORE</translation>
+            <source>Get MAN</source>
+            <translation>获取 MAN</translation>
         </message>
         <message>
             <source>Looking for %1 on your anime sources…</source>
             <translation>正在你的动画来源中查找 %1…</translation>
         </message>
         <message>
-            <source>This build of SCANCORE has no embedded browser, which the ReAnime player needs.</source>
-            <translation>这个 SCANCORE 版本没有 ReAnime 播放器需要的内置浏览器。</translation>
+            <source>This build of MAN has no embedded browser, which the ReAnime player needs.</source>
+            <translation>这个 MAN 版本没有 ReAnime 播放器需要的内置浏览器。</translation>
         </message>
         <message>
             <source>Try again</source>
@@ -13596,8 +13624,8 @@
             <translation>更多…</translation>
         </message>
         <message>
-            <source>Keep SCANCORE open while it plays there: the video comes through it.</source>
-            <translation>在那里播放时请保持 SCANCORE 打开：视频经由它传输。</translation>
+            <source>Keep MAN open while it plays there: the video comes through it.</source>
+            <translation>在那里播放时请保持 MAN 打开：视频经由它传输。</translation>
         </message>
         <message>
             <source>The party is over.</source>
@@ -13819,8 +13847,8 @@
             <translation>%2%1日</translation>
         </message>
         <message>
-            <source>SCANCORE Wrapped </source>
-            <translation>SCANCORE Wrapped </translation>
+            <source>MAN Wrapped </source>
+            <translation>MAN Wrapped </translation>
         </message>
         <message>
             <source>Close</source>
@@ -13951,8 +13979,8 @@
             <translation>你第一个完成内容的系列，日期：</translation>
         </message>
         <message>
-            <source>My %1 in SCANCORE</source>
-            <translation>我在 SCANCORE 的 %1 年</translation>
+            <source>My %1 in MAN</source>
+            <translation>我在 MAN 的 %1 年</translation>
         </message>
         <message>
             <source>Top series</source>
@@ -14397,8 +14425,8 @@
             <translation>你读完的章节和阅读、观看的时间会显示在这里。</translation>
         </message>
         <message>
-            <source> in SCANCORE</source>
-            <translation>，在 SCANCORE 中</translation>
+            <source> in MAN</source>
+            <translation>，在 MAN 中</translation>
         </message>
         <message>
             <source>You spent </source>
@@ -14504,8 +14532,8 @@
     <context>
         <name>sc::App</name>
         <message>
-            <source>SCANCORE %1 is available</source>
-            <translation>SCANCORE %1 已发布</translation>
+            <source>MAN %1 is available</source>
+            <translation>MAN %1 已发布</translation>
         </message>
         <message>
             <source>See what is new and update.</source>
@@ -14582,8 +14610,8 @@
     <context>
         <name>sc::Lock</name>
         <message>
-            <source>Unlock SCANCORE</source>
-            <translation>解锁 SCANCORE</translation>
+            <source>Unlock MAN</source>
+            <translation>解锁 MAN</translation>
         </message>
         <message>
             <source>Use PIN</source>
@@ -15658,6 +15686,24 @@
         <message>
             <source>Unpin</source>
             <translation>取消固定</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfilesSettings</name>
+        <message>
+            <source>Each profile has its own library, progress, history, settings, sync account and site sign-ins. Extensions are shared. Switching starts MAN again.</source>
+            <translation>每个配置文件都有独立的媒体库、进度、历史记录、设置、同步账户和网站登录。扩展共享。切换时会重新启动 MAN。</translation>
+        </message>
+        <message>
+            <source> On this device MAN closes, and opens on the new profile.</source>
+            <translation> 在此设备上，MAN 会关闭并以新配置文件重新打开。</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundCloudHub</name>
+        <message>
+            <source>Enter the eight digits from your browser. This session ends when you close MAN.</source>
+            <translation>输入浏览器中的八位数字。关闭 MAN 后，此会话将结束。</translation>
         </message>
     </context>
 </TS>

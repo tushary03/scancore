@@ -304,7 +304,7 @@ QtObject {
         }
     }
 
-    // SCANCORE Wrapped for a year, as a story over the whole window.
+    // MAN Wrapped for a year, as a story over the whole window.
     function openWrapped(year) {
         if (!shell) return
         // Seen, from wherever it was opened (Glass's home has no banner, so
@@ -342,20 +342,20 @@ QtObject {
         if (shell) shell.openImmersive("pages/WatchPage.qml", { media: media, episodes: episodes, index: index })
     }
 
-    // AniList's sign-in inside SCANCORE (see AniListSignIn.qml).
+    // AniList's sign-in inside MAN (see AniListSignIn.qml).
     function openAniListSignIn() {
         if (shell) shell.openImmersive("pages/AniListSignIn.qml", {})
     }
 
     // Lets the reader pass a site's browser check (see SiteCheck.qml).
     function openSiteCheck(url) {
-        // Never SCANCORE's own site or the sync server (the account's session).
+        // Never MAN's own site or the sync server (the account's session).
         if (App.protectedSite(url)) {
-            toast(qsTr("SCANCORE does not open browser checks for its own site or your sync server."), "error")
+            toast(qsTr("MAN does not open browser checks for its own site or your sync server."), "error")
             return
         }
         if (App.platform === "android") {
-            // Android's own web view; its cookies come back to SCANCORE.
+            // Android's own web view; its cookies come back to MAN.
             const host = url.replace(/^https?:\/\//, "").replace(/\/.*$/, "")
             if (!App.openSiteCheck(url, qsTr("Browser check for %1. Complete any check the site shows, then press Done.").arg(host), qsTr("Done")))
                 App.openUrl(url)
@@ -508,7 +508,7 @@ QtObject {
         }
         const name = t.name ? "“" + t.name + "”" : qsTr("The theme")
         if (!preset && t.windowOpacity < 1 && !Customize.translucentWindow && Customize.canRestart)
-            toast(name + qsTr(" is on. Restart SCANCORE to make the window see-through."), "success")
+            toast(name + qsTr(" is on. Restart MAN to make the window see-through."), "success")
         else
             toast(name + qsTr(" is on"), "success")
     }

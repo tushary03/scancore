@@ -10,13 +10,13 @@
 
 [Setup]
 AppId={{6B0C7E9E-2D51-4C1B-9E1B-5C0A3E2D7F41}
-AppName=SCANCORE
+AppName=MAN
 AppVersion={#AppVersion}
 AppPublisher=Medium Dev
 AppPublisherURL=https://github.com/medium-gh/scancore
 AppSupportURL=https://github.com/medium-gh/scancore/issues
 DefaultDirName={autopf}\SCANCORE
-DefaultGroupName=SCANCORE
+DefaultGroupName=MAN
 DisableProgramGroupPage=yes
 OutputBaseFilename=SCANCORE-{#AppVersion}-windows-x64-setup
 SetupIconFile=scancore.ico
@@ -45,7 +45,7 @@ Source: "{#SourceDir}\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs 
 [Registry]
 ; .sct theme files open in SCANCORE, which offers to use the theme.
 Root: HKA; Subkey: "Software\Classes\.sct"; ValueType: string; ValueName: ""; ValueData: "SCANCORE.Theme"; Flags: uninsdeletevalue
-Root: HKA; Subkey: "Software\Classes\SCANCORE.Theme"; ValueType: string; ValueName: ""; ValueData: "SCANCORE theme"; Flags: uninsdeletekey
+Root: HKA; Subkey: "Software\Classes\SCANCORE.Theme"; ValueType: string; ValueName: ""; ValueData: "MAN theme"; Flags: uninsdeletekey
 Root: HKA; Subkey: "Software\Classes\SCANCORE.Theme\DefaultIcon"; ValueType: string; ValueName: ""; ValueData: "{app}\scancore.exe,0"
 Root: HKA; Subkey: "Software\Classes\SCANCORE.Theme\shell\open\command"; ValueType: string; ValueName: ""; ValueData: """{app}\scancore.exe"" ""%1"""
 Root: HKA; Subkey: "Software\Classes\Applications\scancore.exe\SupportedTypes"; ValueType: string; ValueName: ".sct"; ValueData: ""
@@ -77,11 +77,11 @@ Root: HKA; Subkey: "Software\Classes\cloudstreamrepo"; ValueType: string; ValueN
 Root: HKA; Subkey: "Software\Classes\cloudstreamrepo\shell\open\command"; ValueType: string; ValueName: ""; ValueData: """{app}\scancore.exe"" ""%1"""
 
 [Icons]
-Name: "{autoprograms}\SCANCORE"; Filename: "{app}\scancore.exe"
-Name: "{autodesktop}\SCANCORE"; Filename: "{app}\scancore.exe"; Tasks: desktopicon
+Name: "{autoprograms}\MAN"; Filename: "{app}\scancore.exe"
+Name: "{autodesktop}\MAN"; Filename: "{app}\scancore.exe"; Tasks: desktopicon
 
 [Run]
-Filename: "{app}\scancore.exe"; Description: "{cm:LaunchProgram,SCANCORE}"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\scancore.exe"; Description: "{cm:LaunchProgram,MAN}"; Flags: nowait postinstall skipifsilent
 ; In-app updates run the installer silently; start the new version afterwards,
 ; as you, not as the administrator the installer may have become.
 Filename: "{app}\scancore.exe"; Flags: nowait skipifnotsilent runasoriginaluser

@@ -670,7 +670,7 @@ Task *Comics::resolve(const QVariantMap &item, const QString &only, const QStrin
                 return QJsonDocument::fromJson(*cached).toVariant();
         const auto names = catalogNames(item);
         if (std::all_of(names.begin(), names.end(), [](const QString &n) { return normalizedTitle(n).isEmpty(); }))
-            throw Error(QStringLiteral("This title has no name SCANCORE's sources could list it under."));
+            throw Error(QStringLiteral("This title has no name MAN's sources could list it under."));
         // Where AniList says it can be read, on sources that take such links.
         const auto ids = item.value("ids").toMap();
         int anilistId = ids.value("anilist").toInt();

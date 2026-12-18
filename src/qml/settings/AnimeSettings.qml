@@ -163,11 +163,11 @@ SettingsPane {
         }
     }
 
-    // SCANCORE's own player (anime from extensions); web players draw their own.
+    // MAN's own player (anime from extensions); web players draw their own.
     SettingsGroup {
         visible: Anime.nativePlayerAvailable
         title: qsTr("Subtitles")
-        note: qsTr("For SCANCORE's player. Subtitles with their own styling keep it, apart from the size.")
+        note: qsTr("For MAN's player. Subtitles with their own styling keep it, apart from the size.")
         SettingRow {
             iconName: "zoom-in"
             title: qsTr("Size")
@@ -247,11 +247,11 @@ SettingsPane {
         }
     }
 
-    // Touch gestures on the picture (SCANCORE's player on phones).
+    // Touch gestures on the picture (MAN's player on phones).
     SettingsGroup {
         visible: Anime.nativePlayerAvailable && App.platform === "android"
         title: qsTr("Gestures")
-        note: qsTr("A tap shows or hides the controls. Brightness changes only while SCANCORE is open.")
+        note: qsTr("A tap shows or hides the controls. Brightness changes only while MAN is open.")
         SettingRow {
             iconName: "move-vertical"
             title: qsTr("Swipe for brightness, volume and seeking")

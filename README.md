@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="resources/branding/scancore.svg" width="96" alt="SCANCORE">
+<img src="resources/branding/scancore.svg" width="96" alt="MAN">
 
-# SCANCORE
+# MAN
+
+**M:** manga, manhwa, manhua & music · **A:** anime · **N:** novels
 
 ### Open-source manga reader and anime player
 

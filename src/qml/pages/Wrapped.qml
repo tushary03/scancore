@@ -3,7 +3,7 @@ import QtQuick.Controls.Basic
 import QtQuick.Dialogs
 import Scancore
 
-// SCANCORE Wrapped: the year as a story, one slide at a time across the whole
+// MAN Wrapped: the year as a story, one slide at a time across the whole
 // window. Tap the right of the screen (or press →) for the next slide and the
 // left for the previous one; holding pauses it. Slides with nothing to show
 // are left out, and the last one is a card that can be saved as a picture.
@@ -292,7 +292,7 @@ Item {
         Text {
             anchors.top: bars.bottom
             anchors.topMargin: 10
-            text: qsTr("SCANCORE Wrapped ") + page.year
+            text: qsTr("MAN Wrapped ") + page.year
             color: page.soft
             font.family: Theme.fontSans
             font.pixelSize: Theme.textXs

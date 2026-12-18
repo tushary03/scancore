@@ -3,7 +3,7 @@ import QtQuick.Controls.Basic
 import Scancore
 
 // "Who is reading?" at start, when Settings → Profiles asks (Profiles.askNow):
-// the profile in use carries on, another starts SCANCORE again on it.
+// the profile in use carries on, another starts MAN again on it.
 Popup {
     id: picker
     parent: Overlay.overlay

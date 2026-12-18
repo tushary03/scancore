@@ -152,7 +152,7 @@ Column {
                     }
                     Text {
                         width: parent.width
-                        text: (seasonRow.modelData.point.seeded ? qsTr("From SCANCORE's list") : qsTr("Suggested by readers"))
+                        text: (seasonRow.modelData.point.seeded ? qsTr("From MAN's list") : qsTr("Suggested by readers"))
                             + " · " + (seasonRow.modelData.point.score === 1 ? qsTr("1 vote") : qsTr("%1 votes").arg(seasonRow.modelData.point.score))
                         textFormat: Text.PlainText
                         color: Theme.textMuted
@@ -258,7 +258,7 @@ Column {
                         Text {
                             width: parent.width
                             text: [pointRow.form ? pointRow.form.title : "",
-                                   pointRow.modelData.seeded ? qsTr("From SCANCORE's list") : pointRow.modelData.submitted ? qsTr("Your suggestion") : qsTr("Suggested by readers")]
+                                   pointRow.modelData.seeded ? qsTr("From MAN's list") : pointRow.modelData.submitted ? qsTr("Your suggestion") : qsTr("Suggested by readers")]
                                 .filter(s => s).join(" · ")
                             textFormat: Text.PlainText
                             color: Theme.textMuted

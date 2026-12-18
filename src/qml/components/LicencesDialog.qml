@@ -2,7 +2,7 @@ import QtQuick
 import QtQuick.Controls.Basic
 import Scancore
 
-// The open-source software inside SCANCORE and the licences it comes under
+// The open-source software inside MAN and the licences it comes under
 // (resources/licenses). Choosing one shows its licence text.
 Dialog {
     id: dialog
@@ -81,7 +81,7 @@ Dialog {
             width: parent.width
             visible: dialog.file === ""
             bottomPadding: 12
-            text: qsTr("SCANCORE is built with this open-source software. Choose one to read its licence.")
+            text: qsTr("MAN is built with this open-source software. Choose one to read its licence.")
             color: Theme.textMuted
             font.family: Theme.fontSans
             font.pixelSize: Theme.textSm

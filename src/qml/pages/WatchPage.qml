@@ -3,11 +3,11 @@ import QtQuick.Controls.Basic
 import QtQuick.Window
 import Scancore
 
-// Anime player. Episodes from anime extensions play in SCANCORE's own player
+// Anime player. Episodes from anime extensions play in MAN's own player
 // (NativePlayer, libmpv): an extension's own anime from its source, an
 // AniList anime from the source picked in "Watch from". Otherwise ReAnime's
 // streams are the provider's own player page, shown in an embedded browser.
-// Either way SCANCORE follows the position for resume, auto-next and
+// Either way MAN follows the position for resume, auto-next and
 // skipping intros (AniSkip, or the video's own chapters).
 //
 // Desktop with Qt WebEngine (Linux): the video fills the page and the top
@@ -37,7 +37,7 @@ Rectangle {
     readonly property bool fromSource: Router.extensionAnime(media.source)
     property var provider: fromSource ? { source: media.source, url: media.sourceUrl, sourceLabel: Anime.sourceLabel(media.source) }
                                       : Anime.provider(media.anilistId || 0)
-    // A downloaded episode plays from its file, with SCANCORE's player.
+    // A downloaded episode plays from its file, with MAN's player.
     property bool offline: false
     readonly property bool nativeStream: !!provider.source || offline
     readonly property bool hasSources: { App.dependOn(Extensions.revision); return Anime.sources().some(s => s.enabled) }
@@ -237,7 +237,7 @@ Rectangle {
         if (phone && !landscape) phoneList.positionViewAtIndex(i, ListView.Contain)
     }
 
-    // The screen stays on while the episode plays: SCANCORE's player says
+    // The screen stays on while the episode plays: MAN's player says
     // so, a web player while its ticks keep coming and it is not paused.
     property bool webPlaying: false
     readonly property bool keepScreenOn: !casting && Qt.application.state === Qt.ApplicationActive
@@ -470,9 +470,9 @@ Rectangle {
         if (Anime.openExternally(p.id, video, [series.title, episodeLine].filter(Boolean).join(" · "), position)) {
             saveProgress(true)
             if (player.item && player.item.player) player.item.player.paused = true
-            // The stream reaches the other player through SCANCORE.
+            // The stream reaches the other player through MAN.
             if (Anime.relayedExternally(video))
-                Router.toast(qsTr("Keep SCANCORE open while it plays there: the video comes through it."), "info")
+                Router.toast(qsTr("Keep MAN open while it plays there: the video comes through it."), "info")
         } else
             Router.toast(qsTr("Could not open it there."), "error")
     }
@@ -482,7 +482,7 @@ Rectangle {
     }
     // Watch parties (Party): the host's player goes out on every tick and
     // its changes; someone playing along follows it (episode, position, and
-    // with SCANCORE's player, play and pause).
+    // with MAN's player, play and pause).
     readonly property var partyAnime: ({ anilistId: media.anilistId || 0, title: series.title || media.title || "",
                                          cover: series.cover || media.cover || "", episode: Number(episode.number) || 1 })
     readonly property bool playingNow: casting ? Cast.state === "playing" : nativeStream ? !!player.item && player.item.playing === true : webPlaying
@@ -624,7 +624,7 @@ Rectangle {
             duration = total
             if (media.anilistId)
                 skipTask = Anime.skipTimes(media.anilistId, episode.number, Math.round(total))
-            // SCANCORE's player starts there by itself; web players are told.
+            // MAN's player starts there by itself; web players are told.
             if (resumeAt > 5 && resumeAt < total - 30 && (nativeStream || seconds < resumeAt - 5)) {
                 if (!nativeStream) player.seek(resumeAt)
                 Router.toast(qsTr("Resumed at ") + formatTime(resumeAt))
@@ -903,7 +903,7 @@ Rectangle {
             // A system web view draws above everything in the window, so it
             // steps aside while the comments panel is open.
             visible: !(watch.systemView && (comments.visible || panel.opened))
-            // SCANCORE's player stays for the whole page (servers and
+            // MAN's player stays for the whole page (servers and
             // episodes change under it); a web player comes with its page.
             // One binding decides, so the two never mix while it changes.
             // Casting: the TV plays, so this one does not.
@@ -980,7 +980,7 @@ Rectangle {
                     width: parent.width
                     horizontalAlignment: Text.AlignHCenter
                     wrapMode: Text.Wrap
-                    text: qsTr("This copy of SCANCORE cannot play this video")
+                    text: qsTr("This copy of MAN cannot play this video")
                     color: "white"
                     font.family: Theme.fontDisplay
                     font.pixelSize: Theme.textLg
@@ -991,7 +991,7 @@ Rectangle {
                     horizontalAlignment: Text.AlignHCenter
                     wrapMode: Text.Wrap
                     text: qsTr("Its built-in browser lacks the H.264 video codec. Watch this episode in your browser, or use ")
-                        + qsTr("the SCANCORE Flatpak or your distribution's package, which include it.")
+                        + qsTr("the MAN Flatpak or your distribution's package, which include it.")
                     color: "#a1a1aa"
                     font.family: Theme.fontSans
                     font.pixelSize: Theme.textSm
@@ -1007,7 +1007,7 @@ Rectangle {
                         onClicked: App.openUrl(watch.currentUrl)
                     }
                     ScButton {
-                        text: qsTr("Get SCANCORE")
+                        text: qsTr("Get MAN")
                         onClicked: App.openUrl("https://scancore.onl/desktop")
                     }
                 }

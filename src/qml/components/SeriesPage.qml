@@ -282,7 +282,7 @@ Item {
             Router.toast(qsTr("Removed from your library"))
         } else {
             Library.save(series)
-            Router.toast(qsTr("Added to your library. SCANCORE checks it for new chapters."), "success", { label: qsTr("View"), run: () => Router.go("library") })
+            Router.toast(qsTr("Added to your library. MAN checks it for new chapters."), "success", { label: qsTr("View"), run: () => Router.go("library") })
         }
     }
 

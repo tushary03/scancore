@@ -376,7 +376,7 @@ MpvPlayer::MpvPlayer(QQuickItem *parent) : QQuickFramebufferObject(parent), m_co
     option("input-vo-keyboard", "no");
     option("terminal", "no");
     option("keep-open", "yes");
-    option("audio-client-name", "SCANCORE");
+    option("audio-client-name", "MAN");
     // A demuxer cache that holds HLS streams through slow patches; less on
     // phones.
     option("cache", "yes");

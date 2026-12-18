@@ -172,8 +172,8 @@ void Presence::publish() {
             {"details", hide ? (watching ? QStringLiteral("Watching ") : QStringLiteral("Reading ")) + kind
                              : m_current.value("title").toString().left(128)},
             {"timestamps", QJsonObject{{"start", m_startedAt}}},
-            {"assets", QJsonObject{{"large_image", "logo"}, {"large_text", "SCANCORE"}}},
-            {"buttons", QJsonArray{QJsonObject{{"label", "Get SCANCORE"}, {"url", "https://scancore.onl"}}}},
+            {"assets", QJsonObject{{"large_image", "logo"}, {"large_text", "MAN"}}},
+            {"buttons", QJsonArray{QJsonObject{{"label", "Get MAN"}, {"url", "https://scancore.onl"}}}},
         };
         if (!hide && !m_current.value("unit").toString().isEmpty())
             object.insert(QStringLiteral("state"), m_current.value("unit").toString().left(128));

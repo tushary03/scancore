@@ -160,11 +160,11 @@ SettingsPane {
 
     SettingsGroup {
         title: qsTr("Backup")
-        note: qsTr("Restoring replaces what is on this device when SCANCORE next starts.")
+        note: qsTr("Restoring replaces what is on this device when MAN next starts.")
         SettingRow {
             iconName: "shield-check"
             title: qsTr("Back up everything")
-            description: qsTr("Your library, history, reading positions and settings in a SCANCORE backup. Downloaded media files are stored separately.")
+            description: qsTr("Your library, history, reading positions and settings in a MAN backup. Downloaded media files are stored separately.")
             Row {
                 spacing: 8
                 ScButton { text: qsTr("Export"); iconName: "download"; onClicked: exportDialog.open() }
@@ -177,14 +177,14 @@ SettingsPane {
         id: exportDialog
         fileMode: FileDialog.SaveFile
         defaultSuffix: "scancore"
-        nameFilters: [qsTr("SCANCORE backup (*.scancore)")]
+        nameFilters: [qsTr("MAN backup (*.scancore)")]
         selectedFile: "scancore-backup-" + Qt.formatDate(new Date(), "yyyy-MM-dd") + ".scancore"
         onAccepted: pane.report(App.exportBackup(selectedFile), qsTr("Backup saved"))
     }
     FileDialog {
         id: importDialog
         fileMode: FileDialog.OpenFile
-        nameFilters: [qsTr("SCANCORE backup (*.scancore)"), qsTr("All files (*)")]
+        nameFilters: [qsTr("MAN backup (*.scancore)"), qsTr("All files (*)")]
         onAccepted: pane.preview(selectedFile)
     }
     function preview(file) {

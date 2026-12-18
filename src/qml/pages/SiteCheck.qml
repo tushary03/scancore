@@ -2,7 +2,7 @@ import QtQuick
 import QtQuick.Controls.Basic
 import Scancore
 
-// Opens a site so the reader can pass its browser check once. SCANCORE then
+// Opens a site so the reader can pass its browser check once. MAN then
 // uses the cookies the site sets for its own requests to that site.
 Rectangle {
     id: page

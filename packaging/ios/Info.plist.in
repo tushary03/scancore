@@ -7,7 +7,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
-	<string>SCANCORE</string>
+	<string>MAN</string>
 	<key>CFBundleExecutable</key>
 	<string>${MACOSX_BUNDLE_EXECUTABLE_NAME}</string>
 	<key>CFBundleIdentifier</key>
@@ -76,7 +76,7 @@
 		<true/>
 	</dict>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>SCANCORE reaches your own servers (Jellyfin, OPDS, a sync server) and screens to cast to on this network.</string>
+	<string>MAN reaches your own servers (Jellyfin, OPDS, a sync server) and screens to cast to on this network.</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
 	<key>CFBundleURLTypes</key>
@@ -101,7 +101,7 @@
 	<array>
 		<dict>
 			<key>CFBundleTypeName</key>
-			<string>SCANCORE theme</string>
+			<string>MAN theme</string>
 			<key>CFBundleTypeRole</key>
 			<string>Viewer</string>
 			<key>LSHandlerRank</key>
@@ -132,7 +132,7 @@
 			<key>UTTypeIdentifier</key>
 			<string>com.mediumdev.scancore.theme</string>
 			<key>UTTypeDescription</key>
-			<string>SCANCORE theme</string>
+			<string>MAN theme</string>
 			<key>UTTypeConformsTo</key>
 			<array>
 				<string>public.json</string>

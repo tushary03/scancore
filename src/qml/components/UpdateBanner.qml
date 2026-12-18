@@ -2,7 +2,7 @@ import QtQuick
 import Scancore
 
 // Floating card that appears when a new version is downloaded (or can be),
-// or when a newer SCANCORE is installed in another folder than this one
+// or when a newer MAN is installed in another folder than this one
 // (installed for everyone once and for this user once): updates go to this
 // copy, so they never seem to take.
 Rectangle {
@@ -42,8 +42,8 @@ Rectangle {
             spacing: 2
             Text {
                 width: parent.width
-                text: banner.elsewhere ? qsTr("SCANCORE %1 is installed in another folder").arg(Updater.otherVersion)
-                    : qsTr("SCANCORE ") + Updater.version + (Updater.state === "ready" ? qsTr(" is ready") : qsTr(" is out"))
+                text: banner.elsewhere ? qsTr("MAN %1 is installed in another folder").arg(Updater.otherVersion)
+                    : qsTr("MAN ") + Updater.version + (Updater.state === "ready" ? qsTr(" is ready") : qsTr(" is out"))
                 color: Theme.text
                 font.family: Theme.fontSans
                 font.pixelSize: Theme.textMd

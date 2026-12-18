@@ -42,7 +42,7 @@ Item {
         // Phone's pages had.
         Text {
             visible: Theme.retro
-            text: "SCANCORE"
+            text: "MAN"
             color: Theme.text
             font.family: Theme.fontSans
             font.pixelSize: Theme.textSm

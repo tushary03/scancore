@@ -25,7 +25,7 @@ namespace {
 std::shared_ptr<Source> requireSource(const QString &url) {
     auto source = Registry::forUrl(url);
     if (!source)
-        throw Error(QStringLiteral("SCANCORE does not support %1 yet.").arg(QUrl(url).host()));
+        throw Error(QStringLiteral("MAN does not support %1 yet.").arg(QUrl(url).host()));
     return source;
 }
 

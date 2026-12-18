@@ -981,9 +981,9 @@ QVariantMap validateBackup(const QString &path) {
         !check.exec(QStringLiteral("PRAGMA quick_check(1)")) || !check.next() || check.value(0).toString() != "ok")
         throw Error(QStringLiteral("This backup is damaged. Choose another copy."));
     if (!check.exec(QStringLiteral("PRAGMA user_version")) || !check.next() || check.value(0).toInt() < 1)
-        throw Error(QStringLiteral("This is not a SCANCORE backup."));
+        throw Error(QStringLiteral("This is not a MAN backup."));
     if (check.value(0).toInt() > version)
-        throw Error(QStringLiteral("Update SCANCORE before restoring this newer backup."));
+        throw Error(QStringLiteral("Update MAN before restoring this newer backup."));
     if (!check.exec(QStringLiteral("SELECT s.id, s.source, s.source_url, l.category, p.position, u.unit_key, d.status "
                                    "FROM series s, library l, progress p, units u, downloads d LIMIT 0")))
         throw Error(QStringLiteral("This backup is missing required library data."));
@@ -1176,7 +1176,7 @@ Task *App::importBackup(const QUrl &file, bool previewOnly) {
         const auto path = file.scheme() == "content" ? file.toString() : file.toLocalFile();
         QFile in(path);
         if (!in.open(QIODevice::ReadOnly) || in.read(16) != QByteArray("SQLite format 3\0", 16))
-            throw Error(QStringLiteral("That file is not a SCANCORE backup."));
+            throw Error(QStringLiteral("That file is not a MAN backup."));
         in.close();
         const auto pending = Database::path() + QStringLiteral(".restore");
         QTemporaryDir temp;
@@ -1188,7 +1188,7 @@ Task *App::importBackup(const QUrl &file, bool previewOnly) {
         if (previewOnly)
             return info;
         copyBackup(snapshot, pending);
-        return QStringLiteral("Restart SCANCORE to finish restoring the backup.");
+        return QStringLiteral("Restart MAN to finish restoring the backup.");
     });
 }
 
@@ -1216,7 +1216,7 @@ void App::startBackgroundWork() {
     // notifications) from Library::checkUpdates itself; a new SCANCORE
     // from here.
     connect(this, &App::updateAvailable, this, [](const QString &version, const QString &url) {
-        Notifications::post({QStringLiteral("app"), QStringLiteral("app:") + version, tr("SCANCORE %1 is available").arg(version),
+        Notifications::post({QStringLiteral("app"), QStringLiteral("app:") + version, tr("MAN %1 is available").arg(version),
                              tr("See what is new and update."), QVariantMap{{"url", url}}, true});
     });
     // Announcements from scancore.onl, live while online.

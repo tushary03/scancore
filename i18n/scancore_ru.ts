@@ -80,8 +80,8 @@
             <translation>Помощь и сообщество</translation>
         </message>
         <message>
-            <source>The SCANCORE website</source>
-            <translation>Сайт SCANCORE</translation>
+            <source>The MAN website</source>
+            <translation>Сайт MAN</translation>
         </message>
         <message>
             <source>Discord</source>
@@ -112,8 +112,8 @@
             <translation>Лицензии</translation>
         </message>
         <message>
-            <source>The open-source software inside SCANCORE</source>
-            <translation>Открытое ПО внутри SCANCORE</translation>
+            <source>The open-source software inside MAN</source>
+            <translation>Открытое ПО внутри MAN</translation>
         </message>
         <message>
             <source>Keyboard shortcuts</source>
@@ -170,6 +170,10 @@
         <message>
             <source>To send to the developer when something goes wrong</source>
             <translation>Чтобы отправить разработчику, если что-то пошло не так</translation>
+        </message>
+        <message>
+            <source>M: manga, manhwa, manhua &amp; music · A: anime · N: novels</source>
+            <translation>M: манга, манхва, маньхуа и музыка · A: аниме · N: романы</translation>
         </message>
     </context>
     <context>
@@ -267,8 +271,8 @@
             <translation>Ваша библиотека и прогресс чтения остаются на этом устройстве. Синхронизация прекратится, пока вы снова не войдёте.</translation>
         </message>
         <message>
-            <source>The SCANCORE sync server keeps your account, library, progress and activity on a computer, NAS or server of your own. </source>
-            <translation>Сервер синхронизации SCANCORE хранит ваш аккаунт, библиотеку, прогресс и активность на вашем собственном компьютере, NAS или сервере. </translation>
+            <source>The MAN sync server keeps your account, library, progress and activity on a computer, NAS or server of your own. </source>
+            <translation>Сервер синхронизации MAN хранит ваш аккаунт, библиотеку, прогресс и активность на вашем собственном компьютере, NAS или сервере. </translation>
         </message>
         <message>
             <source>Start it with one Docker command (see How to set it up), then enter its address and sign in here.</source>
@@ -355,8 +359,8 @@
             <translation>. Что там есть, останется, поэтому другие устройства сохранят свою копию.</translation>
         </message>
         <message>
-            <source>Keep a SCANCORE folder on any WebDAV server, such as Nextcloud, ownCloud, Synology or Koofr. </source>
-            <translation>Держите папку SCANCORE на любом сервере WebDAV, например Nextcloud, ownCloud, Synology или Koofr. </translation>
+            <source>Keep a MAN folder on any WebDAV server, such as Nextcloud, ownCloud, Synology or Koofr. </source>
+            <translation>Держите папку MAN на любом сервере WebDAV, например Nextcloud, ownCloud, Synology или Koofr. </translation>
         </message>
         <message>
             <source>Every device you connect to it syncs with the others, no account needed.</source>
@@ -395,8 +399,8 @@
             <translation>Выберите папку, которую Syncthing, Dropbox, OneDrive, iCloud Drive или Nextcloud держат одинаковой на ваших компьютерах. </translation>
         </message>
         <message>
-            <source>SCANCORE keeps a small file for each device in it and reads the others&apos;.</source>
-            <translation>SCANCORE хранит в ней небольшой файл для каждого устройства и читает файлы других.</translation>
+            <source>MAN keeps a small file for each device in it and reads the others&apos;.</source>
+            <translation>MAN хранит в ней небольшой файл для каждого устройства и читает файлы других.</translation>
         </message>
         <message>
             <source>Choose folder</source>
@@ -598,8 +602,8 @@
             <translation>12 месяцев</translation>
         </message>
         <message>
-            <source>Time counts while SCANCORE is in use: in a reader, playing an episode, or browsing. Chapters finished before time was kept come from your reading history.</source>
-            <translation>Время считается, пока вы пользуетесь SCANCORE: в читалке, при просмотре эпизода или просмотре каталога. Главы, прочитанные до начала учёта, берутся из истории чтения.</translation>
+            <source>Time counts while MAN is in use: in a reader, playing an episode, or browsing. Chapters finished before time was kept come from your reading history.</source>
+            <translation>Время считается, пока вы пользуетесь MAN: в читалке, при просмотре эпизода или просмотре каталога. Главы, прочитанные до начала учёта, берутся из истории чтения.</translation>
         </message>
         <message>
             <source>Friends</source>
@@ -811,8 +815,8 @@
             <translation>Подключение…</translation>
         </message>
         <message>
-            <source>Sign in and allow SCANCORE; this page closes by itself.</source>
-            <translation>Войдите и разрешите доступ SCANCORE; страница закроется сама.</translation>
+            <source>Sign in and allow MAN; this page closes by itself.</source>
+            <translation>Войдите и разрешите доступ MAN; страница закроется сама.</translation>
         </message>
     </context>
     <context>
@@ -1197,8 +1201,8 @@
             <translation>Просмотрена: отметить непросмотренной</translation>
         </message>
         <message>
-            <source>Added to your library. SCANCORE checks it for new episodes.</source>
-            <translation>Добавлено в библиотеку. SCANCORE будет проверять новые эпизоды.</translation>
+            <source>Added to your library. MAN checks it for new episodes.</source>
+            <translation>Добавлено в библиотеку. MAN будет проверять новые эпизоды.</translation>
         </message>
         <message>
             <source>View</source>
@@ -1486,8 +1490,8 @@
             <translation>Субтитры</translation>
         </message>
         <message>
-            <source>For SCANCORE's player. Subtitles with their own styling keep it, apart from the size.</source>
-            <translation>Для плеера SCANCORE. Субтитры со своим оформлением сохраняют его, кроме размера.</translation>
+            <source>For MAN's player. Subtitles with their own styling keep it, apart from the size.</source>
+            <translation>Для плеера MAN. Субтитры со своим оформлением сохраняют его, кроме размера.</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1622,8 +1626,8 @@
             <translation>Жесты</translation>
         </message>
         <message>
-            <source>A tap shows or hides the controls. Brightness changes only while SCANCORE is open.</source>
-            <translation>Касание показывает или скрывает управление. Яркость меняется, только пока SCANCORE открыт.</translation>
+            <source>A tap shows or hides the controls. Brightness changes only while MAN is open.</source>
+            <translation>Касание показывает или скрывает управление. Яркость меняется, только пока MAN открыт.</translation>
         </message>
         <message>
             <source>Swipe for brightness, volume and seeking</source>
@@ -3063,8 +3067,8 @@
             <translation>Включить инкогнито</translation>
         </message>
         <message>
-            <source>Lock SCANCORE</source>
-            <translation>Заблокировать SCANCORE</translation>
+            <source>Lock MAN</source>
+            <translation>Заблокировать MAN</translation>
         </message>
         <message>
             <source>Sync with scancore.onl</source>
@@ -3156,8 +3160,8 @@
             <translation>Когда вы заканчиваете главу или эпизод, тайтл продвигается во всех подключённых трекерах. Аниме сопоставляются по записи AniList, комиксы и новеллы — по записи каталога или названию; связать вручную можно на странице тайтла.</translation>
         </message>
         <message>
-            <source>This copy of SCANCORE was built without AniList, MyAnimeList and Comick ids, so tracking is off. Official downloads have them.</source>
-            <translation>Эта сборка SCANCORE собрана без ID AniList, MyAnimeList и Comick, поэтому отслеживание выключено. В официальных загрузках они есть.</translation>
+            <source>This copy of MAN was built without AniList, MyAnimeList and Comick ids, so tracking is off. Official downloads have them.</source>
+            <translation>Эта сборка MAN собрана без ID AniList, MyAnimeList и Comick, поэтому отслеживание выключено. В официальных загрузках они есть.</translation>
         </message>
         <message>
             <source>Comics catalogue</source>
@@ -3196,8 +3200,8 @@
             <translation>Comick</translation>
         </message>
         <message>
-            <source>Keep your Comick library up to date, and bring it into SCANCORE.</source>
-            <translation>Держите библиотеку Comick актуальной и перенесите её в SCANCORE.</translation>
+            <source>Keep your Comick library up to date, and bring it into MAN.</source>
+            <translation>Держите библиотеку Comick актуальной и перенесите её в MAN.</translation>
         </message>
         <message>
             <source>Discord</source>
@@ -3514,8 +3518,8 @@
             <translation>Скопировано. Вставьте в сообщение разработчику в Discord или GitHub.</translation>
         </message>
         <message>
-            <source>SCANCORE closed unexpectedly</source>
-            <translation>SCANCORE неожиданно закрылся</translation>
+            <source>MAN closed unexpectedly</source>
+            <translation>MAN неожиданно закрылся</translation>
         </message>
         <message>
             <source>Crash report</source>
@@ -3530,8 +3534,8 @@
             <translation>Отправка этого отчёта разработчику поможет исправить проблему. В нём версия приложения, ваша система, место остановки и недавний журнал: без библиотеки, истории и данных аккаунта.</translation>
         </message>
         <message>
-            <source>Reports from times SCANCORE closed unexpectedly. Diagnostics hold the app's recent log, for problems that are not crashes.</source>
-            <translation>Отчёты о случаях, когда SCANCORE неожиданно закрылся. Диагностика содержит недавний журнал приложения — для проблем, которые не являются сбоями.</translation>
+            <source>Reports from times MAN closed unexpectedly. Diagnostics hold the app's recent log, for problems that are not crashes.</source>
+            <translation>Отчёты о случаях, когда MAN неожиданно закрылся. Диагностика содержит недавний журнал приложения — для проблем, которые не являются сбоями.</translation>
         </message>
         <message>
             <source>No crash reports. Good news.</source>
@@ -3550,8 +3554,8 @@
             <translation>Копировать</translation>
         </message>
         <message>
-            <source>SCANCORE crash report</source>
-            <translation>Отчёт о сбое SCANCORE</translation>
+            <source>MAN crash report</source>
+            <translation>Отчёт о сбое MAN</translation>
         </message>
         <message>
             <source>Report on GitHub</source>
@@ -3566,8 +3570,8 @@
             <translation>Копировать диагностику</translation>
         </message>
         <message>
-            <source>SCANCORE diagnostics</source>
-            <translation>Диагностика SCANCORE</translation>
+            <source>MAN diagnostics</source>
+            <translation>Диагностика MAN</translation>
         </message>
     </context>
     <context>
@@ -3830,8 +3834,8 @@
             <translation>Открыть папку</translation>
         </message>
         <message>
-            <source>Battery optimisation pauses downloads when you leave SCANCORE.</source>
-            <translation>Оптимизация батареи приостанавливает загрузки, когда вы выходите из SCANCORE.</translation>
+            <source>Battery optimisation pauses downloads when you leave MAN.</source>
+            <translation>Оптимизация батареи приостанавливает загрузки, когда вы выходите из MAN.</translation>
         </message>
         <message>
             <source>Allow</source>
@@ -4103,8 +4107,8 @@
             <translation>Удалить </translation>
         </message>
         <message>
-            <source>Its sources disappear from SCANCORE. Series in your library stay, and come back when you install it again.</source>
-            <translation>Его источники исчезнут из SCANCORE. Тайтлы в библиотеке останутся и вернутся, когда вы установите его снова.</translation>
+            <source>Its sources disappear from MAN. Series in your library stay, and come back when you install it again.</source>
+            <translation>Его источники исчезнут из MAN. Тайтлы в библиотеке останутся и вернутся, когда вы установите его снова.</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -4119,8 +4123,8 @@
             <translation>»?</translation>
         </message>
         <message>
-            <source>Installed extensions stay installed, but they no longer get updates from it, and SCANCORE asks before trusting them again.</source>
-            <translation>Установленные расширения останутся, но больше не будут получать отсюда обновления, а SCANCORE спросит, прежде чем снова им доверять.</translation>
+            <source>Installed extensions stay installed, but they no longer get updates from it, and MAN asks before trusting them again.</source>
+            <translation>Установленные расширения останутся, но больше не будут получать отсюда обновления, а MAN спросит, прежде чем снова им доверять.</translation>
         </message>
         <message>
             <source>Trust </source>
@@ -4223,8 +4227,8 @@
             <translation>Репозиториев пока нет</translation>
         </message>
         <message>
-            <source>Extensions come from repositories that other people run. Have a repository link? Paste it here, or open it from the repository&apos;s page with SCANCORE.</source>
-            <translation>Расширения приходят из репозиториев, которые ведут другие люди. Есть ссылка на репозиторий? Вставьте её сюда или откройте её в SCANCORE со страницы репозитория.</translation>
+            <source>Extensions come from repositories that other people run. Have a repository link? Paste it here, or open it from the repository&apos;s page with MAN.</source>
+            <translation>Расширения приходят из репозиториев, которые ведут другие люди. Есть ссылка на репозиторий? Вставьте её сюда или откройте её в MAN со страницы репозитория.</translation>
         </message>
         <message>
             <source>Repository link</source>
@@ -4409,6 +4413,10 @@
         <message>
             <source>Sources</source>
             <translation>Источники</translation>
+        </message>
+        <message>
+            <source>My MAN extensions</source>
+            <translation>Мои расширения MAN</translation>
         </message>
     </context>
     <context>
@@ -4604,8 +4612,8 @@
             <translation>Поделиться списком из библиотеки</translation>
         </message>
         <message>
-            <source>Anyone with the link sees it, and can add it all to their library in SCANCORE.</source>
-            <translation>Любой, у кого есть ссылка, увидит его и сможет добавить всё в свою библиотеку в SCANCORE.</translation>
+            <source>Anyone with the link sees it, and can add it all to their library in MAN.</source>
+            <translation>Любой, у кого есть ссылка, увидит его и сможет добавить всё в свою библиотеку в MAN.</translation>
         </message>
         <message>
             <source>Share</source>
@@ -4967,6 +4975,10 @@
             <source>Chapter %1</source>
             <translation>Глава %1</translation>
         </message>
+        <message>
+            <source>Open MAN</source>
+            <translation>Открыть MAN</translation>
+        </message>
     </context>
     <context>
         <name>InterfaceSettings</name>
@@ -4983,8 +4995,8 @@
             <translation>Язык</translation>
         </message>
         <message>
-            <source>Help translate SCANCORE: the translations are the .ts files in the i18n folder of the repository.</source>
-            <translation>Помогите перевести SCANCORE: переводы — это файлы .ts в папке i18n репозитория.</translation>
+            <source>Help translate MAN: the translations are the .ts files in the i18n folder of the repository.</source>
+            <translation>Помогите перевести MAN: переводы — это файлы .ts в папке i18n репозитория.</translation>
         </message>
         <message>
             <source>Titles and chapter names stay as the sites write them.</source>
@@ -5203,8 +5215,8 @@
             <translation>Запуск</translation>
         </message>
         <message>
-            <source>Open SCANCORE on</source>
-            <translation>Открывать SCANCORE на</translation>
+            <source>Open MAN on</source>
+            <translation>Открывать MAN на</translation>
         </message>
         <message>
             <source>The page you see when the app starts.</source>
@@ -6093,8 +6105,8 @@
             <translation>В «%1» ничего нет</translation>
         </message>
         <message>
-            <source>Open any comic, novel or anime and choose “Add to library” to keep it here. SCANCORE checks saved series for new chapters in the background.</source>
-            <translation>Откройте любой комикс, новеллу или аниме и выберите «Добавить в библиотеку», чтобы сохранить здесь. SCANCORE проверяет сохранённые тайтлы на новые главы в фоне.</translation>
+            <source>Open any comic, novel or anime and choose “Add to library” to keep it here. MAN checks saved series for new chapters in the background.</source>
+            <translation>Откройте любой комикс, новеллу или аниме и выберите «Добавить в библиотеку», чтобы сохранить здесь. MAN проверяет сохранённые тайтлы на новые главы в фоне.</translation>
         </message>
         <message>
             <source>Tap the heart on a saved series to keep it here.</source>
@@ -6229,6 +6241,10 @@
             <source>In Music, an anime's page or Now Playing, choose “Save to library” on a song to keep it here.</source>
             <translation>В Музыке, на странице аниме или в «Сейчас играет» выберите у песни «Сохранить в библиотеку», чтобы она была здесь.</translation>
         </message>
+        <message>
+            <source>Open any comic, novel or show and choose “Add to library” to keep it here. MAN checks saved series for new chapters in the background.</source>
+            <translation>Откройте любой комикс, роман или сериал и выберите «Добавить в библиотеку», чтобы сохранить его здесь. MAN проверяет сохранённые серии на наличие новых глав в фоновом режиме.</translation>
+        </message>
     </context>
     <context>
         <name>LibrarySettings</name>
@@ -6249,8 +6265,8 @@
             <translation>Проверять новые главы</translation>
         </message>
         <message>
-            <source>Saved comics and novels are checked in the background while SCANCORE is open.</source>
-            <translation>Сохранённые комиксы и новеллы проверяются в фоне, пока SCANCORE открыт.</translation>
+            <source>Saved comics and novels are checked in the background while MAN is open.</source>
+            <translation>Сохранённые комиксы и новеллы проверяются в фоне, пока MAN открыт.</translation>
         </message>
         <message>
             <source>Never</source>
@@ -6281,12 +6297,12 @@
             <translation>Они всегда есть в «Уведомлениях»; это также показывает их в системных уведомлениях.</translation>
         </message>
         <message>
-            <source>Announcements from SCANCORE</source>
-            <translation>Объявления SCANCORE</translation>
+            <source>Announcements from MAN</source>
+            <translation>Объявления MAN</translation>
         </message>
         <message>
-            <source>News about SCANCORE from scancore.onl, in Notifications as soon as they are posted.</source>
-            <translation>Новости о SCANCORE с scancore.onl появляются в «Уведомлениях» сразу после публикации.</translation>
+            <source>News about MAN from scancore.onl, in Notifications as soon as they are posted.</source>
+            <translation>Новости о MAN с scancore.onl появляются в «Уведомлениях» сразу после публикации.</translation>
         </message>
         <message>
             <source>Which series are checked</source>
@@ -6369,12 +6385,12 @@
             <translation>Позволяет проверке обновлений и загрузкам продолжаться в фоне.</translation>
         </message>
         <message>
-            <source>Battery optimisation stops SCANCORE in the background</source>
-            <translation>Оптимизация батареи останавливает SCANCORE в фоне</translation>
+            <source>Battery optimisation stops MAN in the background</source>
+            <translation>Оптимизация батареи останавливает MAN в фоне</translation>
         </message>
         <message>
-            <source>SCANCORE can run in the background</source>
-            <translation>SCANCORE может работать в фоне</translation>
+            <source>MAN can run in the background</source>
+            <translation>MAN может работать в фоне</translation>
         </message>
         <message>
             <source>Android closes it soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops.</source>
@@ -6493,20 +6509,20 @@
             <translation>Проверять новые главы и серии</translation>
         </message>
         <message>
-            <source>Saved comics, novels and anime are checked in the background while SCANCORE is open.</source>
-            <translation>Сохранённые комиксы, ранобэ и аниме проверяются в фоне, пока SCANCORE открыт.</translation>
+            <source>Saved comics, novels and anime are checked in the background while MAN is open.</source>
+            <translation>Сохранённые комиксы, ранобэ и аниме проверяются в фоне, пока MAN открыт.</translation>
         </message>
         <message>
             <source>Notify me about new chapters and episodes</source>
             <translation>Сообщать о новых главах и сериях</translation>
         </message>
         <message>
-            <source>Android is not showing SCANCORE's notifications</source>
-            <translation>Android не показывает уведомления SCANCORE</translation>
+            <source>Android is not showing MAN's notifications</source>
+            <translation>Android не показывает уведомления MAN</translation>
         </message>
         <message>
-            <source>Allow them, or switch them back on in Android's settings for SCANCORE.</source>
-            <translation>Разрешите их или снова включите в настройках Android для SCANCORE.</translation>
+            <source>Allow them, or switch them back on in Android's settings for MAN.</source>
+            <translation>Разрешите их или снова включите в настройках Android для MAN.</translation>
         </message>
         <message>
             <source>Skip series not due a chapter yet</source>
@@ -6519,6 +6535,10 @@
         <message>
             <source>Rename, reorder or hide any list, and add your own. A hidden list's series stay on it and under All. Reading, Plan to read, On hold, Completed and Dropped keep their meaning for trackers and backups whatever they are called.</source>
             <translation>Переименовывайте, переставляйте или скрывайте любые списки и добавляйте свои. Серии скрытого списка остаются в нём и во «Все». Чтение, Буду читать, Отложено, Завершено и Брошено сохраняют своё значение для трекеров и резервных копий, как бы они ни назывались.</translation>
+        </message>
+        <message>
+            <source>Saved comics, novels and shows are checked in the background while MAN is open.</source>
+            <translation>Сохранённые комиксы, романы и сериалы проверяются в фоновом режиме, пока открыт MAN.</translation>
         </message>
     </context>
     <context>
@@ -6536,15 +6556,15 @@
             <translation>Закрыть</translation>
         </message>
         <message>
-            <source>SCANCORE is built with this open-source software. Choose one to read its licence.</source>
-            <translation>SCANCORE создан с использованием этого открытого ПО. Выберите любое, чтобы прочитать лицензию.</translation>
+            <source>MAN is built with this open-source software. Choose one to read its licence.</source>
+            <translation>MAN создан с использованием этого открытого ПО. Выберите любое, чтобы прочитать лицензию.</translation>
         </message>
     </context>
     <context>
         <name>LockScreen</name>
         <message>
-            <source>SCANCORE is locked</source>
-            <translation>SCANCORE заблокирован</translation>
+            <source>MAN is locked</source>
+            <translation>MAN заблокирован</translation>
         </message>
         <message>
             <source>Too many tries. Try again in %1 s.</source>
@@ -6625,20 +6645,20 @@
             <translation>Использовать эту тему?</translation>
         </message>
         <message>
-            <source> replaces your custom theme and switches SCANCORE to it.</source>
-            <translation> заменит вашу собственную тему и включится в SCANCORE.</translation>
+            <source> replaces your custom theme and switches MAN to it.</source>
+            <translation> заменит вашу собственную тему и включится в MAN.</translation>
         </message>
         <message>
             <source>Use theme</source>
             <translation>Использовать тему</translation>
         </message>
         <message>
-            <source>Let SCANCORE run in the background?</source>
-            <translation>Разрешить SCANCORE работать в фоне?</translation>
+            <source>Let MAN run in the background?</source>
+            <translation>Разрешить MAN работать в фоне?</translation>
         </message>
         <message>
-            <source>Android&apos;s battery optimisation closes SCANCORE soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops. Android will ask you to allow it; you can change it later in Settings → Library.</source>
-            <translation>Оптимизация батареи Android закрывает SCANCORE вскоре после выхода, поэтому новые главы не проверяются, загрузки встают, а чтение вслух прекращается. Android попросит разрешение; позже это можно изменить в Настройки → Библиотека.</translation>
+            <source>Android&apos;s battery optimisation closes MAN soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops. Android will ask you to allow it; you can change it later in Settings → Library.</source>
+            <translation>Оптимизация батареи Android закрывает MAN вскоре после выхода, поэтому новые главы не проверяются, загрузки встают, а чтение вслух прекращается. Android попросит разрешение; позже это можно изменить в Настройки → Библиотека.</translation>
         </message>
         <message>
             <source>Allow</source>
@@ -7068,8 +7088,8 @@
             <translation>Найдите песню</translation>
         </message>
         <message>
-            <source>Add a repository of music extensions in Extensions, then install one. SCANCORE doesn't come with any.</source>
-            <translation>Добавьте репозиторий музыкальных расширений в разделе «Расширения» и установите одно. В SCANCORE их нет.</translation>
+            <source>Add a repository of music extensions in Extensions, then install one. MAN doesn't come with any.</source>
+            <translation>Добавьте репозиторий музыкальных расширений в разделе «Расширения» и установите одно. В MAN их нет.</translation>
         </message>
         <message>
             <source>These extensions have no list of their own; search them above.</source>
@@ -7083,8 +7103,8 @@
     <context>
         <name>NativePlayer</name>
         <message>
-            <source>This copy of SCANCORE has no video player for anime from extensions.</source>
-            <translation>В этой сборке SCANCORE нет видеоплеера для аниме из расширений.</translation>
+            <source>This copy of MAN has no video player for anime from extensions.</source>
+            <translation>В этой сборке MAN нет видеоплеера для аниме из расширений.</translation>
         </message>
         <message>
             <source>Play</source>
@@ -7205,6 +7225,10 @@
         <message>
             <source>Sharpen (Anime4K)</source>
             <translation>Резкость (Anime4K)</translation>
+        </message>
+        <message>
+            <source>This copy of MAN has no video player for shows from extensions.</source>
+            <translation>В этой копии MAN нет видеоплеера для сериалов из расширений.</translation>
         </message>
     </context>
     <context>
@@ -8071,8 +8095,8 @@
             <translation>Нажмите Ctrl+K, чтобы искать что угодно или перейти куда угодно.</translation>
         </message>
         <message>
-            <source>Add series to your library and SCANCORE checks them for new chapters.</source>
-            <translation>Добавляйте тайтлы в библиотеку, и SCANCORE будет проверять новые главы.</translation>
+            <source>Add series to your library and MAN checks them for new chapters.</source>
+            <translation>Добавляйте тайтлы в библиотеку, и MAN будет проверять новые главы.</translation>
         </message>
         <message>
             <source>Download chapters to read without a connection.</source>
@@ -8087,8 +8111,8 @@
             <translation>Начать обзор</translation>
         </message>
         <message>
-            <source>This is optional. SCANCORE comes with its own built-in sources for comics, novels and anime, so you can skip this step and add a repository later if you want more.</source>
-            <translation>Это необязательно. В SCANCORE есть свои встроенные источники комиксов, новелл и аниме, так что этот шаг можно пропустить и добавить репозиторий позже, если захочется больше.</translation>
+            <source>This is optional. MAN comes with its own built-in sources for comics, novels and anime, so you can skip this step and add a repository later if you want more.</source>
+            <translation>Это необязательно. В MAN есть свои встроенные источники комиксов, новелл и аниме, так что этот шаг можно пропустить и добавить репозиторий позже, если захочется больше.</translation>
         </message>
         <message>
             <source>Reading comics</source>
@@ -8123,8 +8147,8 @@
             <translation>Когда у серий в вашей библиотеке выходят новые главы или серии.</translation>
         </message>
         <message>
-            <source>News from SCANCORE</source>
-            <translation>Новости SCANCORE</translation>
+            <source>News from MAN</source>
+            <translation>Новости MAN</translation>
         </message>
         <message>
             <source>Announcements from scancore.onl.</source>
@@ -8195,8 +8219,8 @@
             <translation>Пропустить</translation>
         </message>
         <message>
-            <source>Close the welcome and start using SCANCORE</source>
-            <translation>Закрыть приветствие и начать пользоваться SCANCORE</translation>
+            <source>Close the welcome and start using MAN</source>
+            <translation>Закрыть приветствие и начать пользоваться MAN</translation>
         </message>
         <message>
             <source>not now</source>
@@ -8319,8 +8343,8 @@
             <translation>Расширения и репозитории, из которых ваши серии, предлагаются вместе с копией, чтобы они открывались в тех же источниках.</translation>
         </message>
         <message>
-            <source>SCANCORE comes with its own sources for comics, novels and anime. If you have a link to an extension repository, it can go here; the Extensions page takes one any time.</source>
-            <translation>В SCANCORE есть свои источники комиксов, новелл и аниме. Если у вас есть ссылка на репозиторий расширений, её можно вставить сюда; страница расширений примет её в любой момент.</translation>
+            <source>MAN comes with its own sources for comics, novels and anime. If you have a link to an extension repository, it can go here; the Extensions page takes one any time.</source>
+            <translation>В MAN есть свои источники комиксов, новелл и аниме. Если у вас есть ссылка на репозиторий расширений, её можно вставить сюда; страница расширений примет её в любой момент.</translation>
         </message>
         <message>
             <source>Glass</source>
@@ -8371,8 +8395,8 @@
             <translation>Войти или создать аккаунт</translation>
         </message>
         <message>
-            <source>New chapters of what you follow, and news from SCANCORE.</source>
-            <translation>Новые главы того, за чем вы следите, и новости SCANCORE.</translation>
+            <source>New chapters of what you follow, and news from MAN.</source>
+            <translation>Новые главы того, за чем вы следите, и новости MAN.</translation>
         </message>
         <message>
             <source>New chapters and episodes</source>
@@ -8783,8 +8807,8 @@
             <translation>Поделиться</translation>
         </message>
         <message>
-            <source>Watch %1 with me in SCANCORE: join the party with the code %2</source>
-            <translation>Посмотри %1 со мной в SCANCORE: присоединяйся к вечеринке с кодом %2</translation>
+            <source>Watch %1 with me in MAN: join the party with the code %2</source>
+            <translation>Посмотри %1 со мной в MAN: присоединяйся к вечеринке с кодом %2</translation>
         </message>
         <message>
             <source>Watch party</source>
@@ -8880,8 +8904,8 @@
             <translation>Блокировка приложения</translation>
         </message>
         <message>
-            <source>Ask for a PIN when SCANCORE starts and after it has been away for a while.</source>
-            <translation>Запрашивать PIN-код при запуске SCANCORE и после того, как оно какое-то время было свёрнуто.</translation>
+            <source>Ask for a PIN when MAN starts and after it has been away for a while.</source>
+            <translation>Запрашивать PIN-код при запуске MAN и после того, как оно какое-то время было свёрнуто.</translation>
         </message>
         <message>
             <source> Fingerprint or face can unlock it too.</source>
@@ -8916,8 +8940,8 @@
             <translation>Блокировать снова</translation>
         </message>
         <message>
-            <source>After SCANCORE has been in the background this long.</source>
-            <translation>После того как SCANCORE пробыло в фоне столько времени.</translation>
+            <source>After MAN has been in the background this long.</source>
+            <translation>После того как MAN пробыло в фоне столько времени.</translation>
         </message>
         <message>
             <source>Only when it starts</source>
@@ -9150,8 +9174,8 @@
             <translation>Это папка серий: выберите её в «Разделе» в фильтрах этого источника, чтобы увидеть их.</translation>
         </message>
         <message>
-            <source>This folder has no comics SCANCORE can read (CBZ, CBR, CB7, PDF or streamed pages). Books in EPUB are under Novels.</source>
-            <translation>В этой папке нет комиксов, которые SCANCORE может прочитать (CBZ, CBR, CB7, PDF или потоковые страницы). Книги EPUB — в «Новеллах».</translation>
+            <source>This folder has no comics MAN can read (CBZ, CBR, CB7, PDF or streamed pages). Books in EPUB are under Novels.</source>
+            <translation>В этой папке нет комиксов, которые MAN может прочитать (CBZ, CBR, CB7, PDF или потоковые страницы). Книги EPUB — в «Новеллах».</translation>
         </message>
         <message>
             <source>This book is not in EPUB.</source>
@@ -10325,8 +10349,8 @@
             <translation>Закрыть</translation>
         </message>
         <message>
-            <source>SCANCORE · MUSIC</source>
-            <translation>SCANCORE · МУЗЫКА</translation>
+            <source>MAN · MUSIC</source>
+            <translation>MAN · МУЗЫКА</translation>
         </message>
         <message>
             <source>Position</source>
@@ -10531,16 +10555,16 @@
             <translation>Тема</translation>
         </message>
         <message>
-            <source> is on. Restart SCANCORE to make the window see-through.</source>
-            <translation> включена. Перезапустите SCANCORE, чтобы окно стало прозрачным.</translation>
+            <source> is on. Restart MAN to make the window see-through.</source>
+            <translation> включена. Перезапустите MAN, чтобы окно стало прозрачным.</translation>
         </message>
         <message>
             <source> is on</source>
             <translation> включена</translation>
         </message>
         <message>
-            <source>SCANCORE does not open browser checks for its own site or your sync server.</source>
-            <translation>SCANCORE не открывает проверку браузера для своего сайта и вашего сервера синхронизации.</translation>
+            <source>MAN does not open browser checks for its own site or your sync server.</source>
+            <translation>MAN не открывает проверку браузера для своего сайта и вашего сервера синхронизации.</translation>
         </message>
         <message>
             <source>Popular ongoing</source>
@@ -10607,8 +10631,8 @@
             <translation>Пока пусто: здесь появится то, что вы читаете и смотрите.</translation>
         </message>
         <message>
-            <source>Open SCANCORE</source>
-            <translation>Открыть SCANCORE</translation>
+            <source>Open MAN</source>
+            <translation>Открыть MAN</translation>
         </message>
         <message>
             <source>1 new chapter</source>
@@ -11067,8 +11091,8 @@
             <translation>Глав: %1</translation>
         </message>
         <message>
-            <source>Added to your library. SCANCORE checks it for new chapters.</source>
-            <translation>Добавлено в библиотеку. SCANCORE будет проверять новые главы.</translation>
+            <source>Added to your library. MAN checks it for new chapters.</source>
+            <translation>Добавлено в библиотеку. MAN будет проверять новые главы.</translation>
         </message>
         <message>
             <source>View</source>
@@ -11305,8 +11329,8 @@
             <translation>Источники</translation>
         </message>
         <message>
-            <source>The sites SCANCORE reads from</source>
-            <translation>Сайты, с которых читает SCANCORE</translation>
+            <source>The sites MAN reads from</source>
+            <translation>Сайты, с которых читает MAN</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -11517,8 +11541,8 @@
             <translation> аккаунт</translation>
         </message>
         <message>
-            <source>SCANCORE </source>
-            <translation>SCANCORE </translation>
+            <source>MAN </source>
+            <translation>MAN </translation>
         </message>
         <message>
             <source> · Medium Dev</source>
@@ -11789,8 +11813,8 @@
             <translation>Источники</translation>
         </message>
         <message>
-            <source>The sites SCANCORE reads from</source>
-            <translation>Сайты, с которых читает SCANCORE</translation>
+            <source>The sites MAN reads from</source>
+            <translation>Сайты, с которых читает MAN</translation>
         </message>
         <message>
             <source>Sources updated to version </source>
@@ -11837,8 +11861,8 @@
             <translation>Добавить репозиторий</translation>
         </message>
         <message>
-            <source>Paste a repository link, or open one from a repository&apos;s page with SCANCORE.</source>
-            <translation>Вставьте ссылку на репозиторий или откройте её в SCANCORE со страницы репозитория.</translation>
+            <source>Paste a repository link, or open one from a repository&apos;s page with MAN.</source>
+            <translation>Вставьте ссылку на репозиторий или откройте её в MAN со страницы репозитория.</translation>
         </message>
         <message>
             <source>Add</source>
@@ -11849,8 +11873,8 @@
             <translation>Обновлять расширения автоматически</translation>
         </message>
         <message>
-            <source>Installs updates signed by keys you already trust when SCANCORE checks its repositories.</source>
-            <translation>Устанавливает обновления, подписанные уже доверенными ключами, когда SCANCORE проверяет репозитории.</translation>
+            <source>Installs updates signed by keys you already trust when MAN checks its repositories.</source>
+            <translation>Устанавливает обновления, подписанные уже доверенными ключами, когда MAN проверяет репозитории.</translation>
         </message>
         <message>
             <source>On this device</source>
@@ -11877,8 +11901,8 @@
             <translation>Добавить папку</translation>
         </message>
         <message>
-            <source>Nothing is copied: SCANCORE reads the files where they are.</source>
-            <translation>Ничего не копируется: SCANCORE читает файлы там, где они лежат.</translation>
+            <source>Nothing is copied: MAN reads the files where they are.</source>
+            <translation>Ничего не копируется: MAN читает файлы там, где они лежат.</translation>
         </message>
         <message>
             <source>Add folder</source>
@@ -11901,8 +11925,8 @@
             <translation>Список источников</translation>
         </message>
         <message>
-            <source>Site addresses and availability come from the SCANCORE repository, so a moved or broken site can be fixed without a new release.</source>
-            <translation>Адреса сайтов и их доступность берутся из репозитория SCANCORE, поэтому переехавший или сломанный сайт можно исправить без нового выпуска.</translation>
+            <source>Site addresses and availability come from the MAN repository, so a moved or broken site can be fixed without a new release.</source>
+            <translation>Адреса сайтов и их доступность берутся из репозитория MAN, поэтому переехавший или сломанный сайт можно исправить без нового выпуска.</translation>
         </message>
         <message>
             <source>Version </source>
@@ -11957,8 +11981,8 @@
             <translation>Установлена. В ней работают расширения из добавленных вами репозиториев.</translation>
         </message>
         <message>
-            <source>About 100 MB. Needed to run extensions on this computer; SCANCORE downloads it into the app data folder.</source>
-            <translation>Около 100 МБ. Нужна для запуска расширений на этом компьютере; SCANCORE загружает её в папку данных приложения.</translation>
+            <source>About 100 MB. Needed to run extensions on this computer; MAN downloads it into the app data folder.</source>
+            <translation>Около 100 МБ. Нужна для запуска расширений на этом компьютере; MAN загружает её в папку данных приложения.</translation>
         </message>
         <message>
             <source>Install</source>
@@ -12141,8 +12165,8 @@
             <translation>Всё в одной сетке</translation>
         </message>
         <message>
-            <source>Extensions come from repositories you add. SCANCORE has none of its own.</source>
-            <translation>Расширения берутся из добавленных вами репозиториев. Своего репозитория у SCANCORE нет.</translation>
+            <source>Extensions come from repositories you add. MAN has none of its own.</source>
+            <translation>Расширения берутся из добавленных вами репозиториев. Своего репозитория у MAN нет.</translation>
         </message>
         <message>
             <source>Pick them from “More sources” on the Novels page; pasted book links from any of them open directly.</source>
@@ -12294,8 +12318,8 @@
             <translation>Резервная копия</translation>
         </message>
         <message>
-            <source>Restoring replaces what is on this device when SCANCORE next starts.</source>
-            <translation>Восстановление заменит содержимое этого устройства при следующем запуске SCANCORE.</translation>
+            <source>Restoring replaces what is on this device when MAN next starts.</source>
+            <translation>Восстановление заменит содержимое этого устройства при следующем запуске MAN.</translation>
         </message>
         <message>
             <source>Back up everything</source>
@@ -12314,8 +12338,8 @@
             <translation>Восстановить</translation>
         </message>
         <message>
-            <source>SCANCORE backup (*.scancore)</source>
-            <translation>Резервная копия SCANCORE (*.scancore)</translation>
+            <source>MAN backup (*.scancore)</source>
+            <translation>Резервная копия MAN (*.scancore)</translation>
         </message>
         <message>
             <source>Backup saved</source>
@@ -12328,6 +12352,10 @@
         <message>
             <source>Covers and pages you have viewed, kept so they load instantly next time. The oldest are removed first when it is full. Covers of your library and of what you read lately are kept apart and stay.</source>
             <translation>Обложки и страницы, которые вы смотрели, хранятся, чтобы в следующий раз открыться сразу. Когда место заканчивается, первыми удаляются самые старые. Обложки библиотеки и недавно прочитанного хранятся отдельно и остаются.</translation>
+        </message>
+        <message>
+            <source>Your library, history, reading positions and settings in a MAN backup. Downloaded media files are stored separately.</source>
+            <translation>Библиотека, история, позиции чтения и настройки в резервной копии MAN. Загруженные медиафайлы хранятся отдельно.</translation>
         </message>
     </context>
     <context>
@@ -12456,8 +12484,8 @@
             <translation>После «%1» продолжайте с %2</translation>
         </message>
         <message>
-            <source>From SCANCORE's list</source>
-            <translation>Из списка SCANCORE</translation>
+            <source>From MAN's list</source>
+            <translation>Из списка MAN</translation>
         </message>
         <message>
             <source>Suggested by readers</source>
@@ -12741,8 +12769,8 @@
             <translation>Рабочий стол виден сквозь окно.</translation>
         </message>
         <message>
-            <source>Takes effect when SCANCORE restarts.</source>
-            <translation>Вступит в силу после перезапуска SCANCORE.</translation>
+            <source>Takes effect when MAN restarts.</source>
+            <translation>Вступит в силу после перезапуска MAN.</translation>
         </message>
         <message>
             <source>See your desktop through the window. Takes effect after a restart.</source>
@@ -12761,8 +12789,8 @@
             <translation>Фон</translation>
         </message>
         <message>
-            <source>PNG, JPEG, GIF or WebP, up to 40 MB. SCANCORE keeps its own copy. Animated backgrounds pause while a reader or the player is open.</source>
-            <translation>PNG, JPEG, GIF или WebP, до 40 МБ. SCANCORE хранит свою копию. Анимированные фоны встают на паузу, пока открыта читалка или плеер.</translation>
+            <source>PNG, JPEG, GIF or WebP, up to 40 MB. MAN keeps its own copy. Animated backgrounds pause while a reader or the player is open.</source>
+            <translation>PNG, JPEG, GIF или WebP, до 40 МБ. MAN хранит свою копию. Анимированные фоны встают на паузу, пока открыта читалка или плеер.</translation>
         </message>
         <message>
             <source>Background picture</source>
@@ -12825,8 +12853,8 @@
             <translation>Галерея</translation>
         </message>
         <message>
-            <source>the themes folder of the SCANCORE repository.</source>
-            <translation>папку themes в репозитории SCANCORE.</translation>
+            <source>the themes folder of the MAN repository.</source>
+            <translation>папку themes в репозитории MAN.</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -12889,8 +12917,8 @@
             <translation>Все файлы (*)</translation>
         </message>
         <message>
-            <source>SCANCORE theme (*.sct)</source>
-            <translation>Тема SCANCORE (*.sct)</translation>
+            <source>MAN theme (*.sct)</source>
+            <translation>Тема MAN (*.sct)</translation>
         </message>
         <message>
             <source>Saved </source>
@@ -12944,8 +12972,8 @@
             <translation>Войдите на открывшейся странице, затем вставьте показанный токен.</translation>
         </message>
         <message>
-            <source>Waiting for you to allow SCANCORE on the page that opened…</source>
-            <translation>Ждём, пока вы разрешите SCANCORE на открывшейся странице…</translation>
+            <source>Waiting for you to allow MAN on the page that opened…</source>
+            <translation>Ждём, пока вы разрешите MAN на открывшейся странице…</translation>
         </message>
         <message>
             <source>Waiting for you to sign in on the page that opened…</source>
@@ -12988,12 +13016,12 @@
             <translation>Использовать вход</translation>
         </message>
         <message>
-            <source>%1 signed SCANCORE out, so progress is not reaching it. Connect again.</source>
-            <translation>%1 вышел из SCANCORE, и прогресс туда не доходит. Подключите заново.</translation>
+            <source>%1 signed MAN out, so progress is not reaching it. Connect again.</source>
+            <translation>%1 вышел из MAN, и прогресс туда не доходит. Подключите заново.</translation>
         </message>
         <message>
-            <source>Sign in to AniList and allow SCANCORE; this closes by itself.</source>
-            <translation>Войдите в AniList и разрешите доступ SCANCORE; окно закроется само.</translation>
+            <source>Sign in to AniList and allow MAN; this closes by itself.</source>
+            <translation>Войдите в AniList и разрешите доступ MAN; окно закроется само.</translation>
         </message>
         <message>
             <source>Connect again</source>
@@ -13259,8 +13287,8 @@
     <context>
         <name>UpdateBanner</name>
         <message>
-            <source>SCANCORE </source>
-            <translation>SCANCORE </translation>
+            <source>MAN </source>
+            <translation>MAN </translation>
         </message>
         <message>
             <source> is ready</source>
@@ -13291,8 +13319,8 @@
             <translation>Позже</translation>
         </message>
         <message>
-            <source>SCANCORE %1 is installed in another folder</source>
-            <translation>SCANCORE %1 установлен в другой папке</translation>
+            <source>MAN %1 is installed in another folder</source>
+            <translation>MAN %1 установлен в другой папке</translation>
         </message>
         <message>
             <source>This copy is %1. Open the new one; you can uninstall this one after.</source>
@@ -13385,8 +13413,8 @@
             <translation>Встроенные серверы</translation>
         </message>
         <message>
-            <source>The player SCANCORE has without extensions</source>
-            <translation>Плеер SCANCORE без расширений</translation>
+            <source>The player MAN has without extensions</source>
+            <translation>Плеер MAN без расширений</translation>
         </message>
         <message>
             <source>Back</source>
@@ -13436,32 +13464,32 @@
             <translation>Продолжено с </translation>
         </message>
         <message>
-            <source>This copy of SCANCORE cannot play this video</source>
-            <translation>Эта сборка SCANCORE не может воспроизвести это видео</translation>
+            <source>This copy of MAN cannot play this video</source>
+            <translation>Эта сборка MAN не может воспроизвести это видео</translation>
         </message>
         <message>
             <source>Its built-in browser lacks the H.264 video codec. Watch this episode in your browser, or use </source>
             <translation>Во встроенном браузере нет видеокодека H.264. Посмотрите эпизод в своём браузере или используйте </translation>
         </message>
         <message>
-            <source>the SCANCORE Flatpak or your distribution&apos;s package, which include it.</source>
-            <translation>Flatpak SCANCORE или пакет вашего дистрибутива, где он есть.</translation>
+            <source>the MAN Flatpak or your distribution&apos;s package, which include it.</source>
+            <translation>Flatpak MAN или пакет вашего дистрибутива, где он есть.</translation>
         </message>
         <message>
             <source>Open in browser</source>
             <translation>Открыть в браузере</translation>
         </message>
         <message>
-            <source>Get SCANCORE</source>
-            <translation>Скачать SCANCORE</translation>
+            <source>Get MAN</source>
+            <translation>Скачать MAN</translation>
         </message>
         <message>
             <source>Looking for %1 on your anime sources…</source>
             <translation>Ищем %1 в ваших источниках аниме…</translation>
         </message>
         <message>
-            <source>This build of SCANCORE has no embedded browser, which the ReAnime player needs.</source>
-            <translation>В этой сборке SCANCORE нет встроенного браузера, нужного плееру ReAnime.</translation>
+            <source>This build of MAN has no embedded browser, which the ReAnime player needs.</source>
+            <translation>В этой сборке MAN нет встроенного браузера, нужного плееру ReAnime.</translation>
         </message>
         <message>
             <source>Try again</source>
@@ -13596,8 +13624,8 @@
             <translation>Ещё…</translation>
         </message>
         <message>
-            <source>Keep SCANCORE open while it plays there: the video comes through it.</source>
-            <translation>Не закрывайте SCANCORE, пока там идёт видео: оно проходит через него.</translation>
+            <source>Keep MAN open while it plays there: the video comes through it.</source>
+            <translation>Не закрывайте MAN, пока там идёт видео: оно проходит через него.</translation>
         </message>
         <message>
             <source>The party is over.</source>
@@ -13819,8 +13847,8 @@
             <translation>%1 %2</translation>
         </message>
         <message>
-            <source>SCANCORE Wrapped </source>
-            <translation>SCANCORE Wrapped </translation>
+            <source>MAN Wrapped </source>
+            <translation>MAN Wrapped </translation>
         </message>
         <message>
             <source>Close</source>
@@ -13951,8 +13979,8 @@
             <translation>первая серия, в которой вы что-то завершили, — </translation>
         </message>
         <message>
-            <source>My %1 in SCANCORE</source>
-            <translation>Мой %1 в SCANCORE</translation>
+            <source>My %1 in MAN</source>
+            <translation>Мой %1 в MAN</translation>
         </message>
         <message>
             <source>Top series</source>
@@ -14397,8 +14425,8 @@
             <translation>Прочитанные главы и время чтения и просмотра появятся здесь.</translation>
         </message>
         <message>
-            <source> in SCANCORE</source>
-            <translation> в SCANCORE</translation>
+            <source> in MAN</source>
+            <translation> в MAN</translation>
         </message>
         <message>
             <source>You spent </source>
@@ -14504,8 +14532,8 @@
     <context>
         <name>sc::App</name>
         <message>
-            <source>SCANCORE %1 is available</source>
-            <translation>Доступен SCANCORE %1</translation>
+            <source>MAN %1 is available</source>
+            <translation>Доступен MAN %1</translation>
         </message>
         <message>
             <source>See what is new and update.</source>
@@ -14582,8 +14610,8 @@
     <context>
         <name>sc::Lock</name>
         <message>
-            <source>Unlock SCANCORE</source>
-            <translation>Разблокировать SCANCORE</translation>
+            <source>Unlock MAN</source>
+            <translation>Разблокировать MAN</translation>
         </message>
         <message>
             <source>Use PIN</source>
@@ -15658,6 +15686,24 @@
         <message>
             <source>Unpin</source>
             <translation>Открепить</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfilesSettings</name>
+        <message>
+            <source>Each profile has its own library, progress, history, settings, sync account and site sign-ins. Extensions are shared. Switching starts MAN again.</source>
+            <translation>У каждого профиля своя библиотека, прогресс, история, настройки, учётная запись синхронизации и входы на сайты. Расширения общие. При переключении MAN перезапускается.</translation>
+        </message>
+        <message>
+            <source> On this device MAN closes, and opens on the new profile.</source>
+            <translation> На этом устройстве MAN закрывается и открывается с новым профилем.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundCloudHub</name>
+        <message>
+            <source>Enter the eight digits from your browser. This session ends when you close MAN.</source>
+            <translation>Введите восемь цифр из браузера. Этот сеанс завершится при закрытии MAN.</translation>
         </message>
     </context>
 </TS>

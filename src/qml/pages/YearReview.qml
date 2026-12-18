@@ -3,7 +3,7 @@ import QtQuick.Controls.Basic
 import QtQuick.Dialogs
 import Scancore
 
-// A year in SCANCORE: time spent, chapters and episodes, the longest streak,
+// A year in MAN: time spent, chapters and episodes, the longest streak,
 // the busiest month and the series read most, on one card that can be saved
 // as a picture to share.
 Item {
@@ -139,7 +139,7 @@ Item {
                         }
                         Text {
                             anchors.verticalCenter: parent.verticalCenter
-                            text: page.year + qsTr(" in SCANCORE")
+                            text: page.year + qsTr(" in MAN")
                             color: Theme.text
                             font.family: Theme.fontDisplay
                             font.pixelSize: Theme.text2xl

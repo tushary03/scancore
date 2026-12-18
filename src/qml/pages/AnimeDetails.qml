@@ -122,7 +122,7 @@ Item {
     }
 
     // Episodes can be downloaded when they play from an anime source with
-    // SCANCORE's own player: {source, animeUrl?}, or null.
+    // MAN's own player: {source, animeUrl?}, or null.
     // The source picked for an AniList anime changes here and in the player.
     property int providerRevision: 0
     readonly property var downloadSource: {
@@ -339,7 +339,7 @@ Item {
                         Router.toast(qsTr("Removed from your library"))
                     } else {
                         Library.save(page.series)
-                        Router.toast(qsTr("Added to your library. SCANCORE checks it for new episodes."), "success", { label: qsTr("View"), run: () => Router.go("library") })
+                        Router.toast(qsTr("Added to your library. MAN checks it for new episodes."), "success", { label: qsTr("View"), run: () => Router.go("library") })
                     }
                 }
                 IconButton {

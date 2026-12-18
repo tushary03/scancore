@@ -227,7 +227,7 @@ Rectangle {
             Text {
                 visible: root.width >= 400
                 anchors.verticalCenter: parent.verticalCenter
-                text: Theme.retro ? "scancore" : "SCANCORE"
+                text: Theme.retro ? "man" : "MAN"
                 color: Theme.text
                 font.family: Theme.fontDisplay
                 font.pixelSize: 14
@@ -256,7 +256,7 @@ Rectangle {
                 variant: "plain"
                 compact: true
                 text: Theme.retro ? qsTr("skip") : qsTr("Skip")
-                Accessible.description: qsTr("Close the welcome and start using SCANCORE")
+                Accessible.description: qsTr("Close the welcome and start using MAN")
                 onClicked: root.finish()
             }
         }
@@ -936,7 +936,7 @@ Rectangle {
                                     Text {
                                         visible: layoutChoice.modelData.value === "retro"
                                         x: 8; y: -4
-                                        text: "scancore"
+                                        text: "man"
                                         color: Theme.text
                                         font.family: "Selawik"
                                         font.weight: Font.Light
@@ -1431,9 +1431,9 @@ Rectangle {
                     width: cards.cell
                     iconName: "bell"
                     title: qsTr("Get notified")
-                    body: qsTr("New chapters of what you follow, and news from SCANCORE.")
+                    body: qsTr("New chapters of what you follow, and news from MAN.")
                     Repeater {
-                        model: [{ key: "notifyUpdates", title: qsTr("New chapters and episodes") }, { key: "announcements", title: qsTr("News from SCANCORE") }]
+                        model: [{ key: "notifyUpdates", title: qsTr("New chapters and episodes") }, { key: "announcements", title: qsTr("News from MAN") }]
                         Row {
                             required property var modelData
                             width: parent.width

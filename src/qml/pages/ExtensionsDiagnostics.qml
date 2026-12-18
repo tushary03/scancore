@@ -72,7 +72,7 @@ Item {
 
     function reportText() {
         const r = report
-        const lines = ["SCANCORE " + App.version, (r.system || "") + " · Qt " + (r.qt || ""),
+        const lines = ["MAN " + App.version, (r.system || "") + " · Qt " + (r.qt || ""),
                        "Extensions runtime: " + (r.runtimeInstalled ? "installed" : r.runtimeAvailable ? "not installed" : "not available here")
                        + " · host " + (r.host ? r.host.version : "?") + " (app wants " + (r.hostVersion || "?") + ")"]
         if (r.hostError) lines.push("Host error: " + r.hostError)
@@ -143,7 +143,7 @@ Item {
                 SettingRow {
                     iconName: "monitor"
                     title: qsTr("This device")
-                    description: (page.report.system || "") + " · SCANCORE " + App.version
+                    description: (page.report.system || "") + " · MAN " + App.version
                 }
                 SettingRow {
                     visible: !!page.report.database

@@ -244,8 +244,8 @@ QString libProblemText(const ext::Package &p) {
     switch (ext::libSupport(p.kind, p.lib)) {
     case ext::LibSupport::Supported:
         return p.torrent ? QStringLiteral("Needs a torrent client") : QString();
-    case ext::LibSupport::TooNew: return QStringLiteral("Needs a newer SCANCORE");
-    case ext::LibSupport::TooOld: return QStringLiteral("Too old for SCANCORE");
+    case ext::LibSupport::TooNew: return QStringLiteral("Needs a newer MAN");
+    case ext::LibSupport::TooOld: return QStringLiteral("Too old for MAN");
     case ext::LibSupport::Unknown: return QStringLiteral("Unknown extension version");
     }
     return {};

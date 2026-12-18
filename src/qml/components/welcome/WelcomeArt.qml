@@ -19,7 +19,7 @@ Item {
         visible: !art.plain && image.opacity < 1
         color: Theme.alpha(Theme.text, 0.07)
     }
-    // Through SCANCORE's own image loader, as every cover elsewhere: its
+    // Through MAN's own image loader, as every cover elsewhere: its
     // disk cache, a browser's user agent and the site's referer (the
     // catalogue's image host turned Qt's own requests away, which left the
     // welcome's panels plain). One that stalls is asked again, twice.

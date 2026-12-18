@@ -2,7 +2,7 @@ pragma Singleton
 import QtQuick
 import Scancore
 
-// Colour, type and shape tokens. The default palette follows the SCANCORE
+// Colour, type and shape tokens. The default palette follows the MAN
 // website: neutral greys with white (dark) or near-black (light) accents.
 // The custom theme makes a whole palette from one window colour, and can add
 // a background picture and a see-through window.

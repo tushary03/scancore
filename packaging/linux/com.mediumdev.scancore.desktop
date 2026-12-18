@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=SCANCORE
+Name=MAN
 GenericName=Comic, novel and anime reader
 Comment=Read comics and novels and watch anime on your own machine
 Exec=scancore %U

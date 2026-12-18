@@ -80,8 +80,8 @@
             <translation>Trợ giúp và cộng đồng</translation>
         </message>
         <message>
-            <source>The SCANCORE website</source>
-            <translation>Trang web SCANCORE</translation>
+            <source>The MAN website</source>
+            <translation>Trang web MAN</translation>
         </message>
         <message>
             <source>Discord</source>
@@ -112,8 +112,8 @@
             <translation>Giấy phép</translation>
         </message>
         <message>
-            <source>The open-source software inside SCANCORE</source>
-            <translation>Phần mềm mã nguồn mở bên trong SCANCORE</translation>
+            <source>The open-source software inside MAN</source>
+            <translation>Phần mềm mã nguồn mở bên trong MAN</translation>
         </message>
         <message>
             <source>Keyboard shortcuts</source>
@@ -170,6 +170,10 @@
         <message>
             <source>To send to the developer when something goes wrong</source>
             <translation>Để gửi cho nhà phát triển khi có lỗi</translation>
+        </message>
+        <message>
+            <source>M: manga, manhwa, manhua &amp; music · A: anime · N: novels</source>
+            <translation>M: manga, manhwa, manhua và âm nhạc · A: anime · N: tiểu thuyết</translation>
         </message>
     </context>
     <context>
@@ -267,8 +271,8 @@
             <translation>Thư viện và tiến độ đọc vẫn ở trên thiết bị này. Chúng ngừng đồng bộ cho đến khi bạn đăng nhập lại.</translation>
         </message>
         <message>
-            <source>The SCANCORE sync server keeps your account, library, progress and activity on a computer, NAS or server of your own. </source>
-            <translation>Máy chủ đồng bộ SCANCORE lưu tài khoản, thư viện, tiến độ và hoạt động của bạn trên máy tính, NAS hoặc máy chủ của riêng bạn. </translation>
+            <source>The MAN sync server keeps your account, library, progress and activity on a computer, NAS or server of your own. </source>
+            <translation>Máy chủ đồng bộ MAN lưu tài khoản, thư viện, tiến độ và hoạt động của bạn trên máy tính, NAS hoặc máy chủ của riêng bạn. </translation>
         </message>
         <message>
             <source>Start it with one Docker command (see How to set it up), then enter its address and sign in here.</source>
@@ -355,8 +359,8 @@
             <translation>. Những gì có ở đó vẫn giữ nguyên, nên các thiết bị khác vẫn giữ bản sao của mình.</translation>
         </message>
         <message>
-            <source>Keep a SCANCORE folder on any WebDAV server, such as Nextcloud, ownCloud, Synology or Koofr. </source>
-            <translation>Đặt một thư mục SCANCORE trên bất kỳ máy chủ WebDAV nào, như Nextcloud, ownCloud, Synology hoặc Koofr. </translation>
+            <source>Keep a MAN folder on any WebDAV server, such as Nextcloud, ownCloud, Synology or Koofr. </source>
+            <translation>Đặt một thư mục MAN trên bất kỳ máy chủ WebDAV nào, như Nextcloud, ownCloud, Synology hoặc Koofr. </translation>
         </message>
         <message>
             <source>Every device you connect to it syncs with the others, no account needed.</source>
@@ -395,8 +399,8 @@
             <translation>Chọn một thư mục mà Syncthing, Dropbox, OneDrive, iCloud Drive hoặc Nextcloud giữ giống nhau trên các máy tính của bạn. </translation>
         </message>
         <message>
-            <source>SCANCORE keeps a small file for each device in it and reads the others&apos;.</source>
-            <translation>SCANCORE lưu trong đó một tệp nhỏ cho mỗi thiết bị và đọc tệp của các thiết bị khác.</translation>
+            <source>MAN keeps a small file for each device in it and reads the others&apos;.</source>
+            <translation>MAN lưu trong đó một tệp nhỏ cho mỗi thiết bị và đọc tệp của các thiết bị khác.</translation>
         </message>
         <message>
             <source>Choose folder</source>
@@ -598,8 +602,8 @@
             <translation>12 tháng</translation>
         </message>
         <message>
-            <source>Time counts while SCANCORE is in use: in a reader, playing an episode, or browsing. Chapters finished before time was kept come from your reading history.</source>
-            <translation>Thời gian được tính khi bạn dùng SCANCORE: trong trình đọc, khi phát một tập hoặc khi duyệt. Các chương đọc xong trước khi bắt đầu tính giờ lấy từ lịch sử đọc.</translation>
+            <source>Time counts while MAN is in use: in a reader, playing an episode, or browsing. Chapters finished before time was kept come from your reading history.</source>
+            <translation>Thời gian được tính khi bạn dùng MAN: trong trình đọc, khi phát một tập hoặc khi duyệt. Các chương đọc xong trước khi bắt đầu tính giờ lấy từ lịch sử đọc.</translation>
         </message>
         <message>
             <source>Friends</source>
@@ -811,8 +815,8 @@
             <translation>Đang kết nối…</translation>
         </message>
         <message>
-            <source>Sign in and allow SCANCORE; this page closes by itself.</source>
-            <translation>Đăng nhập và cho phép SCANCORE; trang này sẽ tự đóng.</translation>
+            <source>Sign in and allow MAN; this page closes by itself.</source>
+            <translation>Đăng nhập và cho phép MAN; trang này sẽ tự đóng.</translation>
         </message>
     </context>
     <context>
@@ -1197,8 +1201,8 @@
             <translation>Đã xem: đánh dấu chưa xem</translation>
         </message>
         <message>
-            <source>Added to your library. SCANCORE checks it for new episodes.</source>
-            <translation>Đã thêm vào thư viện. SCANCORE sẽ kiểm tra tập mới.</translation>
+            <source>Added to your library. MAN checks it for new episodes.</source>
+            <translation>Đã thêm vào thư viện. MAN sẽ kiểm tra tập mới.</translation>
         </message>
         <message>
             <source>View</source>
@@ -1486,8 +1490,8 @@
             <translation>Phụ đề</translation>
         </message>
         <message>
-            <source>For SCANCORE's player. Subtitles with their own styling keep it, apart from the size.</source>
-            <translation>Cho trình phát của SCANCORE. Phụ đề có kiểu riêng giữ nguyên kiểu đó, trừ cỡ chữ.</translation>
+            <source>For MAN's player. Subtitles with their own styling keep it, apart from the size.</source>
+            <translation>Cho trình phát của MAN. Phụ đề có kiểu riêng giữ nguyên kiểu đó, trừ cỡ chữ.</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1622,8 +1626,8 @@
             <translation>Cử chỉ</translation>
         </message>
         <message>
-            <source>A tap shows or hides the controls. Brightness changes only while SCANCORE is open.</source>
-            <translation>Chạm để hiện hoặc ẩn điều khiển. Độ sáng chỉ thay đổi khi SCANCORE đang mở.</translation>
+            <source>A tap shows or hides the controls. Brightness changes only while MAN is open.</source>
+            <translation>Chạm để hiện hoặc ẩn điều khiển. Độ sáng chỉ thay đổi khi MAN đang mở.</translation>
         </message>
         <message>
             <source>Swipe for brightness, volume and seeking</source>
@@ -3063,8 +3067,8 @@
             <translation>Bật ẩn danh</translation>
         </message>
         <message>
-            <source>Lock SCANCORE</source>
-            <translation>Khóa SCANCORE</translation>
+            <source>Lock MAN</source>
+            <translation>Khóa MAN</translation>
         </message>
         <message>
             <source>Sync with scancore.onl</source>
@@ -3156,8 +3160,8 @@
             <translation>Đọc xong một chương hoặc xem xong một tập sẽ cập nhật tiến độ trên mọi dịch vụ theo dõi bạn kết nối. Anime được khớp theo mục AniList, truyện tranh và tiểu thuyết theo mục danh mục hoặc tên; bạn có thể liên kết thủ công từ trang của nó.</translation>
         </message>
         <message>
-            <source>This copy of SCANCORE was built without AniList, MyAnimeList and Comick ids, so tracking is off. Official downloads have them.</source>
-            <translation>Bản SCANCORE này được dựng mà không có ID AniList, MyAnimeList và Comick, nên tính năng theo dõi bị tắt. Bản tải chính thức có đủ.</translation>
+            <source>This copy of MAN was built without AniList, MyAnimeList and Comick ids, so tracking is off. Official downloads have them.</source>
+            <translation>Bản MAN này được dựng mà không có ID AniList, MyAnimeList và Comick, nên tính năng theo dõi bị tắt. Bản tải chính thức có đủ.</translation>
         </message>
         <message>
             <source>Comics catalogue</source>
@@ -3196,8 +3200,8 @@
             <translation>Comick</translation>
         </message>
         <message>
-            <source>Keep your Comick library up to date, and bring it into SCANCORE.</source>
-            <translation>Giữ thư viện Comick luôn cập nhật và đưa nó vào SCANCORE.</translation>
+            <source>Keep your Comick library up to date, and bring it into MAN.</source>
+            <translation>Giữ thư viện Comick luôn cập nhật và đưa nó vào MAN.</translation>
         </message>
         <message>
             <source>Discord</source>
@@ -3514,8 +3518,8 @@
             <translation>Đã sao chép. Dán vào tin nhắn gửi nhà phát triển trên Discord hoặc GitHub.</translation>
         </message>
         <message>
-            <source>SCANCORE closed unexpectedly</source>
-            <translation>SCANCORE đã đóng bất ngờ</translation>
+            <source>MAN closed unexpectedly</source>
+            <translation>MAN đã đóng bất ngờ</translation>
         </message>
         <message>
             <source>Crash report</source>
@@ -3530,8 +3534,8 @@
             <translation>Gửi báo cáo này cho nhà phát triển giúp sửa lỗi. Nó gồm phiên bản ứng dụng, hệ thống của bạn, chỗ bị dừng và nhật ký gần đây: không có thư viện, lịch sử hay thông tin tài khoản.</translation>
         </message>
         <message>
-            <source>Reports from times SCANCORE closed unexpectedly. Diagnostics hold the app's recent log, for problems that are not crashes.</source>
-            <translation>Báo cáo những lần SCANCORE bị đóng bất ngờ. Chẩn đoán chứa nhật ký gần đây của ứng dụng, cho các vấn đề không phải sự cố.</translation>
+            <source>Reports from times MAN closed unexpectedly. Diagnostics hold the app's recent log, for problems that are not crashes.</source>
+            <translation>Báo cáo những lần MAN bị đóng bất ngờ. Chẩn đoán chứa nhật ký gần đây của ứng dụng, cho các vấn đề không phải sự cố.</translation>
         </message>
         <message>
             <source>No crash reports. Good news.</source>
@@ -3550,8 +3554,8 @@
             <translation>Sao chép</translation>
         </message>
         <message>
-            <source>SCANCORE crash report</source>
-            <translation>Báo cáo sự cố SCANCORE</translation>
+            <source>MAN crash report</source>
+            <translation>Báo cáo sự cố MAN</translation>
         </message>
         <message>
             <source>Report on GitHub</source>
@@ -3566,8 +3570,8 @@
             <translation>Sao chép chẩn đoán</translation>
         </message>
         <message>
-            <source>SCANCORE diagnostics</source>
-            <translation>Chẩn đoán SCANCORE</translation>
+            <source>MAN diagnostics</source>
+            <translation>Chẩn đoán MAN</translation>
         </message>
     </context>
     <context>
@@ -3830,8 +3834,8 @@
             <translation>Mở thư mục</translation>
         </message>
         <message>
-            <source>Battery optimisation pauses downloads when you leave SCANCORE.</source>
-            <translation>Tối ưu pin sẽ tạm dừng tải xuống khi bạn rời SCANCORE.</translation>
+            <source>Battery optimisation pauses downloads when you leave MAN.</source>
+            <translation>Tối ưu pin sẽ tạm dừng tải xuống khi bạn rời MAN.</translation>
         </message>
         <message>
             <source>Allow</source>
@@ -4103,8 +4107,8 @@
             <translation>Gỡ </translation>
         </message>
         <message>
-            <source>Its sources disappear from SCANCORE. Series in your library stay, and come back when you install it again.</source>
-            <translation>Các nguồn của nó biến mất khỏi SCANCORE. Bộ truyện trong thư viện vẫn còn và sẽ quay lại khi bạn cài lại.</translation>
+            <source>Its sources disappear from MAN. Series in your library stay, and come back when you install it again.</source>
+            <translation>Các nguồn của nó biến mất khỏi MAN. Bộ truyện trong thư viện vẫn còn và sẽ quay lại khi bạn cài lại.</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -4119,8 +4123,8 @@
             <translation>”?</translation>
         </message>
         <message>
-            <source>Installed extensions stay installed, but they no longer get updates from it, and SCANCORE asks before trusting them again.</source>
-            <translation>Các tiện ích đã cài vẫn được giữ, nhưng không còn nhận cập nhật từ đây, và SCANCORE sẽ hỏi trước khi tin cậy chúng lại.</translation>
+            <source>Installed extensions stay installed, but they no longer get updates from it, and MAN asks before trusting them again.</source>
+            <translation>Các tiện ích đã cài vẫn được giữ, nhưng không còn nhận cập nhật từ đây, và MAN sẽ hỏi trước khi tin cậy chúng lại.</translation>
         </message>
         <message>
             <source>Trust </source>
@@ -4223,8 +4227,8 @@
             <translation>Chưa có kho nào</translation>
         </message>
         <message>
-            <source>Extensions come from repositories that other people run. Have a repository link? Paste it here, or open it from the repository&apos;s page with SCANCORE.</source>
-            <translation>Tiện ích đến từ các kho do người khác vận hành. Có liên kết kho? Dán vào đây, hoặc mở nó bằng SCANCORE từ trang của kho.</translation>
+            <source>Extensions come from repositories that other people run. Have a repository link? Paste it here, or open it from the repository&apos;s page with MAN.</source>
+            <translation>Tiện ích đến từ các kho do người khác vận hành. Có liên kết kho? Dán vào đây, hoặc mở nó bằng MAN từ trang của kho.</translation>
         </message>
         <message>
             <source>Repository link</source>
@@ -4409,6 +4413,10 @@
         <message>
             <source>Sources</source>
             <translation>Nguồn</translation>
+        </message>
+        <message>
+            <source>My MAN extensions</source>
+            <translation>Tiện ích mở rộng MAN của tôi</translation>
         </message>
     </context>
     <context>
@@ -4604,8 +4612,8 @@
             <translation>Chia sẻ một danh sách từ thư viện</translation>
         </message>
         <message>
-            <source>Anyone with the link sees it, and can add it all to their library in SCANCORE.</source>
-            <translation>Ai có liên kết đều xem được và có thể thêm tất cả vào thư viện của họ trong SCANCORE.</translation>
+            <source>Anyone with the link sees it, and can add it all to their library in MAN.</source>
+            <translation>Ai có liên kết đều xem được và có thể thêm tất cả vào thư viện của họ trong MAN.</translation>
         </message>
         <message>
             <source>Share</source>
@@ -4967,6 +4975,10 @@
             <source>Chapter %1</source>
             <translation>Chương %1</translation>
         </message>
+        <message>
+            <source>Open MAN</source>
+            <translation>Mở MAN</translation>
+        </message>
     </context>
     <context>
         <name>InterfaceSettings</name>
@@ -4983,8 +4995,8 @@
             <translation>Ngôn ngữ</translation>
         </message>
         <message>
-            <source>Help translate SCANCORE: the translations are the .ts files in the i18n folder of the repository.</source>
-            <translation>Giúp dịch SCANCORE: bản dịch là các tệp .ts trong thư mục i18n của kho.</translation>
+            <source>Help translate MAN: the translations are the .ts files in the i18n folder of the repository.</source>
+            <translation>Giúp dịch MAN: bản dịch là các tệp .ts trong thư mục i18n của kho.</translation>
         </message>
         <message>
             <source>Titles and chapter names stay as the sites write them.</source>
@@ -5203,8 +5215,8 @@
             <translation>Khởi động</translation>
         </message>
         <message>
-            <source>Open SCANCORE on</source>
-            <translation>Mở SCANCORE ở</translation>
+            <source>Open MAN on</source>
+            <translation>Mở MAN ở</translation>
         </message>
         <message>
             <source>The page you see when the app starts.</source>
@@ -6093,8 +6105,8 @@
             <translation>Không có gì trong %1</translation>
         </message>
         <message>
-            <source>Open any comic, novel or anime and choose “Add to library” to keep it here. SCANCORE checks saved series for new chapters in the background.</source>
-            <translation>Mở bất kỳ truyện tranh, tiểu thuyết hay anime nào và chọn “Thêm vào thư viện” để giữ nó ở đây. SCANCORE kiểm tra chương mới của các bộ đã lưu trong nền.</translation>
+            <source>Open any comic, novel or anime and choose “Add to library” to keep it here. MAN checks saved series for new chapters in the background.</source>
+            <translation>Mở bất kỳ truyện tranh, tiểu thuyết hay anime nào và chọn “Thêm vào thư viện” để giữ nó ở đây. MAN kiểm tra chương mới của các bộ đã lưu trong nền.</translation>
         </message>
         <message>
             <source>Tap the heart on a saved series to keep it here.</source>
@@ -6229,6 +6241,10 @@
             <source>In Music, an anime's page or Now Playing, choose “Save to library” on a song to keep it here.</source>
             <translation>Trong Nhạc, trang anime hoặc Đang phát, chọn “Lưu vào thư viện” ở một bài hát để giữ nó ở đây.</translation>
         </message>
+        <message>
+            <source>Open any comic, novel or show and choose “Add to library” to keep it here. MAN checks saved series for new chapters in the background.</source>
+            <translation>Mở bất kỳ truyện tranh, tiểu thuyết hoặc chương trình nào và chọn “Thêm vào thư viện” để lưu tại đây. MAN kiểm tra các loạt truyện đã lưu để tìm chương mới trong nền.</translation>
+        </message>
     </context>
     <context>
         <name>LibrarySettings</name>
@@ -6249,8 +6265,8 @@
             <translation>Kiểm tra chương mới</translation>
         </message>
         <message>
-            <source>Saved comics and novels are checked in the background while SCANCORE is open.</source>
-            <translation>Truyện tranh và tiểu thuyết đã lưu được kiểm tra trong nền khi SCANCORE đang mở.</translation>
+            <source>Saved comics and novels are checked in the background while MAN is open.</source>
+            <translation>Truyện tranh và tiểu thuyết đã lưu được kiểm tra trong nền khi MAN đang mở.</translation>
         </message>
         <message>
             <source>Never</source>
@@ -6281,12 +6297,12 @@
             <translation>Chúng luôn được liệt kê trong Thông báo; tùy chọn này còn hiện chúng trong thông báo của hệ thống.</translation>
         </message>
         <message>
-            <source>Announcements from SCANCORE</source>
-            <translation>Thông báo từ SCANCORE</translation>
+            <source>Announcements from MAN</source>
+            <translation>Thông báo từ MAN</translation>
         </message>
         <message>
-            <source>News about SCANCORE from scancore.onl, in Notifications as soon as they are posted.</source>
-            <translation>Tin tức về SCANCORE từ scancore.onl, hiện trong Thông báo ngay khi được đăng.</translation>
+            <source>News about MAN from scancore.onl, in Notifications as soon as they are posted.</source>
+            <translation>Tin tức về MAN từ scancore.onl, hiện trong Thông báo ngay khi được đăng.</translation>
         </message>
         <message>
             <source>Which series are checked</source>
@@ -6369,12 +6385,12 @@
             <translation>Cho phép kiểm tra cập nhật và tải xuống tiếp tục trong nền.</translation>
         </message>
         <message>
-            <source>Battery optimisation stops SCANCORE in the background</source>
-            <translation>Tối ưu pin đang dừng SCANCORE trong nền</translation>
+            <source>Battery optimisation stops MAN in the background</source>
+            <translation>Tối ưu pin đang dừng MAN trong nền</translation>
         </message>
         <message>
-            <source>SCANCORE can run in the background</source>
-            <translation>SCANCORE có thể chạy trong nền</translation>
+            <source>MAN can run in the background</source>
+            <translation>MAN có thể chạy trong nền</translation>
         </message>
         <message>
             <source>Android closes it soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops.</source>
@@ -6493,20 +6509,20 @@
             <translation>Kiểm tra chương và tập mới</translation>
         </message>
         <message>
-            <source>Saved comics, novels and anime are checked in the background while SCANCORE is open.</source>
-            <translation>Truyện tranh, tiểu thuyết và anime đã lưu được kiểm tra ngầm khi SCANCORE đang mở.</translation>
+            <source>Saved comics, novels and anime are checked in the background while MAN is open.</source>
+            <translation>Truyện tranh, tiểu thuyết và anime đã lưu được kiểm tra ngầm khi MAN đang mở.</translation>
         </message>
         <message>
             <source>Notify me about new chapters and episodes</source>
             <translation>Báo cho tôi chương và tập mới</translation>
         </message>
         <message>
-            <source>Android is not showing SCANCORE's notifications</source>
-            <translation>Android không hiển thị thông báo của SCANCORE</translation>
+            <source>Android is not showing MAN's notifications</source>
+            <translation>Android không hiển thị thông báo của MAN</translation>
         </message>
         <message>
-            <source>Allow them, or switch them back on in Android's settings for SCANCORE.</source>
-            <translation>Hãy cho phép, hoặc bật lại trong cài đặt Android cho SCANCORE.</translation>
+            <source>Allow them, or switch them back on in Android's settings for MAN.</source>
+            <translation>Hãy cho phép, hoặc bật lại trong cài đặt Android cho MAN.</translation>
         </message>
         <message>
             <source>Skip series not due a chapter yet</source>
@@ -6519,6 +6535,10 @@
         <message>
             <source>Rename, reorder or hide any list, and add your own. A hidden list's series stay on it and under All. Reading, Plan to read, On hold, Completed and Dropped keep their meaning for trackers and backups whatever they are called.</source>
             <translation>Đổi tên, sắp xếp lại hoặc ẩn bất kỳ danh sách nào, và thêm danh sách riêng. Truyện của danh sách ẩn vẫn ở đó và trong Tất cả. Đọc, Dự định đọc, Tạm hoãn, Hoàn thành và Bỏ dở giữ nguyên ý nghĩa với trình theo dõi và bản sao lưu dù đặt tên gì.</translation>
+        </message>
+        <message>
+            <source>Saved comics, novels and shows are checked in the background while MAN is open.</source>
+            <translation>Truyện tranh, tiểu thuyết và chương trình đã lưu được kiểm tra trong nền khi MAN đang mở.</translation>
         </message>
     </context>
     <context>
@@ -6536,15 +6556,15 @@
             <translation>Đóng</translation>
         </message>
         <message>
-            <source>SCANCORE is built with this open-source software. Choose one to read its licence.</source>
-            <translation>SCANCORE được xây dựng từ phần mềm mã nguồn mở này. Chọn một mục để đọc giấy phép.</translation>
+            <source>MAN is built with this open-source software. Choose one to read its licence.</source>
+            <translation>MAN được xây dựng từ phần mềm mã nguồn mở này. Chọn một mục để đọc giấy phép.</translation>
         </message>
     </context>
     <context>
         <name>LockScreen</name>
         <message>
-            <source>SCANCORE is locked</source>
-            <translation>SCANCORE đã khóa</translation>
+            <source>MAN is locked</source>
+            <translation>MAN đã khóa</translation>
         </message>
         <message>
             <source>Too many tries. Try again in %1 s.</source>
@@ -6625,20 +6645,20 @@
             <translation>Dùng giao diện này?</translation>
         </message>
         <message>
-            <source> replaces your custom theme and switches SCANCORE to it.</source>
-            <translation> thay thế giao diện tùy chỉnh của bạn và chuyển SCANCORE sang nó.</translation>
+            <source> replaces your custom theme and switches MAN to it.</source>
+            <translation> thay thế giao diện tùy chỉnh của bạn và chuyển MAN sang nó.</translation>
         </message>
         <message>
             <source>Use theme</source>
             <translation>Dùng giao diện</translation>
         </message>
         <message>
-            <source>Let SCANCORE run in the background?</source>
-            <translation>Cho SCANCORE chạy trong nền?</translation>
+            <source>Let MAN run in the background?</source>
+            <translation>Cho MAN chạy trong nền?</translation>
         </message>
         <message>
-            <source>Android&apos;s battery optimisation closes SCANCORE soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops. Android will ask you to allow it; you can change it later in Settings → Library.</source>
-            <translation>Tối ưu pin của Android đóng SCANCORE ngay sau khi bạn rời đi, nên chương mới không được kiểm tra, tải xuống tạm dừng và đọc to bị dừng. Android sẽ hỏi bạn có cho phép không; bạn có thể đổi sau trong Cài đặt → Thư viện.</translation>
+            <source>Android&apos;s battery optimisation closes MAN soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops. Android will ask you to allow it; you can change it later in Settings → Library.</source>
+            <translation>Tối ưu pin của Android đóng MAN ngay sau khi bạn rời đi, nên chương mới không được kiểm tra, tải xuống tạm dừng và đọc to bị dừng. Android sẽ hỏi bạn có cho phép không; bạn có thể đổi sau trong Cài đặt → Thư viện.</translation>
         </message>
         <message>
             <source>Allow</source>
@@ -7068,8 +7088,8 @@
             <translation>Tìm một bài hát</translation>
         </message>
         <message>
-            <source>Add a repository of music extensions in Extensions, then install one. SCANCORE doesn't come with any.</source>
-            <translation>Thêm kho tiện ích âm nhạc trong Tiện ích, rồi cài một tiện ích. SCANCORE không đi kèm tiện ích nào.</translation>
+            <source>Add a repository of music extensions in Extensions, then install one. MAN doesn't come with any.</source>
+            <translation>Thêm kho tiện ích âm nhạc trong Tiện ích, rồi cài một tiện ích. MAN không đi kèm tiện ích nào.</translation>
         </message>
         <message>
             <source>These extensions have no list of their own; search them above.</source>
@@ -7083,8 +7103,8 @@
     <context>
         <name>NativePlayer</name>
         <message>
-            <source>This copy of SCANCORE has no video player for anime from extensions.</source>
-            <translation>Bản SCANCORE này không có trình phát video cho anime từ tiện ích.</translation>
+            <source>This copy of MAN has no video player for anime from extensions.</source>
+            <translation>Bản MAN này không có trình phát video cho anime từ tiện ích.</translation>
         </message>
         <message>
             <source>Play</source>
@@ -7205,6 +7225,10 @@
         <message>
             <source>Sharpen (Anime4K)</source>
             <translation>Làm nét (Anime4K)</translation>
+        </message>
+        <message>
+            <source>This copy of MAN has no video player for shows from extensions.</source>
+            <translation>Bản MAN này không có trình phát video cho các chương trình từ tiện ích mở rộng.</translation>
         </message>
     </context>
     <context>
@@ -8071,8 +8095,8 @@
             <translation>Nhấn Ctrl+K để tìm mọi thứ hoặc nhảy tới bất cứ đâu.</translation>
         </message>
         <message>
-            <source>Add series to your library and SCANCORE checks them for new chapters.</source>
-            <translation>Thêm bộ truyện vào thư viện và SCANCORE sẽ kiểm tra chương mới.</translation>
+            <source>Add series to your library and MAN checks them for new chapters.</source>
+            <translation>Thêm bộ truyện vào thư viện và MAN sẽ kiểm tra chương mới.</translation>
         </message>
         <message>
             <source>Download chapters to read without a connection.</source>
@@ -8087,8 +8111,8 @@
             <translation>Bắt đầu khám phá</translation>
         </message>
         <message>
-            <source>This is optional. SCANCORE comes with its own built-in sources for comics, novels and anime, so you can skip this step and add a repository later if you want more.</source>
-            <translation>Bước này không bắt buộc. SCANCORE có sẵn nguồn tích hợp cho truyện tranh, tiểu thuyết và anime, nên bạn có thể bỏ qua và thêm kho sau nếu muốn nhiều hơn.</translation>
+            <source>This is optional. MAN comes with its own built-in sources for comics, novels and anime, so you can skip this step and add a repository later if you want more.</source>
+            <translation>Bước này không bắt buộc. MAN có sẵn nguồn tích hợp cho truyện tranh, tiểu thuyết và anime, nên bạn có thể bỏ qua và thêm kho sau nếu muốn nhiều hơn.</translation>
         </message>
         <message>
             <source>Reading comics</source>
@@ -8123,8 +8147,8 @@
             <translation>Khi các bộ trong thư viện có chương hoặc tập mới.</translation>
         </message>
         <message>
-            <source>News from SCANCORE</source>
-            <translation>Tin từ SCANCORE</translation>
+            <source>News from MAN</source>
+            <translation>Tin từ MAN</translation>
         </message>
         <message>
             <source>Announcements from scancore.onl.</source>
@@ -8195,8 +8219,8 @@
             <translation>Bỏ qua</translation>
         </message>
         <message>
-            <source>Close the welcome and start using SCANCORE</source>
-            <translation>Đóng màn hình chào và bắt đầu dùng SCANCORE</translation>
+            <source>Close the welcome and start using MAN</source>
+            <translation>Đóng màn hình chào và bắt đầu dùng MAN</translation>
         </message>
         <message>
             <source>not now</source>
@@ -8319,8 +8343,8 @@
             <translation>Các tiện ích và kho mà bộ truyện của bạn đến từ đó được đề xuất cùng bản sao lưu, để chúng mở trên cùng nguồn.</translation>
         </message>
         <message>
-            <source>SCANCORE comes with its own sources for comics, novels and anime. If you have a link to an extension repository, it can go here; the Extensions page takes one any time.</source>
-            <translation>SCANCORE có sẵn nguồn riêng cho truyện tranh, tiểu thuyết và anime. Nếu bạn có liên kết kho tiện ích, có thể dán ở đây; trang Tiện ích cũng nhận bất cứ lúc nào.</translation>
+            <source>MAN comes with its own sources for comics, novels and anime. If you have a link to an extension repository, it can go here; the Extensions page takes one any time.</source>
+            <translation>MAN có sẵn nguồn riêng cho truyện tranh, tiểu thuyết và anime. Nếu bạn có liên kết kho tiện ích, có thể dán ở đây; trang Tiện ích cũng nhận bất cứ lúc nào.</translation>
         </message>
         <message>
             <source>Glass</source>
@@ -8371,8 +8395,8 @@
             <translation>Đăng nhập hoặc tạo tài khoản</translation>
         </message>
         <message>
-            <source>New chapters of what you follow, and news from SCANCORE.</source>
-            <translation>Chương mới của những bộ bạn theo dõi, và tin tức từ SCANCORE.</translation>
+            <source>New chapters of what you follow, and news from MAN.</source>
+            <translation>Chương mới của những bộ bạn theo dõi, và tin tức từ MAN.</translation>
         </message>
         <message>
             <source>New chapters and episodes</source>
@@ -8783,8 +8807,8 @@
             <translation>Chia sẻ</translation>
         </message>
         <message>
-            <source>Watch %1 with me in SCANCORE: join the party with the code %2</source>
-            <translation>Xem %1 cùng mình trên SCANCORE: vào nhóm bằng mã %2</translation>
+            <source>Watch %1 with me in MAN: join the party with the code %2</source>
+            <translation>Xem %1 cùng mình trên MAN: vào nhóm bằng mã %2</translation>
         </message>
         <message>
             <source>Watch party</source>
@@ -8880,8 +8904,8 @@
             <translation>Khóa ứng dụng</translation>
         </message>
         <message>
-            <source>Ask for a PIN when SCANCORE starts and after it has been away for a while.</source>
-            <translation>Hỏi mã PIN khi mở SCANCORE và sau khi rời đi một lúc.</translation>
+            <source>Ask for a PIN when MAN starts and after it has been away for a while.</source>
+            <translation>Hỏi mã PIN khi mở MAN và sau khi rời đi một lúc.</translation>
         </message>
         <message>
             <source> Fingerprint or face can unlock it too.</source>
@@ -8916,8 +8940,8 @@
             <translation>Khóa lại</translation>
         </message>
         <message>
-            <source>After SCANCORE has been in the background this long.</source>
-            <translation>Sau khi SCANCORE ở chạy nền lâu chừng này.</translation>
+            <source>After MAN has been in the background this long.</source>
+            <translation>Sau khi MAN ở chạy nền lâu chừng này.</translation>
         </message>
         <message>
             <source>Only when it starts</source>
@@ -9150,8 +9174,8 @@
             <translation>Đây là thư mục các bộ: chọn nó trong Mục ở bộ lọc của nguồn này để xem chúng.</translation>
         </message>
         <message>
-            <source>This folder has no comics SCANCORE can read (CBZ, CBR, CB7, PDF or streamed pages). Books in EPUB are under Novels.</source>
-            <translation>Thư mục này không có truyện tranh SCANCORE đọc được (CBZ, CBR, CB7, PDF hoặc trang phát trực tuyến). Sách EPUB nằm trong Tiểu thuyết.</translation>
+            <source>This folder has no comics MAN can read (CBZ, CBR, CB7, PDF or streamed pages). Books in EPUB are under Novels.</source>
+            <translation>Thư mục này không có truyện tranh MAN đọc được (CBZ, CBR, CB7, PDF hoặc trang phát trực tuyến). Sách EPUB nằm trong Tiểu thuyết.</translation>
         </message>
         <message>
             <source>This book is not in EPUB.</source>
@@ -10325,8 +10349,8 @@
             <translation>Đóng</translation>
         </message>
         <message>
-            <source>SCANCORE · MUSIC</source>
-            <translation>SCANCORE · NHẠC</translation>
+            <source>MAN · MUSIC</source>
+            <translation>MAN · NHẠC</translation>
         </message>
         <message>
             <source>Position</source>
@@ -10531,16 +10555,16 @@
             <translation>Giao diện</translation>
         </message>
         <message>
-            <source> is on. Restart SCANCORE to make the window see-through.</source>
-            <translation> đang bật. Khởi động lại SCANCORE để cửa sổ trở nên trong suốt.</translation>
+            <source> is on. Restart MAN to make the window see-through.</source>
+            <translation> đang bật. Khởi động lại MAN để cửa sổ trở nên trong suốt.</translation>
         </message>
         <message>
             <source> is on</source>
             <translation> đang bật</translation>
         </message>
         <message>
-            <source>SCANCORE does not open browser checks for its own site or your sync server.</source>
-            <translation>SCANCORE không mở bước kiểm tra trình duyệt cho trang của chính nó hoặc máy chủ đồng bộ của bạn.</translation>
+            <source>MAN does not open browser checks for its own site or your sync server.</source>
+            <translation>MAN không mở bước kiểm tra trình duyệt cho trang của chính nó hoặc máy chủ đồng bộ của bạn.</translation>
         </message>
         <message>
             <source>Popular ongoing</source>
@@ -10607,8 +10631,8 @@
             <translation>Chưa có gì: những gì bạn đọc và xem sẽ hiện ở đây.</translation>
         </message>
         <message>
-            <source>Open SCANCORE</source>
-            <translation>Mở SCANCORE</translation>
+            <source>Open MAN</source>
+            <translation>Mở MAN</translation>
         </message>
         <message>
             <source>1 new chapter</source>
@@ -11067,8 +11091,8 @@
             <translation>%1 chương</translation>
         </message>
         <message>
-            <source>Added to your library. SCANCORE checks it for new chapters.</source>
-            <translation>Đã thêm vào thư viện. SCANCORE sẽ kiểm tra chương mới.</translation>
+            <source>Added to your library. MAN checks it for new chapters.</source>
+            <translation>Đã thêm vào thư viện. MAN sẽ kiểm tra chương mới.</translation>
         </message>
         <message>
             <source>View</source>
@@ -11305,8 +11329,8 @@
             <translation>Nguồn</translation>
         </message>
         <message>
-            <source>The sites SCANCORE reads from</source>
-            <translation>Các trang web SCANCORE đọc từ đó</translation>
+            <source>The sites MAN reads from</source>
+            <translation>Các trang web MAN đọc từ đó</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -11517,8 +11541,8 @@
             <translation> tài khoản</translation>
         </message>
         <message>
-            <source>SCANCORE </source>
-            <translation>SCANCORE </translation>
+            <source>MAN </source>
+            <translation>MAN </translation>
         </message>
         <message>
             <source> · Medium Dev</source>
@@ -11789,8 +11813,8 @@
             <translation>Nguồn</translation>
         </message>
         <message>
-            <source>The sites SCANCORE reads from</source>
-            <translation>Các trang web SCANCORE đọc từ đó</translation>
+            <source>The sites MAN reads from</source>
+            <translation>Các trang web MAN đọc từ đó</translation>
         </message>
         <message>
             <source>Sources updated to version </source>
@@ -11837,8 +11861,8 @@
             <translation>Thêm kho</translation>
         </message>
         <message>
-            <source>Paste a repository link, or open one from a repository&apos;s page with SCANCORE.</source>
-            <translation>Dán liên kết kho, hoặc mở nó bằng SCANCORE từ trang của kho.</translation>
+            <source>Paste a repository link, or open one from a repository&apos;s page with MAN.</source>
+            <translation>Dán liên kết kho, hoặc mở nó bằng MAN từ trang của kho.</translation>
         </message>
         <message>
             <source>Add</source>
@@ -11849,8 +11873,8 @@
             <translation>Tự động cập nhật tiện ích</translation>
         </message>
         <message>
-            <source>Installs updates signed by keys you already trust when SCANCORE checks its repositories.</source>
-            <translation>Cài các bản cập nhật được ký bằng khóa bạn đã tin cậy khi SCANCORE kiểm tra các kho.</translation>
+            <source>Installs updates signed by keys you already trust when MAN checks its repositories.</source>
+            <translation>Cài các bản cập nhật được ký bằng khóa bạn đã tin cậy khi MAN kiểm tra các kho.</translation>
         </message>
         <message>
             <source>On this device</source>
@@ -11877,8 +11901,8 @@
             <translation>Thêm một thư mục</translation>
         </message>
         <message>
-            <source>Nothing is copied: SCANCORE reads the files where they are.</source>
-            <translation>Không sao chép gì: SCANCORE đọc tệp ngay tại chỗ.</translation>
+            <source>Nothing is copied: MAN reads the files where they are.</source>
+            <translation>Không sao chép gì: MAN đọc tệp ngay tại chỗ.</translation>
         </message>
         <message>
             <source>Add folder</source>
@@ -11901,8 +11925,8 @@
             <translation>Danh sách nguồn</translation>
         </message>
         <message>
-            <source>Site addresses and availability come from the SCANCORE repository, so a moved or broken site can be fixed without a new release.</source>
-            <translation>Địa chỉ và tình trạng của các trang web lấy từ kho SCANCORE, nên trang web chuyển địa chỉ hoặc bị hỏng có thể được sửa mà không cần bản phát hành mới.</translation>
+            <source>Site addresses and availability come from the MAN repository, so a moved or broken site can be fixed without a new release.</source>
+            <translation>Địa chỉ và tình trạng của các trang web lấy từ kho MAN, nên trang web chuyển địa chỉ hoặc bị hỏng có thể được sửa mà không cần bản phát hành mới.</translation>
         </message>
         <message>
             <source>Version </source>
@@ -11957,8 +11981,8 @@
             <translation>Đã cài. Các tiện ích từ những kho bạn thêm chạy trong đó.</translation>
         </message>
         <message>
-            <source>About 100 MB. Needed to run extensions on this computer; SCANCORE downloads it into the app data folder.</source>
-            <translation>Khoảng 100 MB. Cần để chạy tiện ích trên máy tính này; SCANCORE tải nó vào thư mục dữ liệu ứng dụng.</translation>
+            <source>About 100 MB. Needed to run extensions on this computer; MAN downloads it into the app data folder.</source>
+            <translation>Khoảng 100 MB. Cần để chạy tiện ích trên máy tính này; MAN tải nó vào thư mục dữ liệu ứng dụng.</translation>
         </message>
         <message>
             <source>Install</source>
@@ -12141,8 +12165,8 @@
             <translation>Tất cả trong một lưới</translation>
         </message>
         <message>
-            <source>Extensions come from repositories you add. SCANCORE has none of its own.</source>
-            <translation>Tiện ích mở rộng đến từ các kho bạn thêm. SCANCORE không có kho riêng.</translation>
+            <source>Extensions come from repositories you add. MAN has none of its own.</source>
+            <translation>Tiện ích mở rộng đến từ các kho bạn thêm. MAN không có kho riêng.</translation>
         </message>
         <message>
             <source>Pick them from “More sources” on the Novels page; pasted book links from any of them open directly.</source>
@@ -12294,8 +12318,8 @@
             <translation>Sao lưu</translation>
         </message>
         <message>
-            <source>Restoring replaces what is on this device when SCANCORE next starts.</source>
-            <translation>Khôi phục sẽ thay thế những gì có trên thiết bị này khi SCANCORE khởi động lần tới.</translation>
+            <source>Restoring replaces what is on this device when MAN next starts.</source>
+            <translation>Khôi phục sẽ thay thế những gì có trên thiết bị này khi MAN khởi động lần tới.</translation>
         </message>
         <message>
             <source>Back up everything</source>
@@ -12314,8 +12338,8 @@
             <translation>Khôi phục</translation>
         </message>
         <message>
-            <source>SCANCORE backup (*.scancore)</source>
-            <translation>Bản sao lưu SCANCORE (*.scancore)</translation>
+            <source>MAN backup (*.scancore)</source>
+            <translation>Bản sao lưu MAN (*.scancore)</translation>
         </message>
         <message>
             <source>Backup saved</source>
@@ -12328,6 +12352,10 @@
         <message>
             <source>Covers and pages you have viewed, kept so they load instantly next time. The oldest are removed first when it is full. Covers of your library and of what you read lately are kept apart and stay.</source>
             <translation>Bìa và trang bạn đã xem, được lưu để lần sau tải ngay. Khi đầy, cái cũ nhất bị xóa trước. Bìa trong thư viện và những gì bạn đọc gần đây được giữ riêng và ở lại.</translation>
+        </message>
+        <message>
+            <source>Your library, history, reading positions and settings in a MAN backup. Downloaded media files are stored separately.</source>
+            <translation>Thư viện, lịch sử, vị trí đọc và cài đặt của bạn trong bản sao lưu MAN. Các tệp phương tiện đã tải xuống được lưu riêng.</translation>
         </message>
     </context>
     <context>
@@ -12456,8 +12484,8 @@
             <translation>Sau %1, đọc tiếp từ %2</translation>
         </message>
         <message>
-            <source>From SCANCORE's list</source>
-            <translation>Từ danh sách của SCANCORE</translation>
+            <source>From MAN's list</source>
+            <translation>Từ danh sách của MAN</translation>
         </message>
         <message>
             <source>Suggested by readers</source>
@@ -12741,8 +12769,8 @@
             <translation>Nhìn thấy màn hình nền qua cửa sổ.</translation>
         </message>
         <message>
-            <source>Takes effect when SCANCORE restarts.</source>
-            <translation>Có hiệu lực khi SCANCORE khởi động lại.</translation>
+            <source>Takes effect when MAN restarts.</source>
+            <translation>Có hiệu lực khi MAN khởi động lại.</translation>
         </message>
         <message>
             <source>See your desktop through the window. Takes effect after a restart.</source>
@@ -12761,8 +12789,8 @@
             <translation>Chạy nền</translation>
         </message>
         <message>
-            <source>PNG, JPEG, GIF or WebP, up to 40 MB. SCANCORE keeps its own copy. Animated backgrounds pause while a reader or the player is open.</source>
-            <translation>PNG, JPEG, GIF hoặc WebP, tối đa 40 MB. SCANCORE giữ bản sao riêng. Nền động tạm dừng khi trình đọc hoặc trình phát đang mở.</translation>
+            <source>PNG, JPEG, GIF or WebP, up to 40 MB. MAN keeps its own copy. Animated backgrounds pause while a reader or the player is open.</source>
+            <translation>PNG, JPEG, GIF hoặc WebP, tối đa 40 MB. MAN giữ bản sao riêng. Nền động tạm dừng khi trình đọc hoặc trình phát đang mở.</translation>
         </message>
         <message>
             <source>Background picture</source>
@@ -12825,8 +12853,8 @@
             <translation>Thư viện giao diện</translation>
         </message>
         <message>
-            <source>the themes folder of the SCANCORE repository.</source>
-            <translation>thư mục themes trong kho SCANCORE.</translation>
+            <source>the themes folder of the MAN repository.</source>
+            <translation>thư mục themes trong kho MAN.</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -12889,8 +12917,8 @@
             <translation>Mọi tệp (*)</translation>
         </message>
         <message>
-            <source>SCANCORE theme (*.sct)</source>
-            <translation>Giao diện SCANCORE (*.sct)</translation>
+            <source>MAN theme (*.sct)</source>
+            <translation>Giao diện MAN (*.sct)</translation>
         </message>
         <message>
             <source>Saved </source>
@@ -12944,8 +12972,8 @@
             <translation>Đăng nhập trên trang vừa mở, rồi dán mã token nó hiển thị.</translation>
         </message>
         <message>
-            <source>Waiting for you to allow SCANCORE on the page that opened…</source>
-            <translation>Đang chờ bạn cho phép SCANCORE trên trang vừa mở…</translation>
+            <source>Waiting for you to allow MAN on the page that opened…</source>
+            <translation>Đang chờ bạn cho phép MAN trên trang vừa mở…</translation>
         </message>
         <message>
             <source>Waiting for you to sign in on the page that opened…</source>
@@ -12988,12 +13016,12 @@
             <translation>Dùng đăng nhập</translation>
         </message>
         <message>
-            <source>%1 signed SCANCORE out, so progress is not reaching it. Connect again.</source>
-            <translation>%1 đã đăng xuất SCANCORE nên tiến độ không đến được đó. Hãy kết nối lại.</translation>
+            <source>%1 signed MAN out, so progress is not reaching it. Connect again.</source>
+            <translation>%1 đã đăng xuất MAN nên tiến độ không đến được đó. Hãy kết nối lại.</translation>
         </message>
         <message>
-            <source>Sign in to AniList and allow SCANCORE; this closes by itself.</source>
-            <translation>Đăng nhập AniList và cho phép SCANCORE; cửa sổ sẽ tự đóng.</translation>
+            <source>Sign in to AniList and allow MAN; this closes by itself.</source>
+            <translation>Đăng nhập AniList và cho phép MAN; cửa sổ sẽ tự đóng.</translation>
         </message>
         <message>
             <source>Connect again</source>
@@ -13259,8 +13287,8 @@
     <context>
         <name>UpdateBanner</name>
         <message>
-            <source>SCANCORE </source>
-            <translation>SCANCORE </translation>
+            <source>MAN </source>
+            <translation>MAN </translation>
         </message>
         <message>
             <source> is ready</source>
@@ -13291,8 +13319,8 @@
             <translation>Để sau</translation>
         </message>
         <message>
-            <source>SCANCORE %1 is installed in another folder</source>
-            <translation>SCANCORE %1 được cài ở thư mục khác</translation>
+            <source>MAN %1 is installed in another folder</source>
+            <translation>MAN %1 được cài ở thư mục khác</translation>
         </message>
         <message>
             <source>This copy is %1. Open the new one; you can uninstall this one after.</source>
@@ -13385,8 +13413,8 @@
             <translation>Máy chủ có sẵn</translation>
         </message>
         <message>
-            <source>The player SCANCORE has without extensions</source>
-            <translation>Trình phát SCANCORE có sẵn khi không có tiện ích</translation>
+            <source>The player MAN has without extensions</source>
+            <translation>Trình phát MAN có sẵn khi không có tiện ích</translation>
         </message>
         <message>
             <source>Back</source>
@@ -13436,32 +13464,32 @@
             <translation>Tiếp tục tại </translation>
         </message>
         <message>
-            <source>This copy of SCANCORE cannot play this video</source>
-            <translation>Bản SCANCORE này không phát được video này</translation>
+            <source>This copy of MAN cannot play this video</source>
+            <translation>Bản MAN này không phát được video này</translation>
         </message>
         <message>
             <source>Its built-in browser lacks the H.264 video codec. Watch this episode in your browser, or use </source>
             <translation>Trình duyệt tích hợp thiếu codec video H.264. Hãy xem tập này trong trình duyệt của bạn, hoặc dùng </translation>
         </message>
         <message>
-            <source>the SCANCORE Flatpak or your distribution&apos;s package, which include it.</source>
-            <translation>bản Flatpak của SCANCORE hoặc gói của bản phân phối, vốn có sẵn codec này.</translation>
+            <source>the MAN Flatpak or your distribution&apos;s package, which include it.</source>
+            <translation>bản Flatpak của MAN hoặc gói của bản phân phối, vốn có sẵn codec này.</translation>
         </message>
         <message>
             <source>Open in browser</source>
             <translation>Mở trong trình duyệt</translation>
         </message>
         <message>
-            <source>Get SCANCORE</source>
-            <translation>Tải SCANCORE</translation>
+            <source>Get MAN</source>
+            <translation>Tải MAN</translation>
         </message>
         <message>
             <source>Looking for %1 on your anime sources…</source>
             <translation>Đang tìm %1 trong các nguồn anime của bạn…</translation>
         </message>
         <message>
-            <source>This build of SCANCORE has no embedded browser, which the ReAnime player needs.</source>
-            <translation>Bản dựng SCANCORE này không có trình duyệt nhúng mà trình phát ReAnime cần.</translation>
+            <source>This build of MAN has no embedded browser, which the ReAnime player needs.</source>
+            <translation>Bản dựng MAN này không có trình duyệt nhúng mà trình phát ReAnime cần.</translation>
         </message>
         <message>
             <source>Try again</source>
@@ -13596,8 +13624,8 @@
             <translation>Thêm…</translation>
         </message>
         <message>
-            <source>Keep SCANCORE open while it plays there: the video comes through it.</source>
-            <translation>Giữ SCANCORE mở khi đang phát ở đó: video đi qua nó.</translation>
+            <source>Keep MAN open while it plays there: the video comes through it.</source>
+            <translation>Giữ MAN mở khi đang phát ở đó: video đi qua nó.</translation>
         </message>
         <message>
             <source>The party is over.</source>
@@ -13819,8 +13847,8 @@
             <translation>%1 %2</translation>
         </message>
         <message>
-            <source>SCANCORE Wrapped </source>
-            <translation>SCANCORE Wrapped </translation>
+            <source>MAN Wrapped </source>
+            <translation>MAN Wrapped </translation>
         </message>
         <message>
             <source>Close</source>
@@ -13951,8 +13979,8 @@
             <translation>bộ truyện đầu tiên bạn hoàn thành một phần, vào </translation>
         </message>
         <message>
-            <source>My %1 in SCANCORE</source>
-            <translation>%1 của tôi trên SCANCORE</translation>
+            <source>My %1 in MAN</source>
+            <translation>%1 của tôi trên MAN</translation>
         </message>
         <message>
             <source>Top series</source>
@@ -14397,8 +14425,8 @@
             <translation>Các chương bạn đọc xong và thời gian đọc, xem sẽ hiện ở đây.</translation>
         </message>
         <message>
-            <source> in SCANCORE</source>
-            <translation> trên SCANCORE</translation>
+            <source> in MAN</source>
+            <translation> trên MAN</translation>
         </message>
         <message>
             <source>You spent </source>
@@ -14504,8 +14532,8 @@
     <context>
         <name>sc::App</name>
         <message>
-            <source>SCANCORE %1 is available</source>
-            <translation>Đã có SCANCORE %1</translation>
+            <source>MAN %1 is available</source>
+            <translation>Đã có MAN %1</translation>
         </message>
         <message>
             <source>See what is new and update.</source>
@@ -14582,8 +14610,8 @@
     <context>
         <name>sc::Lock</name>
         <message>
-            <source>Unlock SCANCORE</source>
-            <translation>Mở khóa SCANCORE</translation>
+            <source>Unlock MAN</source>
+            <translation>Mở khóa MAN</translation>
         </message>
         <message>
             <source>Use PIN</source>
@@ -15658,6 +15686,24 @@
         <message>
             <source>Unpin</source>
             <translation>Bỏ ghim</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfilesSettings</name>
+        <message>
+            <source>Each profile has its own library, progress, history, settings, sync account and site sign-ins. Extensions are shared. Switching starts MAN again.</source>
+            <translation>Mỗi hồ sơ có thư viện, tiến độ, lịch sử, cài đặt, tài khoản đồng bộ và đăng nhập trang riêng. Tiện ích mở rộng được dùng chung. MAN khởi động lại khi chuyển hồ sơ.</translation>
+        </message>
+        <message>
+            <source> On this device MAN closes, and opens on the new profile.</source>
+            <translation> Trên thiết bị này, MAN đóng rồi mở với hồ sơ mới.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundCloudHub</name>
+        <message>
+            <source>Enter the eight digits from your browser. This session ends when you close MAN.</source>
+            <translation>Nhập tám chữ số từ trình duyệt của bạn. Phiên này kết thúc khi bạn đóng MAN.</translation>
         </message>
     </context>
 </TS>

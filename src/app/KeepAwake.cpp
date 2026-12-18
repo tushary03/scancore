@@ -41,7 +41,7 @@ void apply(bool on) {
 #elif defined(Q_OS_MACOS)
     if (on && g_assertion == 0) {
         IOPMAssertionCreateWithName(kIOPMAssertionTypePreventUserIdleDisplaySleep, kIOPMAssertionLevelOn,
-                                    CFSTR("SCANCORE is playing a video"), &g_assertion);
+                                    CFSTR("MAN is playing a video"), &g_assertion);
     } else if (!on && g_assertion != 0) {
         IOPMAssertionRelease(g_assertion);
         g_assertion = 0;
@@ -53,7 +53,7 @@ void apply(bool on) {
         QDBusInterface saver(QStringLiteral("org.freedesktop.ScreenSaver"), QStringLiteral("/org/freedesktop/ScreenSaver"),
                              QStringLiteral("org.freedesktop.ScreenSaver"), bus);
         if (saver.isValid()) {
-            const QDBusReply<uint> reply = saver.call(QStringLiteral("Inhibit"), QStringLiteral("SCANCORE"), QStringLiteral("Playing a video"));
+            const QDBusReply<uint> reply = saver.call(QStringLiteral("Inhibit"), QStringLiteral("MAN"), QStringLiteral("Playing a video"));
             if (reply.isValid()) {
                 g_cookie = reply.value();
                 return;

@@ -308,7 +308,7 @@ void Updater::download() {
         return;
     const auto path = downloadPath();
     if (m_signatureUrl.isEmpty()) {
-        setState(QStringLiteral("error"), QStringLiteral("This release is not signed, so SCANCORE will not install it. Download it from the release page."));
+        setState(QStringLiteral("error"), QStringLiteral("This release is not signed, so MAN will not install it. Download it from the release page."));
         return;
     }
     if (QFileInfo(path).size() == m_size && m_size > 0) {

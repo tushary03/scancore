@@ -4,7 +4,7 @@ import Scancore
 
 // Which video plays first (Settings → Anime): the picture height and the
 // audio (the original or a dub) asked for. WatchPage ranks a source's
-// videos with them; SCANCORE's player picks the stream variant and audio
+// videos with them; MAN's player picks the stream variant and audio
 // track inside one video with them.
 QtObject {
     // Audio choices: mpv's language list for a stream's own tracks, and the

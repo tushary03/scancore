@@ -213,7 +213,7 @@ void Lock::useBiometric() {
         return;
     QJniObject::callStaticMethod<void>(kBiometricClass, "prompt", "(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V",
                                        QNativeInterface::QAndroidApplication::context().object(),
-                                       QJniObject::fromString(tr("Unlock SCANCORE")).object<jstring>(),
+                                       QJniObject::fromString(tr("Unlock MAN")).object<jstring>(),
                                        QJniObject::fromString(tr("Use PIN")).object<jstring>());
 #endif
 }

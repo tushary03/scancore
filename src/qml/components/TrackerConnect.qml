@@ -30,10 +30,10 @@ Column {
             root.track(Trackers.anilistUseToken(address))
         }
     }
-    // NovelList's sign-in is open inside SCANCORE; once it is done, its
+    // NovelList's sign-in is open inside MAN; once it is done, its
     // sign-in cookie carries the token.
     property bool awaitingNovelList: false
-    // NovelList signs in inside SCANCORE (Android's web view, or the built-in
+    // NovelList signs in inside MAN (Android's web view, or the built-in
     // browser); without one, its token is pasted.
     readonly property bool siteSignIn: service === "novellist" && (App.platform === "android" || App.embeddedBrowser === true)
     Connections {
@@ -48,13 +48,13 @@ Column {
     property var task: null
     readonly property bool waiting: task !== null && task.loading
     // What is happening, for the row's description; empty when idle.
-    readonly property string status: expired ? qsTr("%1 signed SCANCORE out, so progress is not reaching it. Connect again.").arg(label)
+    readonly property string status: expired ? qsTr("%1 signed MAN out, so progress is not reaching it. Connect again.").arg(label)
         : connected ? qsTr("Connected as ") + info.name
         : auth === "password" && entering ? qsTr("Your password goes only to %1.").arg(label)
         : siteSignIn && entering ? qsTr("Sign in to NovelList on the page that opened, then press Done there.")
         : auth === "token" && entering ? qsTr("Sign in on the page that opened, then paste the token it shows.")
         : waiting && auth === "pin" ? (Trackers.pin.code ? qsTr("Enter %1 on the page that opened.").arg(Trackers.pin.code) : qsTr("Asking Simkl for a code…"))
-        : waiting && auth === "oauth" ? (service === "comick" ? qsTr("Waiting for you to allow SCANCORE on the page that opened…")
+        : waiting && auth === "oauth" ? (service === "comick" ? qsTr("Waiting for you to allow MAN on the page that opened…")
                                                               : qsTr("Waiting for you to sign in on the page that opened…"))
         : waiting ? qsTr("Signing in…")
         : ""
@@ -84,11 +84,11 @@ Column {
             return
         }
         if (service === "anilist") {
-            // Inside SCANCORE, the token is taken by itself; otherwise in the
+            // Inside MAN, the token is taken by itself; otherwise in the
             // browser, and pasted.
             if (App.platform === "android") {
                 awaitingAniList = true
-                if (App.openSiteCheck(Trackers.anilistAuthorizeUrl(), qsTr("Sign in to AniList and allow SCANCORE; this closes by itself."), qsTr("Cancel")))
+                if (App.openSiteCheck(Trackers.anilistAuthorizeUrl(), qsTr("Sign in to AniList and allow MAN; this closes by itself."), qsTr("Cancel")))
                     return
                 awaitingAniList = false
             } else if (App.embeddedBrowser) {

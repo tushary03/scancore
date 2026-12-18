@@ -5,6 +5,8 @@
 <dict>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>English</string>
+	<key>CFBundleDisplayName</key>
+	<string>MAN</string>
 	<key>CFBundleExecutable</key>
 	<string>${MACOSX_BUNDLE_EXECUTABLE_NAME}</string>
 	<key>CFBundleIconFile</key>
@@ -49,7 +51,7 @@
 	<array>
 		<dict>
 			<key>CFBundleTypeName</key>
-			<string>SCANCORE theme</string>
+			<string>MAN theme</string>
 			<key>CFBundleTypeRole</key>
 			<string>Viewer</string>
 			<key>LSHandlerRank</key>
@@ -90,7 +92,7 @@
 			<key>UTTypeIdentifier</key>
 			<string>com.mediumdev.scancore.theme</string>
 			<key>UTTypeDescription</key>
-			<string>SCANCORE theme</string>
+			<string>MAN theme</string>
 			<key>UTTypeConformsTo</key>
 			<array>
 				<string>public.json</string>

@@ -2,7 +2,7 @@
 <!-- SCANCORE theme files (.sct): opening one offers to use the theme. -->
 <mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
   <mime-type type="application/x-scancore-theme">
-    <comment>SCANCORE theme</comment>
+    <comment>MAN theme</comment>
     <sub-class-of type="application/json"/>
     <generic-icon name="application-x-generic"/>
     <glob pattern="*.sct"/>

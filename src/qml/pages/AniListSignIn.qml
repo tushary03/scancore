@@ -3,7 +3,7 @@ import QtQuick.Controls.Basic
 import Scancore
 
 // Connecting AniList without copying anything: AniList's own sign-in page,
-// inside SCANCORE, and the account is connected as soon as AniList hands the
+// inside MAN, and the account is connected as soon as AniList hands the
 // token over.
 Rectangle {
     id: page
@@ -46,7 +46,7 @@ Rectangle {
                     font.weight: Font.DemiBold
                 }
                 Text {
-                    text: page.task ? qsTr("Connecting…") : qsTr("Sign in and allow SCANCORE; this page closes by itself.")
+                    text: page.task ? qsTr("Connecting…") : qsTr("Sign in and allow MAN; this page closes by itself.")
                     color: Theme.textMuted
                     font.family: Theme.fontSans
                     font.pixelSize: Theme.textSm

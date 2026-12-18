@@ -80,8 +80,8 @@
             <translation>Tulong at komunidad</translation>
         </message>
         <message>
-            <source>The SCANCORE website</source>
-            <translation>Ang website ng SCANCORE</translation>
+            <source>The MAN website</source>
+            <translation>Ang website ng MAN</translation>
         </message>
         <message>
             <source>Discord</source>
@@ -112,8 +112,8 @@
             <translation>Mga lisensya</translation>
         </message>
         <message>
-            <source>The open-source software inside SCANCORE</source>
-            <translation>Ang open-source na software sa SCANCORE</translation>
+            <source>The open-source software inside MAN</source>
+            <translation>Ang open-source na software sa MAN</translation>
         </message>
         <message>
             <source>Keyboard shortcuts</source>
@@ -170,6 +170,10 @@
         <message>
             <source>To send to the developer when something goes wrong</source>
             <translation>Para ipadala sa developer kapag may nagkaproblema</translation>
+        </message>
+        <message>
+            <source>M: manga, manhwa, manhua &amp; music · A: anime · N: novels</source>
+            <translation>M: manga, manhwa, manhua at musika · A: anime · N: mga nobela</translation>
         </message>
     </context>
     <context>
@@ -267,8 +271,8 @@
             <translation>Mananatili sa device na ito ang library at progreso ng pagbabasa mo. Hihinto ang sync hanggang mag-sign in ka ulit.</translation>
         </message>
         <message>
-            <source>The SCANCORE sync server keeps your account, library, progress and activity on a computer, NAS or server of your own. </source>
-            <translation>Iniingatan ng SCANCORE sync server ang account, library, progreso at aktibidad mo sa sarili mong computer, NAS o server. </translation>
+            <source>The MAN sync server keeps your account, library, progress and activity on a computer, NAS or server of your own. </source>
+            <translation>Iniingatan ng MAN sync server ang account, library, progreso at aktibidad mo sa sarili mong computer, NAS o server. </translation>
         </message>
         <message>
             <source>Start it with one Docker command (see How to set it up), then enter its address and sign in here.</source>
@@ -355,8 +359,8 @@
             <translation>. Mananatili ang laman nito, kaya may kopya pa rin ang ibang device.</translation>
         </message>
         <message>
-            <source>Keep a SCANCORE folder on any WebDAV server, such as Nextcloud, ownCloud, Synology or Koofr. </source>
-            <translation>Maglagay ng SCANCORE folder sa anumang WebDAV server, gaya ng Nextcloud, ownCloud, Synology o Koofr. </translation>
+            <source>Keep a MAN folder on any WebDAV server, such as Nextcloud, ownCloud, Synology or Koofr. </source>
+            <translation>Maglagay ng MAN folder sa anumang WebDAV server, gaya ng Nextcloud, ownCloud, Synology o Koofr. </translation>
         </message>
         <message>
             <source>Every device you connect to it syncs with the others, no account needed.</source>
@@ -395,8 +399,8 @@
             <translation>Pumili ng folder na pinapanatiling pareho ng Syncthing, Dropbox, OneDrive, iCloud Drive o Nextcloud sa mga computer mo. </translation>
         </message>
         <message>
-            <source>SCANCORE keeps a small file for each device in it and reads the others'.</source>
-            <translation>Naglalagay ang SCANCORE ng maliit na file para sa bawat device doon at binabasa ang sa iba.</translation>
+            <source>MAN keeps a small file for each device in it and reads the others'.</source>
+            <translation>Naglalagay ang MAN ng maliit na file para sa bawat device doon at binabasa ang sa iba.</translation>
         </message>
         <message>
             <source>Choose folder</source>
@@ -598,8 +602,8 @@
             <translation>12 buwan</translation>
         </message>
         <message>
-            <source>Time counts while SCANCORE is in use: in a reader, playing an episode, or browsing. Chapters finished before time was kept come from your reading history.</source>
-            <translation>Binibilang ang oras habang ginagamit ang SCANCORE: sa isang reader, habang nagpe-play ng episode, o habang nagba-browse. Ang mga kabanatang natapos bago nagsimulang bilangin ang oras ay mula sa history ng pagbabasa mo.</translation>
+            <source>Time counts while MAN is in use: in a reader, playing an episode, or browsing. Chapters finished before time was kept come from your reading history.</source>
+            <translation>Binibilang ang oras habang ginagamit ang MAN: sa isang reader, habang nagpe-play ng episode, o habang nagba-browse. Ang mga kabanatang natapos bago nagsimulang bilangin ang oras ay mula sa history ng pagbabasa mo.</translation>
         </message>
         <message>
             <source>Friends</source>
@@ -811,8 +815,8 @@
             <translation>Kumokonekta…</translation>
         </message>
         <message>
-            <source>Sign in and allow SCANCORE; this page closes by itself.</source>
-            <translation>Mag-sign in at payagan ang SCANCORE; kusang magsasara ang pahinang ito.</translation>
+            <source>Sign in and allow MAN; this page closes by itself.</source>
+            <translation>Mag-sign in at payagan ang MAN; kusang magsasara ang pahinang ito.</translation>
         </message>
     </context>
     <context>
@@ -1197,8 +1201,8 @@
             <translation>Napanood: markahang hindi pa napanood</translation>
         </message>
         <message>
-            <source>Added to your library. SCANCORE checks it for new episodes.</source>
-            <translation>Naidagdag sa library mo. Titingnan ito ng SCANCORE para sa mga bagong episode.</translation>
+            <source>Added to your library. MAN checks it for new episodes.</source>
+            <translation>Naidagdag sa library mo. Titingnan ito ng MAN para sa mga bagong episode.</translation>
         </message>
         <message>
             <source>View</source>
@@ -1486,8 +1490,8 @@
             <translation>Subtitle</translation>
         </message>
         <message>
-            <source>For SCANCORE's player. Subtitles with their own styling keep it, apart from the size.</source>
-            <translation>Para sa player ng SCANCORE. Mananatili ang sariling istilo ng mga subtitle na mayroon nito, maliban sa laki.</translation>
+            <source>For MAN's player. Subtitles with their own styling keep it, apart from the size.</source>
+            <translation>Para sa player ng MAN. Mananatili ang sariling istilo ng mga subtitle na mayroon nito, maliban sa laki.</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1622,8 +1626,8 @@
             <translation>Mga galaw</translation>
         </message>
         <message>
-            <source>A tap shows or hides the controls. Brightness changes only while SCANCORE is open.</source>
-            <translation>Ipinapakita o itinatago ng isang tap ang mga kontrol. Nagbabago lang ang liwanag habang bukas ang SCANCORE.</translation>
+            <source>A tap shows or hides the controls. Brightness changes only while MAN is open.</source>
+            <translation>Ipinapakita o itinatago ng isang tap ang mga kontrol. Nagbabago lang ang liwanag habang bukas ang MAN.</translation>
         </message>
         <message>
             <source>Swipe for brightness, volume and seeking</source>
@@ -3063,8 +3067,8 @@
             <translation>I-on ang incognito</translation>
         </message>
         <message>
-            <source>Lock SCANCORE</source>
-            <translation>I-lock ang SCANCORE</translation>
+            <source>Lock MAN</source>
+            <translation>I-lock ang MAN</translation>
         </message>
         <message>
             <source>Sync with scancore.onl</source>
@@ -3156,8 +3160,8 @@
             <translation>Kapag natapos ang isang kabanata o episode, uusad ang serye sa bawat tracker na ikinonekta mo. Itinutugma ang anime sa entry nito sa AniList, ang komiks at nobela sa entry sa catalogue o pamagat; mag-link nang mano-mano sa pahina nito.</translation>
         </message>
         <message>
-            <source>This copy of SCANCORE was built without AniList, MyAnimeList and Comick ids, so tracking is off. Official downloads have them.</source>
-            <translation>Ginawa ang kopyang ito ng SCANCORE nang walang AniList, MyAnimeList at Comick id, kaya naka-off ang pag-track. Mayroon nito ang mga opisyal na download.</translation>
+            <source>This copy of MAN was built without AniList, MyAnimeList and Comick ids, so tracking is off. Official downloads have them.</source>
+            <translation>Ginawa ang kopyang ito ng MAN nang walang AniList, MyAnimeList at Comick id, kaya naka-off ang pag-track. Mayroon nito ang mga opisyal na download.</translation>
         </message>
         <message>
             <source>Comics catalogue</source>
@@ -3196,8 +3200,8 @@
             <translation>Comick</translation>
         </message>
         <message>
-            <source>Keep your Comick library up to date, and bring it into SCANCORE.</source>
-            <translation>Panatilihing updated ang Comick library mo, at dalhin ito sa SCANCORE.</translation>
+            <source>Keep your Comick library up to date, and bring it into MAN.</source>
+            <translation>Panatilihing updated ang Comick library mo, at dalhin ito sa MAN.</translation>
         </message>
         <message>
             <source>Discord</source>
@@ -3514,8 +3518,8 @@
             <translation>Nakopya. I-paste ito sa mensahe sa developer, sa Discord o GitHub.</translation>
         </message>
         <message>
-            <source>SCANCORE closed unexpectedly</source>
-            <translation>Biglang nagsara ang SCANCORE</translation>
+            <source>MAN closed unexpectedly</source>
+            <translation>Biglang nagsara ang MAN</translation>
         </message>
         <message>
             <source>Crash report</source>
@@ -3530,8 +3534,8 @@
             <translation>Nakakatulong sa pag-ayos ang pagpapadala ng report na ito sa developer. Nasa loob ang bersyon ng app, ang system mo, kung saan ito huminto at ang kamakailang log: walang library, history o detalye ng account.</translation>
         </message>
         <message>
-            <source>Reports from times SCANCORE closed unexpectedly. Diagnostics hold the app's recent log, for problems that are not crashes.</source>
-            <translation>Mga report mula sa mga pagkakataong biglang nagsara ang SCANCORE. Nasa diagnostics ang kamakailang log ng app, para sa mga problemang hindi crash.</translation>
+            <source>Reports from times MAN closed unexpectedly. Diagnostics hold the app's recent log, for problems that are not crashes.</source>
+            <translation>Mga report mula sa mga pagkakataong biglang nagsara ang MAN. Nasa diagnostics ang kamakailang log ng app, para sa mga problemang hindi crash.</translation>
         </message>
         <message>
             <source>No crash reports. Good news.</source>
@@ -3550,8 +3554,8 @@
             <translation>Kopyahin</translation>
         </message>
         <message>
-            <source>SCANCORE crash report</source>
-            <translation>Crash report ng SCANCORE</translation>
+            <source>MAN crash report</source>
+            <translation>Crash report ng MAN</translation>
         </message>
         <message>
             <source>Report on GitHub</source>
@@ -3566,8 +3570,8 @@
             <translation>Kopyahin ang diagnostics</translation>
         </message>
         <message>
-            <source>SCANCORE diagnostics</source>
-            <translation>Diagnostics ng SCANCORE</translation>
+            <source>MAN diagnostics</source>
+            <translation>Diagnostics ng MAN</translation>
         </message>
     </context>
     <context>
@@ -3830,8 +3834,8 @@
             <translation>Buksan ang folder</translation>
         </message>
         <message>
-            <source>Battery optimisation pauses downloads when you leave SCANCORE.</source>
-            <translation>Pinahihinto ng battery optimisation ang mga download kapag umalis ka sa SCANCORE.</translation>
+            <source>Battery optimisation pauses downloads when you leave MAN.</source>
+            <translation>Pinahihinto ng battery optimisation ang mga download kapag umalis ka sa MAN.</translation>
         </message>
         <message>
             <source>Allow</source>
@@ -4095,8 +4099,8 @@
             <translation>Alisin ang </translation>
         </message>
         <message>
-            <source>Its sources disappear from SCANCORE. Series in your library stay, and come back when you install it again.</source>
-            <translation>Mawawala sa SCANCORE ang mga source nito. Mananatili ang mga serye sa library mo, at babalik kapag in-install mo ito ulit.</translation>
+            <source>Its sources disappear from MAN. Series in your library stay, and come back when you install it again.</source>
+            <translation>Mawawala sa MAN ang mga source nito. Mananatili ang mga serye sa library mo, at babalik kapag in-install mo ito ulit.</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -4111,8 +4115,8 @@
             <translation>”?</translation>
         </message>
         <message>
-            <source>Installed extensions stay installed, but they no longer get updates from it, and SCANCORE asks before trusting them again.</source>
-            <translation>Mananatiling naka-install ang mga extension, pero hindi na sila makakatanggap ng update mula rito, at magtatanong muna ang SCANCORE bago sila pagkatiwalaan ulit.</translation>
+            <source>Installed extensions stay installed, but they no longer get updates from it, and MAN asks before trusting them again.</source>
+            <translation>Mananatiling naka-install ang mga extension, pero hindi na sila makakatanggap ng update mula rito, at magtatanong muna ang MAN bago sila pagkatiwalaan ulit.</translation>
         </message>
         <message>
             <source>Trust </source>
@@ -4215,8 +4219,8 @@
             <translation>Wala pang repository</translation>
         </message>
         <message>
-            <source>Extensions come from repositories that other people run. Have a repository link? Paste it here, or open it from the repository's page with SCANCORE.</source>
-            <translation>Galing ang mga extension sa mga repository na pinapatakbo ng ibang tao. May link ka ng repository? I-paste ito rito, o buksan ito mula sa pahina ng repository gamit ang SCANCORE.</translation>
+            <source>Extensions come from repositories that other people run. Have a repository link? Paste it here, or open it from the repository's page with MAN.</source>
+            <translation>Galing ang mga extension sa mga repository na pinapatakbo ng ibang tao. May link ka ng repository? I-paste ito rito, o buksan ito mula sa pahina ng repository gamit ang MAN.</translation>
         </message>
         <message>
             <source>Repository link</source>
@@ -4401,6 +4405,10 @@
         <message>
             <source>Sources</source>
             <translation>Mga source</translation>
+        </message>
+        <message>
+            <source>My MAN extensions</source>
+            <translation>Aking mga extension ng MAN</translation>
         </message>
     </context>
     <context>
@@ -4596,8 +4604,8 @@
             <translation>Magbahagi ng listahan mula sa library mo</translation>
         </message>
         <message>
-            <source>Anyone with the link sees it, and can add it all to their library in SCANCORE.</source>
-            <translation>Makikita ito ng sinumang may link, at maidaragdag nila lahat sa library nila sa SCANCORE.</translation>
+            <source>Anyone with the link sees it, and can add it all to their library in MAN.</source>
+            <translation>Makikita ito ng sinumang may link, at maidaragdag nila lahat sa library nila sa MAN.</translation>
         </message>
         <message>
             <source>Share</source>
@@ -4959,6 +4967,10 @@
             <source>Chapter %1</source>
             <translation>Kabanata %1</translation>
         </message>
+        <message>
+            <source>Open MAN</source>
+            <translation>Buksan ang MAN</translation>
+        </message>
     </context>
     <context>
         <name>InterfaceSettings</name>
@@ -4975,8 +4987,8 @@
             <translation>Wika</translation>
         </message>
         <message>
-            <source>Help translate SCANCORE: the translations are the .ts files in the i18n folder of the repository.</source>
-            <translation>Tumulong isalin ang SCANCORE: ang mga salin ay ang mga .ts file sa i18n folder ng repository.</translation>
+            <source>Help translate MAN: the translations are the .ts files in the i18n folder of the repository.</source>
+            <translation>Tumulong isalin ang MAN: ang mga salin ay ang mga .ts file sa i18n folder ng repository.</translation>
         </message>
         <message>
             <source>Titles and chapter names stay as the sites write them.</source>
@@ -5211,8 +5223,8 @@
             <translation>Simula</translation>
         </message>
         <message>
-            <source>Open SCANCORE on</source>
-            <translation>Buksan ang SCANCORE sa</translation>
+            <source>Open MAN on</source>
+            <translation>Buksan ang MAN sa</translation>
         </message>
         <message>
             <source>The page you see when the app starts.</source>
@@ -6085,8 +6097,8 @@
             <translation>Walang laman ang %1</translation>
         </message>
         <message>
-            <source>Open any comic, novel or anime and choose “Add to library” to keep it here. SCANCORE checks saved series for new chapters in the background.</source>
-            <translation>Buksan ang anumang komiks, nobela o anime at piliin ang “Idagdag sa library” para itabi ito rito. Tinitingnan ng SCANCORE sa background kung may bagong kabanata ang mga naka-save na serye.</translation>
+            <source>Open any comic, novel or anime and choose “Add to library” to keep it here. MAN checks saved series for new chapters in the background.</source>
+            <translation>Buksan ang anumang komiks, nobela o anime at piliin ang “Idagdag sa library” para itabi ito rito. Tinitingnan ng MAN sa background kung may bagong kabanata ang mga naka-save na serye.</translation>
         </message>
         <message>
             <source>Tap the heart on a saved series to keep it here.</source>
@@ -6221,6 +6233,10 @@
             <source>In Music, an anime's page or Now Playing, choose “Save to library” on a song to keep it here.</source>
             <translation>Sa Music, sa page ng anime o sa Now Playing, piliin ang “I-save sa library” sa isang kanta para itago ito rito.</translation>
         </message>
+        <message>
+            <source>Open any comic, novel or show and choose “Add to library” to keep it here. MAN checks saved series for new chapters in the background.</source>
+            <translation>Magbukas ng kahit anong komiks, nobela o palabas at piliin ang “Idagdag sa library” para panatilihin ito rito. Sinusuri ng MAN ang mga naka-save na serye para sa mga bagong kabanata sa background.</translation>
+        </message>
     </context>
     <context>
         <name>LibrarySettings</name>
@@ -6241,8 +6257,8 @@
             <translation>Maghanap ng bagong kabanata</translation>
         </message>
         <message>
-            <source>Saved comics and novels are checked in the background while SCANCORE is open.</source>
-            <translation>Tinitingnan sa background ang mga naka-save na komiks at nobela habang bukas ang SCANCORE.</translation>
+            <source>Saved comics and novels are checked in the background while MAN is open.</source>
+            <translation>Tinitingnan sa background ang mga naka-save na komiks at nobela habang bukas ang MAN.</translation>
         </message>
         <message>
             <source>Never</source>
@@ -6273,12 +6289,12 @@
             <translation>Laging nakalista ang mga ito sa Notifications; ipinapakita rin ito sa mga notification ng system.</translation>
         </message>
         <message>
-            <source>Announcements from SCANCORE</source>
-            <translation>Mga anunsyo mula sa SCANCORE</translation>
+            <source>Announcements from MAN</source>
+            <translation>Mga anunsyo mula sa MAN</translation>
         </message>
         <message>
-            <source>News about SCANCORE from scancore.onl, in Notifications as soon as they are posted.</source>
-            <translation>Balita tungkol sa SCANCORE mula sa scancore.onl, sa Notifications pagka-post.</translation>
+            <source>News about MAN from scancore.onl, in Notifications as soon as they are posted.</source>
+            <translation>Balita tungkol sa MAN mula sa scancore.onl, sa Notifications pagka-post.</translation>
         </message>
         <message>
             <source>Which series are checked</source>
@@ -6361,12 +6377,12 @@
             <translation>Hinahayaang magpatuloy sa background ang pagtingin ng update at mga download.</translation>
         </message>
         <message>
-            <source>Battery optimisation stops SCANCORE in the background</source>
-            <translation>Pinahihinto ng battery optimisation ang SCANCORE sa background</translation>
+            <source>Battery optimisation stops MAN in the background</source>
+            <translation>Pinahihinto ng battery optimisation ang MAN sa background</translation>
         </message>
         <message>
-            <source>SCANCORE can run in the background</source>
-            <translation>Puwedeng tumakbo ang SCANCORE sa background</translation>
+            <source>MAN can run in the background</source>
+            <translation>Puwedeng tumakbo ang MAN sa background</translation>
         </message>
         <message>
             <source>Android closes it soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops.</source>
@@ -6485,20 +6501,20 @@
             <translation>Tingnan kung may bagong kabanata at episode</translation>
         </message>
         <message>
-            <source>Saved comics, novels and anime are checked in the background while SCANCORE is open.</source>
-            <translation>Tinitingnan sa background ang mga naka-save na comic, nobela at anime habang bukas ang SCANCORE.</translation>
+            <source>Saved comics, novels and anime are checked in the background while MAN is open.</source>
+            <translation>Tinitingnan sa background ang mga naka-save na comic, nobela at anime habang bukas ang MAN.</translation>
         </message>
         <message>
             <source>Notify me about new chapters and episodes</source>
             <translation>Abisuhan ako sa mga bagong kabanata at episode</translation>
         </message>
         <message>
-            <source>Android is not showing SCANCORE's notifications</source>
-            <translation>Hindi ipinapakita ng Android ang mga notification ng SCANCORE</translation>
+            <source>Android is not showing MAN's notifications</source>
+            <translation>Hindi ipinapakita ng Android ang mga notification ng MAN</translation>
         </message>
         <message>
-            <source>Allow them, or switch them back on in Android's settings for SCANCORE.</source>
-            <translation>Payagan ang mga ito, o buksan muli sa settings ng Android para sa SCANCORE.</translation>
+            <source>Allow them, or switch them back on in Android's settings for MAN.</source>
+            <translation>Payagan ang mga ito, o buksan muli sa settings ng Android para sa MAN.</translation>
         </message>
         <message>
             <source>Skip series not due a chapter yet</source>
@@ -6511,6 +6527,10 @@
         <message>
             <source>Rename, reorder or hide any list, and add your own. A hidden list's series stay on it and under All. Reading, Plan to read, On hold, Completed and Dropped keep their meaning for trackers and backups whatever they are called.</source>
             <translation>Palitan ang pangalan, ayusin, o itago ang anumang listahan, at magdagdag ng sarili mo. Nananatili roon at sa Lahat ang mga serye ng nakatagong listahan. Pinapanatili ng Pagbabasa, Balak basahin, Naka-hold, Natapos at Itinigil ang kahulugan nila para sa mga tracker at backup, anuman ang pangalan nila.</translation>
+        </message>
+        <message>
+            <source>Saved comics, novels and shows are checked in the background while MAN is open.</source>
+            <translation>Sinusuri ang mga naka-save na komiks, nobela at palabas sa background habang bukas ang MAN.</translation>
         </message>
     </context>
     <context>
@@ -6528,15 +6548,15 @@
             <translation>Isara</translation>
         </message>
         <message>
-            <source>SCANCORE is built with this open-source software. Choose one to read its licence.</source>
-            <translation>Binuo ang SCANCORE gamit ang open-source na software na ito. Pumili ng isa para basahin ang lisensya nito.</translation>
+            <source>MAN is built with this open-source software. Choose one to read its licence.</source>
+            <translation>Binuo ang MAN gamit ang open-source na software na ito. Pumili ng isa para basahin ang lisensya nito.</translation>
         </message>
     </context>
     <context>
         <name>LockScreen</name>
         <message>
-            <source>SCANCORE is locked</source>
-            <translation>Naka-lock ang SCANCORE</translation>
+            <source>MAN is locked</source>
+            <translation>Naka-lock ang MAN</translation>
         </message>
         <message>
             <source>Too many tries. Try again in %1 s.</source>
@@ -6625,20 +6645,20 @@
             <translation>Gamitin ang theme na ito?</translation>
         </message>
         <message>
-            <source> replaces your custom theme and switches SCANCORE to it.</source>
-            <translation> ang papalit sa custom theme mo at ililipat dito ang SCANCORE.</translation>
+            <source> replaces your custom theme and switches MAN to it.</source>
+            <translation> ang papalit sa custom theme mo at ililipat dito ang MAN.</translation>
         </message>
         <message>
             <source>Use theme</source>
             <translation>Gamitin ang theme</translation>
         </message>
         <message>
-            <source>Let SCANCORE run in the background?</source>
-            <translation>Hayaang tumakbo ang SCANCORE sa background?</translation>
+            <source>Let MAN run in the background?</source>
+            <translation>Hayaang tumakbo ang MAN sa background?</translation>
         </message>
         <message>
-            <source>Android's battery optimisation closes SCANCORE soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops. Android will ask you to allow it; you can change it later in Settings → Library.</source>
-            <translation>Isinasara ng battery optimisation ng Android ang SCANCORE ilang sandali pagkaalis mo, kaya hindi natitingnan ang bagong kabanata, humihinto ang mga download at ang pagbasa nang malakas. Hihingi ng pahintulot ang Android; puwede mo itong baguhin sa Settings → Library.</translation>
+            <source>Android's battery optimisation closes MAN soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops. Android will ask you to allow it; you can change it later in Settings → Library.</source>
+            <translation>Isinasara ng battery optimisation ng Android ang MAN ilang sandali pagkaalis mo, kaya hindi natitingnan ang bagong kabanata, humihinto ang mga download at ang pagbasa nang malakas. Hihingi ng pahintulot ang Android; puwede mo itong baguhin sa Settings → Library.</translation>
         </message>
         <message>
             <source>Allow</source>
@@ -7060,8 +7080,8 @@
             <translation>Maghanap ng kanta</translation>
         </message>
         <message>
-            <source>Add a repository of music extensions in Extensions, then install one. SCANCORE doesn't come with any.</source>
-            <translation>Magdagdag ng repository ng music extension sa Extensions, saka mag-install ng isa. Walang kasamang extension ang SCANCORE.</translation>
+            <source>Add a repository of music extensions in Extensions, then install one. MAN doesn't come with any.</source>
+            <translation>Magdagdag ng repository ng music extension sa Extensions, saka mag-install ng isa. Walang kasamang extension ang MAN.</translation>
         </message>
         <message>
             <source>These extensions have no list of their own; search them above.</source>
@@ -7075,8 +7095,8 @@
     <context>
         <name>NativePlayer</name>
         <message>
-            <source>This copy of SCANCORE has no video player for anime from extensions.</source>
-            <translation>Walang video player ang kopyang ito ng SCANCORE para sa anime mula sa extension.</translation>
+            <source>This copy of MAN has no video player for anime from extensions.</source>
+            <translation>Walang video player ang kopyang ito ng MAN para sa anime mula sa extension.</translation>
         </message>
         <message>
             <source>Play</source>
@@ -7197,6 +7217,10 @@
         <message>
             <source>Sharpen (Anime4K)</source>
             <translation>Patalasin (Anime4K)</translation>
+        </message>
+        <message>
+            <source>This copy of MAN has no video player for shows from extensions.</source>
+            <translation>Ang kopyang ito ng MAN ay walang video player para sa mga palabas mula sa mga extension.</translation>
         </message>
     </context>
     <context>
@@ -8063,8 +8087,8 @@
             <translation>Pindutin ang Ctrl+K para hanapin ang lahat o pumunta kahit saan.</translation>
         </message>
         <message>
-            <source>Add series to your library and SCANCORE checks them for new chapters.</source>
-            <translation>Magdagdag ng serye sa library mo at titingnan ng SCANCORE kung may bagong kabanata.</translation>
+            <source>Add series to your library and MAN checks them for new chapters.</source>
+            <translation>Magdagdag ng serye sa library mo at titingnan ng MAN kung may bagong kabanata.</translation>
         </message>
         <message>
             <source>Download chapters to read without a connection.</source>
@@ -8079,8 +8103,8 @@
             <translation>Magsimulang mag-explore</translation>
         </message>
         <message>
-            <source>This is optional. SCANCORE comes with its own built-in sources for comics, novels and anime, so you can skip this step and add a repository later if you want more.</source>
-            <translation>Opsyonal ito. May sariling built-in na sources ang SCANCORE para sa comics, nobela at anime, kaya puwede mong laktawan ang hakbang na ito at magdagdag ng repository mamaya kung gusto mo pa.</translation>
+            <source>This is optional. MAN comes with its own built-in sources for comics, novels and anime, so you can skip this step and add a repository later if you want more.</source>
+            <translation>Opsyonal ito. May sariling built-in na sources ang MAN para sa comics, nobela at anime, kaya puwede mong laktawan ang hakbang na ito at magdagdag ng repository mamaya kung gusto mo pa.</translation>
         </message>
         <message>
             <source>Reading comics</source>
@@ -8115,8 +8139,8 @@
             <translation>Kapag may bagong kabanata o episode ang mga serye sa library mo.</translation>
         </message>
         <message>
-            <source>News from SCANCORE</source>
-            <translation>Balita mula sa SCANCORE</translation>
+            <source>News from MAN</source>
+            <translation>Balita mula sa MAN</translation>
         </message>
         <message>
             <source>Announcements from scancore.onl.</source>
@@ -8187,8 +8211,8 @@
             <translation>Laktawan</translation>
         </message>
         <message>
-            <source>Close the welcome and start using SCANCORE</source>
-            <translation>Isara ang welcome at simulang gamitin ang SCANCORE</translation>
+            <source>Close the welcome and start using MAN</source>
+            <translation>Isara ang welcome at simulang gamitin ang MAN</translation>
         </message>
         <message>
             <source>not now</source>
@@ -8311,8 +8335,8 @@
             <translation>Kasama sa backup ang mga extension at repository na pinagmulan ng iyong mga serye, para magbukas sila sa parehong mga source.</translation>
         </message>
         <message>
-            <source>SCANCORE comes with its own sources for comics, novels and anime. If you have a link to an extension repository, it can go here; the Extensions page takes one any time.</source>
-            <translation>May sariling source ang SCANCORE para sa komiks, nobela at anime. Kung may link ka sa isang extension repository, puwede itong ilagay dito; tinatanggap din ito ng Extensions page kahit kailan.</translation>
+            <source>MAN comes with its own sources for comics, novels and anime. If you have a link to an extension repository, it can go here; the Extensions page takes one any time.</source>
+            <translation>May sariling source ang MAN para sa komiks, nobela at anime. Kung may link ka sa isang extension repository, puwede itong ilagay dito; tinatanggap din ito ng Extensions page kahit kailan.</translation>
         </message>
         <message>
             <source>Glass</source>
@@ -8363,8 +8387,8 @@
             <translation>Mag-sign in o gumawa ng account</translation>
         </message>
         <message>
-            <source>New chapters of what you follow, and news from SCANCORE.</source>
-            <translation>Mga bagong kabanata ng sinusubaybayan mo, at balita mula sa SCANCORE.</translation>
+            <source>New chapters of what you follow, and news from MAN.</source>
+            <translation>Mga bagong kabanata ng sinusubaybayan mo, at balita mula sa MAN.</translation>
         </message>
         <message>
             <source>New chapters and episodes</source>
@@ -8775,8 +8799,8 @@
             <translation>Ibahagi</translation>
         </message>
         <message>
-            <source>Watch %1 with me in SCANCORE: join the party with the code %2</source>
-            <translation>Panoorin natin ang %1 sa SCANCORE: sumali sa party gamit ang code na %2</translation>
+            <source>Watch %1 with me in MAN: join the party with the code %2</source>
+            <translation>Panoorin natin ang %1 sa MAN: sumali sa party gamit ang code na %2</translation>
         </message>
         <message>
             <source>Watch party</source>
@@ -8872,8 +8896,8 @@
             <translation>App lock</translation>
         </message>
         <message>
-            <source>Ask for a PIN when SCANCORE starts and after it has been away for a while.</source>
-            <translation>Humingi ng PIN kapag nagsimula ang SCANCORE at pagkatapos itong mawala nang ilang sandali.</translation>
+            <source>Ask for a PIN when MAN starts and after it has been away for a while.</source>
+            <translation>Humingi ng PIN kapag nagsimula ang MAN at pagkatapos itong mawala nang ilang sandali.</translation>
         </message>
         <message>
             <source> Fingerprint or face can unlock it too.</source>
@@ -8908,8 +8932,8 @@
             <translation>I-lock ulit</translation>
         </message>
         <message>
-            <source>After SCANCORE has been in the background this long.</source>
-            <translation>Pagkatapos maging nasa background ang SCANCORE nang ganito katagal.</translation>
+            <source>After MAN has been in the background this long.</source>
+            <translation>Pagkatapos maging nasa background ang MAN nang ganito katagal.</translation>
         </message>
         <message>
             <source>Only when it starts</source>
@@ -9142,8 +9166,8 @@
             <translation>Folder ito ng mga serye: piliin ito sa Seksiyon sa mga filter ng source na ito para makita sila.</translation>
         </message>
         <message>
-            <source>This folder has no comics SCANCORE can read (CBZ, CBR, CB7, PDF or streamed pages). Books in EPUB are under Novels.</source>
-            <translation>Walang komiks sa folder na ito na mababasa ng SCANCORE (CBZ, CBR, CB7, PDF o stream na pahina). Nasa Nobela ang mga EPUB na libro.</translation>
+            <source>This folder has no comics MAN can read (CBZ, CBR, CB7, PDF or streamed pages). Books in EPUB are under Novels.</source>
+            <translation>Walang komiks sa folder na ito na mababasa ng MAN (CBZ, CBR, CB7, PDF o stream na pahina). Nasa Nobela ang mga EPUB na libro.</translation>
         </message>
         <message>
             <source>This book is not in EPUB.</source>
@@ -10317,8 +10341,8 @@
             <translation>Isara</translation>
         </message>
         <message>
-            <source>SCANCORE · MUSIC</source>
-            <translation>SCANCORE · MUSIC</translation>
+            <source>MAN · MUSIC</source>
+            <translation>MAN · MUSIC</translation>
         </message>
         <message>
             <source>Position</source>
@@ -10523,16 +10547,16 @@
             <translation>Ang theme</translation>
         </message>
         <message>
-            <source> is on. Restart SCANCORE to make the window see-through.</source>
-            <translation> ay naka-on. I-restart ang SCANCORE para maging see-through ang window.</translation>
+            <source> is on. Restart MAN to make the window see-through.</source>
+            <translation> ay naka-on. I-restart ang MAN para maging see-through ang window.</translation>
         </message>
         <message>
             <source> is on</source>
             <translation> ay naka-on</translation>
         </message>
         <message>
-            <source>SCANCORE does not open browser checks for its own site or your sync server.</source>
-            <translation>Hindi nagbubukas ang SCANCORE ng browser check para sa sarili nitong site o sa iyong sync server.</translation>
+            <source>MAN does not open browser checks for its own site or your sync server.</source>
+            <translation>Hindi nagbubukas ang MAN ng browser check para sa sarili nitong site o sa iyong sync server.</translation>
         </message>
         <message>
             <source>Popular ongoing</source>
@@ -10592,8 +10616,8 @@
             <translation>Wala pa: lalabas dito ang binabasa at pinapanood mo.</translation>
         </message>
         <message>
-            <source>Open SCANCORE</source>
-            <translation>Buksan ang SCANCORE</translation>
+            <source>Open MAN</source>
+            <translation>Buksan ang MAN</translation>
         </message>
         <message>
             <source>1 new chapter</source>
@@ -11052,8 +11076,8 @@
             <translation>%1 kabanata</translation>
         </message>
         <message>
-            <source>Added to your library. SCANCORE checks it for new chapters.</source>
-            <translation>Naidagdag sa library mo. Titingnan ito ng SCANCORE para sa mga bagong chapter.</translation>
+            <source>Added to your library. MAN checks it for new chapters.</source>
+            <translation>Naidagdag sa library mo. Titingnan ito ng MAN para sa mga bagong chapter.</translation>
         </message>
         <message>
             <source>View</source>
@@ -11290,8 +11314,8 @@
             <translation>Mga source</translation>
         </message>
         <message>
-            <source>The sites SCANCORE reads from</source>
-            <translation>Ang mga site na binabasa ng SCANCORE</translation>
+            <source>The sites MAN reads from</source>
+            <translation>Ang mga site na binabasa ng MAN</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -11502,8 +11526,8 @@
             <translation> account</translation>
         </message>
         <message>
-            <source>SCANCORE </source>
-            <translation>SCANCORE </translation>
+            <source>MAN </source>
+            <translation>MAN </translation>
         </message>
         <message>
             <source> · Medium Dev</source>
@@ -11774,8 +11798,8 @@
             <translation>Mga source</translation>
         </message>
         <message>
-            <source>The sites SCANCORE reads from</source>
-            <translation>Ang mga site na binabasa ng SCANCORE</translation>
+            <source>The sites MAN reads from</source>
+            <translation>Ang mga site na binabasa ng MAN</translation>
         </message>
         <message>
             <source>Sources updated to version </source>
@@ -11822,8 +11846,8 @@
             <translation>Magdagdag ng repository</translation>
         </message>
         <message>
-            <source>Paste a repository link, or open one from a repository's page with SCANCORE.</source>
-            <translation>Mag-paste ng link ng repository, o buksan ito mula sa pahina ng repository gamit ang SCANCORE.</translation>
+            <source>Paste a repository link, or open one from a repository's page with MAN.</source>
+            <translation>Mag-paste ng link ng repository, o buksan ito mula sa pahina ng repository gamit ang MAN.</translation>
         </message>
         <message>
             <source>Add</source>
@@ -11834,8 +11858,8 @@
             <translation>Awtomatikong i-update ang mga extension</translation>
         </message>
         <message>
-            <source>Installs updates signed by keys you already trust when SCANCORE checks its repositories.</source>
-            <translation>Ini-install ang mga update na naka-sign ng mga key na pinagkakatiwalaan mo na kapag tinitingnan ng SCANCORE ang mga repository nito.</translation>
+            <source>Installs updates signed by keys you already trust when MAN checks its repositories.</source>
+            <translation>Ini-install ang mga update na naka-sign ng mga key na pinagkakatiwalaan mo na kapag tinitingnan ng MAN ang mga repository nito.</translation>
         </message>
         <message>
             <source>On this device</source>
@@ -11862,8 +11886,8 @@
             <translation>Magdagdag ng folder</translation>
         </message>
         <message>
-            <source>Nothing is copied: SCANCORE reads the files where they are.</source>
-            <translation>Walang kinokopya: binabasa ng SCANCORE ang mga file kung nasaan sila.</translation>
+            <source>Nothing is copied: MAN reads the files where they are.</source>
+            <translation>Walang kinokopya: binabasa ng MAN ang mga file kung nasaan sila.</translation>
         </message>
         <message>
             <source>Add folder</source>
@@ -11886,8 +11910,8 @@
             <translation>Listahan ng source</translation>
         </message>
         <message>
-            <source>Site addresses and availability come from the SCANCORE repository, so a moved or broken site can be fixed without a new release.</source>
-            <translation>Galing sa SCANCORE repository ang mga address at availability ng site, kaya maaayos ang lumipat o sirang site nang walang bagong release.</translation>
+            <source>Site addresses and availability come from the MAN repository, so a moved or broken site can be fixed without a new release.</source>
+            <translation>Galing sa MAN repository ang mga address at availability ng site, kaya maaayos ang lumipat o sirang site nang walang bagong release.</translation>
         </message>
         <message>
             <source>Version </source>
@@ -11942,8 +11966,8 @@
             <translation>Naka-install. Dito tumatakbo ang mga extension mula sa mga repository na idinagdag mo.</translation>
         </message>
         <message>
-            <source>About 100 MB. Needed to run extensions on this computer; SCANCORE downloads it into the app data folder.</source>
-            <translation>Mga 100 MB. Kailangan para patakbuhin ang mga extension sa computer na ito; dina-download ito ng SCANCORE sa data folder ng app.</translation>
+            <source>About 100 MB. Needed to run extensions on this computer; MAN downloads it into the app data folder.</source>
+            <translation>Mga 100 MB. Kailangan para patakbuhin ang mga extension sa computer na ito; dina-download ito ng MAN sa data folder ng app.</translation>
         </message>
         <message>
             <source>Install</source>
@@ -12126,8 +12150,8 @@
             <translation>Lahat sa isang grid</translation>
         </message>
         <message>
-            <source>Extensions come from repositories you add. SCANCORE has none of its own.</source>
-            <translation>Galing ang mga extension sa mga repository na idinagdag mo. Walang sariling repository ang SCANCORE.</translation>
+            <source>Extensions come from repositories you add. MAN has none of its own.</source>
+            <translation>Galing ang mga extension sa mga repository na idinagdag mo. Walang sariling repository ang MAN.</translation>
         </message>
         <message>
             <source>Pick them from “More sources” on the Novels page; pasted book links from any of them open directly.</source>
@@ -12279,8 +12303,8 @@
             <translation>Backup</translation>
         </message>
         <message>
-            <source>Restoring replaces what is on this device when SCANCORE next starts.</source>
-            <translation>Papalitan ng pag-restore ang laman ng device na ito sa susunod na pagbukas ng SCANCORE.</translation>
+            <source>Restoring replaces what is on this device when MAN next starts.</source>
+            <translation>Papalitan ng pag-restore ang laman ng device na ito sa susunod na pagbukas ng MAN.</translation>
         </message>
         <message>
             <source>Back up everything</source>
@@ -12299,8 +12323,8 @@
             <translation>I-restore</translation>
         </message>
         <message>
-            <source>SCANCORE backup (*.scancore)</source>
-            <translation>Backup ng SCANCORE (*.scancore)</translation>
+            <source>MAN backup (*.scancore)</source>
+            <translation>Backup ng MAN (*.scancore)</translation>
         </message>
         <message>
             <source>Backup saved</source>
@@ -12313,6 +12337,10 @@
         <message>
             <source>Covers and pages you have viewed, kept so they load instantly next time. The oldest are removed first when it is full. Covers of your library and of what you read lately are kept apart and stay.</source>
             <translation>Mga cover at pahinang nakita mo, itinatabi para mabilis mag-load sa susunod. Inaalis muna ang pinakaluma kapag puno na. Hiwalay na itinatabi at nananatili ang mga cover ng library mo at ng mga kamakailang binasa mo.</translation>
+        </message>
+        <message>
+            <source>Your library, history, reading positions and settings in a MAN backup. Downloaded media files are stored separately.</source>
+            <translation>Ang iyong library, history, mga posisyon sa pagbasa at mga setting sa isang backup ng MAN. Hiwa-hiwalay na naka-store ang mga na-download na media file.</translation>
         </message>
     </context>
     <context>
@@ -12441,8 +12469,8 @@
             <translation>Pagkatapos ng %1, ituloy mula %2</translation>
         </message>
         <message>
-            <source>From SCANCORE's list</source>
-            <translation>Mula sa listahan ng SCANCORE</translation>
+            <source>From MAN's list</source>
+            <translation>Mula sa listahan ng MAN</translation>
         </message>
         <message>
             <source>Suggested by readers</source>
@@ -12726,8 +12754,8 @@
             <translation>Makita ang desktop mo sa window.</translation>
         </message>
         <message>
-            <source>Takes effect when SCANCORE restarts.</source>
-            <translation>Magkakabisa kapag nag-restart ang SCANCORE.</translation>
+            <source>Takes effect when MAN restarts.</source>
+            <translation>Magkakabisa kapag nag-restart ang MAN.</translation>
         </message>
         <message>
             <source>See your desktop through the window. Takes effect after a restart.</source>
@@ -12746,8 +12774,8 @@
             <translation>Background</translation>
         </message>
         <message>
-            <source>PNG, JPEG, GIF or WebP, up to 40 MB. SCANCORE keeps its own copy. Animated backgrounds pause while a reader or the player is open.</source>
-            <translation>PNG, JPEG, GIF o WebP, hanggang 40 MB. May sariling kopya ang SCANCORE. Humihinto ang gumagalaw na background habang bukas ang reader o player.</translation>
+            <source>PNG, JPEG, GIF or WebP, up to 40 MB. MAN keeps its own copy. Animated backgrounds pause while a reader or the player is open.</source>
+            <translation>PNG, JPEG, GIF o WebP, hanggang 40 MB. May sariling kopya ang MAN. Humihinto ang gumagalaw na background habang bukas ang reader o player.</translation>
         </message>
         <message>
             <source>Background picture</source>
@@ -12810,8 +12838,8 @@
             <translation>Gallery</translation>
         </message>
         <message>
-            <source>the themes folder of the SCANCORE repository.</source>
-            <translation>ang themes folder ng SCANCORE repository.</translation>
+            <source>the themes folder of the MAN repository.</source>
+            <translation>ang themes folder ng MAN repository.</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -12874,8 +12902,8 @@
             <translation>Lahat ng file (*)</translation>
         </message>
         <message>
-            <source>SCANCORE theme (*.sct)</source>
-            <translation>SCANCORE theme (*.sct)</translation>
+            <source>MAN theme (*.sct)</source>
+            <translation>MAN theme (*.sct)</translation>
         </message>
         <message>
             <source>Saved </source>
@@ -12929,8 +12957,8 @@
             <translation>Mag-sign in sa pahinang bumukas, saka i-paste ang token na ipinapakita nito.</translation>
         </message>
         <message>
-            <source>Waiting for you to allow SCANCORE on the page that opened…</source>
-            <translation>Hinihintay mong payagan ang SCANCORE sa pahinang bumukas…</translation>
+            <source>Waiting for you to allow MAN on the page that opened…</source>
+            <translation>Hinihintay mong payagan ang MAN sa pahinang bumukas…</translation>
         </message>
         <message>
             <source>Waiting for you to sign in on the page that opened…</source>
@@ -12973,12 +13001,12 @@
             <translation>Gamitin ang sign-in</translation>
         </message>
         <message>
-            <source>%1 signed SCANCORE out, so progress is not reaching it. Connect again.</source>
-            <translation>Ini-sign out ng %1 ang SCANCORE, kaya hindi nakakarating doon ang progreso. Ikonekta ulit.</translation>
+            <source>%1 signed MAN out, so progress is not reaching it. Connect again.</source>
+            <translation>Ini-sign out ng %1 ang MAN, kaya hindi nakakarating doon ang progreso. Ikonekta ulit.</translation>
         </message>
         <message>
-            <source>Sign in to AniList and allow SCANCORE; this closes by itself.</source>
-            <translation>Mag-sign in sa AniList at payagan ang SCANCORE; kusang magsasara ito.</translation>
+            <source>Sign in to AniList and allow MAN; this closes by itself.</source>
+            <translation>Mag-sign in sa AniList at payagan ang MAN; kusang magsasara ito.</translation>
         </message>
         <message>
             <source>Connect again</source>
@@ -13244,8 +13272,8 @@
     <context>
         <name>UpdateBanner</name>
         <message>
-            <source>SCANCORE </source>
-            <translation>SCANCORE </translation>
+            <source>MAN </source>
+            <translation>MAN </translation>
         </message>
         <message>
             <source> is ready</source>
@@ -13276,8 +13304,8 @@
             <translation>Mamaya</translation>
         </message>
         <message>
-            <source>SCANCORE %1 is installed in another folder</source>
-            <translation>Naka-install ang SCANCORE %1 sa ibang folder</translation>
+            <source>MAN %1 is installed in another folder</source>
+            <translation>Naka-install ang MAN %1 sa ibang folder</translation>
         </message>
         <message>
             <source>This copy is %1. Open the new one; you can uninstall this one after.</source>
@@ -13370,8 +13398,8 @@
             <translation>Mga built-in na server</translation>
         </message>
         <message>
-            <source>The player SCANCORE has without extensions</source>
-            <translation>Ang player ng SCANCORE kahit walang extension</translation>
+            <source>The player MAN has without extensions</source>
+            <translation>Ang player ng MAN kahit walang extension</translation>
         </message>
         <message>
             <source>Back</source>
@@ -13469,32 +13497,32 @@
             <translation>Itinuloy sa </translation>
         </message>
         <message>
-            <source>This copy of SCANCORE cannot play this video</source>
-            <translation>Hindi ma-play ng kopyang ito ng SCANCORE ang video na ito</translation>
+            <source>This copy of MAN cannot play this video</source>
+            <translation>Hindi ma-play ng kopyang ito ng MAN ang video na ito</translation>
         </message>
         <message>
             <source>Its built-in browser lacks the H.264 video codec. Watch this episode in your browser, or use </source>
             <translation>Walang H.264 video codec ang built-in na browser nito. Panoorin ang episode na ito sa browser mo, o gamitin ang </translation>
         </message>
         <message>
-            <source>the SCANCORE Flatpak or your distribution's package, which include it.</source>
-            <translation>ang SCANCORE Flatpak o ang package ng distribution mo, na mayroon nito.</translation>
+            <source>the MAN Flatpak or your distribution's package, which include it.</source>
+            <translation>ang MAN Flatpak o ang package ng distribution mo, na mayroon nito.</translation>
         </message>
         <message>
             <source>Open in browser</source>
             <translation>Buksan sa browser</translation>
         </message>
         <message>
-            <source>Get SCANCORE</source>
-            <translation>Kunin ang SCANCORE</translation>
+            <source>Get MAN</source>
+            <translation>Kunin ang MAN</translation>
         </message>
         <message>
             <source>Looking for %1 on your anime sources…</source>
             <translation>Hinahanap ang %1 sa mga anime source mo…</translation>
         </message>
         <message>
-            <source>This build of SCANCORE has no embedded browser, which the ReAnime player needs.</source>
-            <translation>Walang naka-embed na browser ang build na ito ng SCANCORE, na kailangan ng ReAnime player.</translation>
+            <source>This build of MAN has no embedded browser, which the ReAnime player needs.</source>
+            <translation>Walang naka-embed na browser ang build na ito ng MAN, na kailangan ng ReAnime player.</translation>
         </message>
         <message>
             <source>Try again</source>
@@ -13581,8 +13609,8 @@
             <translation>Iba pa…</translation>
         </message>
         <message>
-            <source>Keep SCANCORE open while it plays there: the video comes through it.</source>
-            <translation>Panatilihing bukas ang SCANCORE habang nagpe-play doon: dumadaan dito ang video.</translation>
+            <source>Keep MAN open while it plays there: the video comes through it.</source>
+            <translation>Panatilihing bukas ang MAN habang nagpe-play doon: dumadaan dito ang video.</translation>
         </message>
         <message>
             <source>The party is over.</source>
@@ -13804,8 +13832,8 @@
             <translation>%2 %1</translation>
         </message>
         <message>
-            <source>SCANCORE Wrapped </source>
-            <translation>SCANCORE Wrapped </translation>
+            <source>MAN Wrapped </source>
+            <translation>MAN Wrapped </translation>
         </message>
         <message>
             <source>Close</source>
@@ -13936,8 +13964,8 @@
             <translation>ang unang seryeng may natapos ka, noong </translation>
         </message>
         <message>
-            <source>My %1 in SCANCORE</source>
-            <translation>Ang %1 ko sa SCANCORE</translation>
+            <source>My %1 in MAN</source>
+            <translation>Ang %1 ko sa MAN</translation>
         </message>
         <message>
             <source>Top series</source>
@@ -14391,8 +14419,8 @@
             <translation>Lalabas dito ang mga kabanatang natapos mo at oras na ginugol sa pagbabasa at panonood.</translation>
         </message>
         <message>
-            <source> in SCANCORE</source>
-            <translation> sa SCANCORE</translation>
+            <source> in MAN</source>
+            <translation> sa MAN</translation>
         </message>
         <message>
             <source>You spent </source>
@@ -14496,8 +14524,8 @@
     <context>
         <name>sc::App</name>
         <message>
-            <source>SCANCORE %1 is available</source>
-            <translation>Available na ang SCANCORE %1</translation>
+            <source>MAN %1 is available</source>
+            <translation>Available na ang MAN %1</translation>
         </message>
         <message>
             <source>See what is new and update.</source>
@@ -14574,8 +14602,8 @@
     <context>
         <name>sc::Lock</name>
         <message>
-            <source>Unlock SCANCORE</source>
-            <translation>I-unlock ang SCANCORE</translation>
+            <source>Unlock MAN</source>
+            <translation>I-unlock ang MAN</translation>
         </message>
         <message>
             <source>Use PIN</source>
@@ -15650,6 +15678,24 @@
         <message>
             <source>Unpin</source>
             <translation>I-unpin</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfilesSettings</name>
+        <message>
+            <source>Each profile has its own library, progress, history, settings, sync account and site sign-ins. Extensions are shared. Switching starts MAN again.</source>
+            <translation>Bawat profile ay may sariling library, progress, history, setting, sync account at pag-sign in sa site. Magkakasama ang mga extension. Kapag nagpalit, magsisimulang muli ang MAN.</translation>
+        </message>
+        <message>
+            <source> On this device MAN closes, and opens on the new profile.</source>
+            <translation> Sa device na ito, magsasara ang MAN at magbubukas sa bagong profile.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundCloudHub</name>
+        <message>
+            <source>Enter the eight digits from your browser. This session ends when you close MAN.</source>
+            <translation>Ilagay ang walong digit mula sa iyong browser. Magtatapos ang session na ito kapag isinara mo ang MAN.</translation>
         </message>
     </context>
 </TS>

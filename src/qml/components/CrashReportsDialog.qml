@@ -55,7 +55,7 @@ Dialog {
         spacing: 14
         Text {
             width: parent.width
-            text: dialog.afterCrash ? qsTr("SCANCORE closed unexpectedly") : dialog.file ? qsTr("Crash report")
+            text: dialog.afterCrash ? qsTr("MAN closed unexpectedly") : dialog.file ? qsTr("Crash report")
                 : dialog.diagnosticsPreview ? qsTr("Diagnostics") : qsTr("Crash reports and diagnostics")
             color: Theme.text
             font.family: Theme.fontDisplay
@@ -66,7 +66,7 @@ Dialog {
         Text {
             width: parent.width
             text: dialog.text ? qsTr("Review the text below before sharing it.")
-                : qsTr("Reports from times SCANCORE closed unexpectedly. Diagnostics hold the app's recent log, for problems that are not crashes.")
+                : qsTr("Reports from times MAN closed unexpectedly. Diagnostics hold the app's recent log, for problems that are not crashes.")
             color: Theme.textMuted
             font.family: Theme.fontSans
             font.pixelSize: Theme.textSm
@@ -142,7 +142,7 @@ Dialog {
                 text: App.platform === "android" ? qsTr("Share") : qsTr("Copy")
                 iconName: App.platform === "android" ? "external-link" : "copy"
                 variant: "primary"
-                onClicked: dialog.send(dialog.text, dialog.file ? qsTr("SCANCORE crash report") : qsTr("SCANCORE diagnostics"))
+                onClicked: dialog.send(dialog.text, dialog.file ? qsTr("MAN crash report") : qsTr("MAN diagnostics"))
             }
             ScButton {
                 visible: dialog.file !== "" && !dialog.afterCrash

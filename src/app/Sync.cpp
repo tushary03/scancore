@@ -436,7 +436,7 @@ bool Sync::choosePosition(const QString &token, bool previous) {
 
 int Sync::merge(const QJsonObject &s, bool own) {
     if (s.value("format").toString() != QLatin1String("scancore-sync"))
-        throw Error(QStringLiteral("That is not a SCANCORE sync file."));
+        throw Error(QStringLiteral("That is not a MAN sync file."));
     const auto device = s.value("device").toObject().value("id").toString();
     if (device.isEmpty() || (device == Activity::deviceId() && !own))
         return 0;

@@ -2,7 +2,7 @@ import QtQuick
 import QtQuick.Controls.Basic
 import Scancore
 
-// Plays a video from an anime extension with SCANCORE's own player (libmpv,
+// Plays a video from an anime extension with MAN's own player (libmpv,
 // MpvPlayer), with controls along the bottom: play, episodes, seek, time,
 // volume, the settings panel (WatchPage's PlayerPanel, from
 // settingsSections()) and full screen. It shows the same face to WatchPage
@@ -465,7 +465,7 @@ Item {
             width: parent.width
             horizontalAlignment: Text.AlignHCenter
             wrapMode: Text.Wrap
-            text: !player.available ? qsTr("This copy of SCANCORE has no video player for shows from extensions.") : player.error
+            text: !player.available ? qsTr("This copy of MAN has no video player for shows from extensions.") : player.error
             color: "#d4d4d8"
             font.family: Theme.fontSans
             font.pixelSize: Theme.textMd

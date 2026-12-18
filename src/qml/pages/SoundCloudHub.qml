@@ -389,7 +389,7 @@ Item {
                     width: panel.width
                     visible: !hub.access || hub.pairing
                     wrapMode: Text.Wrap
-                    text: hub.pairing ? qsTr("Enter the eight digits from your browser. This session ends when you close SCANCORE.")
+                    text: hub.pairing ? qsTr("Enter the eight digits from your browser. This session ends when you close MAN.")
                         : qsTr("Sign in to search public tracks and listen to your SoundCloud likes.")
                 }
                 Flow {

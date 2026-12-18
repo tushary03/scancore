@@ -368,7 +368,7 @@ SettingsPane {
             title: qsTr("Window transparency")
             description: Customize.translucentWindow ? qsTr("See your desktop through the window.")
                 : (Number(Theme.customTheme.windowOpacity) < 1
-                   ? qsTr("Takes effect when SCANCORE restarts.") : qsTr("See your desktop through the window. Takes effect after a restart."))
+                   ? qsTr("Takes effect when MAN restarts.") : qsTr("See your desktop through the window. Takes effect after a restart."))
             Row {
                 spacing: 8
                 Level {
@@ -392,7 +392,7 @@ SettingsPane {
     SettingsGroup {
         visible: pane.custom
         title: qsTr("Background")
-        note: qsTr("PNG, JPEG, GIF or WebP, up to 40 MB. SCANCORE keeps its own copy. Animated backgrounds pause while a reader or the player is open.")
+        note: qsTr("PNG, JPEG, GIF or WebP, up to 40 MB. MAN keeps its own copy. Animated backgrounds pause while a reader or the player is open.")
 
         Item {
             width: parent.width
@@ -472,13 +472,13 @@ SettingsPane {
         }
     }
 
-    // Themes people shared in the SCANCORE repository.
+    // Themes people shared in the MAN repository.
     property var galleryTask: null
     Component.onCompleted: galleryTask = Customize.gallery()
     SettingsGroup {
         title: qsTr("Gallery")
         note: "Picking one makes it your custom theme; change it as you like afterwards. Share yours by adding its .sct file to "
-            + qsTr("the themes folder of the SCANCORE repository.")
+            + qsTr("the themes folder of the MAN repository.")
         Flow {
             x: 12
             width: parent.width - 24
@@ -633,7 +633,7 @@ SettingsPane {
         id: exportDialog
         fileMode: FileDialog.SaveFile
         defaultSuffix: "sct"
-        nameFilters: [qsTr("SCANCORE theme (*.sct)")]
+        nameFilters: [qsTr("MAN theme (*.sct)")]
         selectedFile: (Theme.customTheme.name || "scancore-theme").replace(/[^\w\- ]+/g, "").trim().replace(/\s+/g, "-").toLowerCase() + ".sct"
         onAccepted: {
             const theme = Object.assign({}, pane.custom ? Theme.customTheme : {},
@@ -644,7 +644,7 @@ SettingsPane {
     FileDialog {
         id: importDialog
         fileMode: FileDialog.OpenFile
-        nameFilters: [qsTr("SCANCORE theme (*.sct)"), qsTr("All files (*)")]
+        nameFilters: [qsTr("MAN theme (*.sct)"), qsTr("All files (*)")]
         onAccepted: pane.watch(Customize.importTheme(selectedFile), (theme) => { Router.applyTheme(theme); return "" })
     }
 

@@ -14,8 +14,8 @@ SettingsPane {
 
     SettingsGroup {
         title: qsTr("Who reads here")
-        note: qsTr("Each profile has its own library, progress, history, settings, sync account and site sign-ins. Extensions are shared. Switching starts SCANCORE again.")
-            + (Customize.canRestart ? "" : qsTr(" On this device SCANCORE closes, and opens on the new profile."))
+        note: qsTr("Each profile has its own library, progress, history, settings, sync account and site sign-ins. Extensions are shared. Switching starts MAN again.")
+            + (Customize.canRestart ? "" : qsTr(" On this device MAN closes, and opens on the new profile."))
         Repeater {
             model: Profiles.list
             delegate: SettingRow {

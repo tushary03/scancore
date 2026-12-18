@@ -52,7 +52,7 @@ Item {
                 anchors.verticalCenter: parent.verticalCenter
                 width: Math.min(implicitWidth, heading.width - 64)
                 elide: Text.ElideRight
-                text: retro.wide || !retro.what ? qsTr("SCANCORE · MUSIC") : "SCANCORE · " + retro.what.toUpperCase()
+                text: retro.wide || !retro.what ? qsTr("MAN · MUSIC") : "MAN · " + retro.what.toUpperCase()
                 color: Theme.text
                 font.family: Theme.fontSans
                 font.pixelSize: Theme.textSm

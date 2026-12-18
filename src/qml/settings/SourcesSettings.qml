@@ -5,7 +5,7 @@ import Scancore
 SettingsPane {
     id: pane
     title: qsTr("Sources")
-    subtitle: qsTr("The sites SCANCORE reads from")
+    subtitle: qsTr("The sites MAN reads from")
     iconName: "globe"
 
     // Every source's key, for the sources gone from under saved series.
@@ -141,7 +141,7 @@ SettingsPane {
     readonly property int extensionCount: { App.dependOn(Extensions.revision); return Extensions.installedCount() }
     SettingsGroup {
         title: qsTr("Extensions")
-        note: qsTr("Extensions come from repositories you add. SCANCORE has none of its own.")
+        note: qsTr("Extensions come from repositories you add. MAN has none of its own.")
         SettingRow {
             iconName: "puzzle"
             title: qsTr("Extensions")
@@ -154,7 +154,7 @@ SettingsPane {
         SettingRow {
             iconName: "plus"
             title: qsTr("Add a repository")
-            description: qsTr("Paste a repository link, or open one from a repository's page with SCANCORE.")
+            description: qsTr("Paste a repository link, or open one from a repository's page with MAN.")
             ScButton { text: qsTr("Add"); onClicked: Router.addRepository("") }
         }
         SettingRow {
@@ -174,7 +174,7 @@ SettingsPane {
         SettingRow {
             iconName: "refresh-cw"
             title: qsTr("Update extensions automatically")
-            description: qsTr("Installs updates signed by keys you already trust when SCANCORE checks its repositories.")
+            description: qsTr("Installs updates signed by keys you already trust when MAN checks its repositories.")
             Toggle { checked: App.settings.autoUpdateExtensions !== false; onToggled: App.setSetting("autoUpdateExtensions", checked) }
         }
     }
@@ -207,7 +207,7 @@ SettingsPane {
         SettingRow {
             iconName: "plus"
             title: pane.folders.length ? qsTr("Add another folder") : qsTr("Add a folder")
-            description: qsTr("Nothing is copied: SCANCORE reads the files where they are.")
+            description: qsTr("Nothing is copied: MAN reads the files where they are.")
             Row {
                 spacing: 8
                 ScButton { text: qsTr("Add folder"); iconName: "folder-open"; onClicked: localFolderDialog.open() }
@@ -239,7 +239,7 @@ SettingsPane {
             title: qsTr("Extensions runtime")
             description: Extensions.busyWith === "runtime" ? Extensions.status
                 : Extensions.runtimeInstalled ? qsTr("Installed. Extensions from the repositories you add run in it.")
-                : qsTr("About 100 MB. Needed to run extensions on this computer; SCANCORE downloads it into the app data folder.")
+                : qsTr("About 100 MB. Needed to run extensions on this computer; MAN downloads it into the app data folder.")
             Row {
                 spacing: 8
                 ScButton {

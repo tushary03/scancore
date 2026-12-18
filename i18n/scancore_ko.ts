@@ -80,8 +80,8 @@
             <translation>도움말 및 커뮤니티</translation>
         </message>
         <message>
-            <source>The SCANCORE website</source>
-            <translation>SCANCORE 웹사이트</translation>
+            <source>The MAN website</source>
+            <translation>MAN 웹사이트</translation>
         </message>
         <message>
             <source>Discord</source>
@@ -112,8 +112,8 @@
             <translation>라이선스</translation>
         </message>
         <message>
-            <source>The open-source software inside SCANCORE</source>
-            <translation>SCANCORE에 포함된 오픈 소스 소프트웨어</translation>
+            <source>The open-source software inside MAN</source>
+            <translation>MAN에 포함된 오픈 소스 소프트웨어</translation>
         </message>
         <message>
             <source>Keyboard shortcuts</source>
@@ -170,6 +170,10 @@
         <message>
             <source>To send to the developer when something goes wrong</source>
             <translation>문제가 생겼을 때 개발자에게 보내기 위한 것</translation>
+        </message>
+        <message>
+            <source>M: manga, manhwa, manhua &amp; music · A: anime · N: novels</source>
+            <translation>M: 일본 만화, 한국 만화, 중국 만화, 음악 · A: 애니메이션 · N: 소설</translation>
         </message>
     </context>
     <context>
@@ -267,8 +271,8 @@
             <translation>라이브러리와 읽기 진행 상황은 이 기기에 남습니다. 다시 로그인할 때까지 동기화가 멈춥니다.</translation>
         </message>
         <message>
-            <source>The SCANCORE sync server keeps your account, library, progress and activity on a computer, NAS or server of your own. </source>
-            <translation>SCANCORE 동기화 서버는 계정, 라이브러리, 진행 상황, 활동을 내 컴퓨터, NAS 또는 서버에 보관합니다. </translation>
+            <source>The MAN sync server keeps your account, library, progress and activity on a computer, NAS or server of your own. </source>
+            <translation>MAN 동기화 서버는 계정, 라이브러리, 진행 상황, 활동을 내 컴퓨터, NAS 또는 서버에 보관합니다. </translation>
         </message>
         <message>
             <source>Start it with one Docker command (see How to set it up), then enter its address and sign in here.</source>
@@ -355,8 +359,8 @@
             <translation>. 남아 있는 내용은 그대로 두므로 다른 기기는 사본을 유지합니다.</translation>
         </message>
         <message>
-            <source>Keep a SCANCORE folder on any WebDAV server, such as Nextcloud, ownCloud, Synology or Koofr. </source>
-            <translation>Nextcloud, ownCloud, Synology, Koofr 같은 WebDAV 서버에 SCANCORE 폴더를 두세요. </translation>
+            <source>Keep a MAN folder on any WebDAV server, such as Nextcloud, ownCloud, Synology or Koofr. </source>
+            <translation>Nextcloud, ownCloud, Synology, Koofr 같은 WebDAV 서버에 MAN 폴더를 두세요. </translation>
         </message>
         <message>
             <source>Every device you connect to it syncs with the others, no account needed.</source>
@@ -395,8 +399,8 @@
             <translation>Syncthing, Dropbox, OneDrive, iCloud Drive 또는 Nextcloud가 컴퓨터 간에 똑같이 유지하는 폴더를 선택하세요. </translation>
         </message>
         <message>
-            <source>SCANCORE keeps a small file for each device in it and reads the others&apos;.</source>
-            <translation>SCANCORE는 기기마다 작은 파일을 하나씩 두고 다른 기기의 파일을 읽습니다.</translation>
+            <source>MAN keeps a small file for each device in it and reads the others&apos;.</source>
+            <translation>MAN는 기기마다 작은 파일을 하나씩 두고 다른 기기의 파일을 읽습니다.</translation>
         </message>
         <message>
             <source>Choose folder</source>
@@ -598,8 +602,8 @@
             <translation>12개월</translation>
         </message>
         <message>
-            <source>Time counts while SCANCORE is in use: in a reader, playing an episode, or browsing. Chapters finished before time was kept come from your reading history.</source>
-            <translation>SCANCORE를 사용하는 동안 시간이 기록됩니다: 리더, 에피소드 재생, 둘러보기 중. 시간 기록 이전에 끝낸 챕터는 읽기 기록에서 가져옵니다.</translation>
+            <source>Time counts while MAN is in use: in a reader, playing an episode, or browsing. Chapters finished before time was kept come from your reading history.</source>
+            <translation>MAN를 사용하는 동안 시간이 기록됩니다: 리더, 에피소드 재생, 둘러보기 중. 시간 기록 이전에 끝낸 챕터는 읽기 기록에서 가져옵니다.</translation>
         </message>
         <message>
             <source>Friends</source>
@@ -811,8 +815,8 @@
             <translation>연결 중…</translation>
         </message>
         <message>
-            <source>Sign in and allow SCANCORE; this page closes by itself.</source>
-            <translation>로그인하고 SCANCORE를 허용하세요. 이 페이지는 자동으로 닫혀요.</translation>
+            <source>Sign in and allow MAN; this page closes by itself.</source>
+            <translation>로그인하고 MAN를 허용하세요. 이 페이지는 자동으로 닫혀요.</translation>
         </message>
     </context>
     <context>
@@ -1197,8 +1201,8 @@
             <translation>봤음: 안 본 것으로 표시</translation>
         </message>
         <message>
-            <source>Added to your library. SCANCORE checks it for new episodes.</source>
-            <translation>라이브러리에 추가했어요. SCANCORE가 새 에피소드를 확인해요.</translation>
+            <source>Added to your library. MAN checks it for new episodes.</source>
+            <translation>라이브러리에 추가했어요. MAN가 새 에피소드를 확인해요.</translation>
         </message>
         <message>
             <source>View</source>
@@ -1486,8 +1490,8 @@
             <translation>자막</translation>
         </message>
         <message>
-            <source>For SCANCORE's player. Subtitles with their own styling keep it, apart from the size.</source>
-            <translation>SCANCORE 플레이어용입니다. 자체 스타일이 있는 자막은 크기 외에는 그대로 유지됩니다.</translation>
+            <source>For MAN's player. Subtitles with their own styling keep it, apart from the size.</source>
+            <translation>MAN 플레이어용입니다. 자체 스타일이 있는 자막은 크기 외에는 그대로 유지됩니다.</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1622,8 +1626,8 @@
             <translation>제스처</translation>
         </message>
         <message>
-            <source>A tap shows or hides the controls. Brightness changes only while SCANCORE is open.</source>
-            <translation>탭하면 컨트롤을 표시하거나 숨깁니다. 밝기는 SCANCORE가 열려 있는 동안만 바뀝니다.</translation>
+            <source>A tap shows or hides the controls. Brightness changes only while MAN is open.</source>
+            <translation>탭하면 컨트롤을 표시하거나 숨깁니다. 밝기는 MAN가 열려 있는 동안만 바뀝니다.</translation>
         </message>
         <message>
             <source>Swipe for brightness, volume and seeking</source>
@@ -3063,8 +3067,8 @@
             <translation>시크릿 모드 켜기</translation>
         </message>
         <message>
-            <source>Lock SCANCORE</source>
-            <translation>SCANCORE 잠그기</translation>
+            <source>Lock MAN</source>
+            <translation>MAN 잠그기</translation>
         </message>
         <message>
             <source>Sync with scancore.onl</source>
@@ -3156,8 +3160,8 @@
             <translation>챕터나 에피소드를 끝내면 연결한 모든 트래커에서 진행이 올라갑니다. 애니메이션은 AniList 항목으로, 만화와 소설은 카탈로그 항목이나 제목으로 맞추며, 작품 페이지에서 직접 연결할 수도 있습니다.</translation>
         </message>
         <message>
-            <source>This copy of SCANCORE was built without AniList, MyAnimeList and Comick ids, so tracking is off. Official downloads have them.</source>
-            <translation>이 SCANCORE는 AniList, MyAnimeList, Comick ID 없이 빌드되어 트래킹이 꺼져 있습니다. 공식 다운로드에는 포함되어 있습니다.</translation>
+            <source>This copy of MAN was built without AniList, MyAnimeList and Comick ids, so tracking is off. Official downloads have them.</source>
+            <translation>이 MAN는 AniList, MyAnimeList, Comick ID 없이 빌드되어 트래킹이 꺼져 있습니다. 공식 다운로드에는 포함되어 있습니다.</translation>
         </message>
         <message>
             <source>Comics catalogue</source>
@@ -3196,8 +3200,8 @@
             <translation>Comick</translation>
         </message>
         <message>
-            <source>Keep your Comick library up to date, and bring it into SCANCORE.</source>
-            <translation>Comick 라이브러리를 최신으로 유지하고 SCANCORE로 가져옵니다.</translation>
+            <source>Keep your Comick library up to date, and bring it into MAN.</source>
+            <translation>Comick 라이브러리를 최신으로 유지하고 MAN로 가져옵니다.</translation>
         </message>
         <message>
             <source>Discord</source>
@@ -3514,8 +3518,8 @@
             <translation>복사했어요. Discord나 GitHub에서 개발자에게 보내는 메시지에 붙여 넣으세요.</translation>
         </message>
         <message>
-            <source>SCANCORE closed unexpectedly</source>
-            <translation>SCANCORE가 예기치 않게 종료되었어요</translation>
+            <source>MAN closed unexpectedly</source>
+            <translation>MAN가 예기치 않게 종료되었어요</translation>
         </message>
         <message>
             <source>Crash report</source>
@@ -3530,8 +3534,8 @@
             <translation>이 보고서를 개발자에게 보내면 문제 해결에 도움이 돼요. 앱 버전, 시스템, 멈춘 위치, 앱의 최근 로그가 담겨 있으며 라이브러리, 기록, 계정 정보는 없어요.</translation>
         </message>
         <message>
-            <source>Reports from times SCANCORE closed unexpectedly. Diagnostics hold the app's recent log, for problems that are not crashes.</source>
-            <translation>SCANCORE가 예기치 않게 종료된 때의 보고서예요. 진단 정보에는 앱의 최근 로그가 있어 충돌이 아닌 문제에 쓰여요.</translation>
+            <source>Reports from times MAN closed unexpectedly. Diagnostics hold the app's recent log, for problems that are not crashes.</source>
+            <translation>MAN가 예기치 않게 종료된 때의 보고서예요. 진단 정보에는 앱의 최근 로그가 있어 충돌이 아닌 문제에 쓰여요.</translation>
         </message>
         <message>
             <source>No crash reports. Good news.</source>
@@ -3550,8 +3554,8 @@
             <translation>복사</translation>
         </message>
         <message>
-            <source>SCANCORE crash report</source>
-            <translation>SCANCORE 충돌 보고서</translation>
+            <source>MAN crash report</source>
+            <translation>MAN 충돌 보고서</translation>
         </message>
         <message>
             <source>Report on GitHub</source>
@@ -3566,8 +3570,8 @@
             <translation>진단 정보 복사</translation>
         </message>
         <message>
-            <source>SCANCORE diagnostics</source>
-            <translation>SCANCORE 진단 정보</translation>
+            <source>MAN diagnostics</source>
+            <translation>MAN 진단 정보</translation>
         </message>
     </context>
     <context>
@@ -3830,8 +3834,8 @@
             <translation>폴더 열기</translation>
         </message>
         <message>
-            <source>Battery optimisation pauses downloads when you leave SCANCORE.</source>
-            <translation>SCANCORE를 떠나면 배터리 최적화가 다운로드를 멈춥니다.</translation>
+            <source>Battery optimisation pauses downloads when you leave MAN.</source>
+            <translation>MAN를 떠나면 배터리 최적화가 다운로드를 멈춥니다.</translation>
         </message>
         <message>
             <source>Allow</source>
@@ -4103,8 +4107,8 @@
             <translation>제거: </translation>
         </message>
         <message>
-            <source>Its sources disappear from SCANCORE. Series in your library stay, and come back when you install it again.</source>
-            <translation>해당 소스가 SCANCORE에서 사라집니다. 라이브러리의 작품은 남고 다시 설치하면 돌아옵니다.</translation>
+            <source>Its sources disappear from MAN. Series in your library stay, and come back when you install it again.</source>
+            <translation>해당 소스가 MAN에서 사라집니다. 라이브러리의 작품은 남고 다시 설치하면 돌아옵니다.</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -4119,8 +4123,8 @@
             <translation>”을(를) 제거할까요?</translation>
         </message>
         <message>
-            <source>Installed extensions stay installed, but they no longer get updates from it, and SCANCORE asks before trusting them again.</source>
-            <translation>설치된 확장 프로그램은 그대로 남지만 이 저장소의 업데이트는 더 이상 받지 않으며, SCANCORE가 다시 신뢰하기 전에 묻습니다.</translation>
+            <source>Installed extensions stay installed, but they no longer get updates from it, and MAN asks before trusting them again.</source>
+            <translation>설치된 확장 프로그램은 그대로 남지만 이 저장소의 업데이트는 더 이상 받지 않으며, MAN가 다시 신뢰하기 전에 묻습니다.</translation>
         </message>
         <message>
             <source>Trust </source>
@@ -4223,8 +4227,8 @@
             <translation>아직 저장소가 없습니다</translation>
         </message>
         <message>
-            <source>Extensions come from repositories that other people run. Have a repository link? Paste it here, or open it from the repository&apos;s page with SCANCORE.</source>
-            <translation>확장 프로그램은 다른 사람이 운영하는 저장소에서 옵니다. 저장소 링크가 있나요? 여기에 붙여 넣거나 저장소 페이지에서 SCANCORE로 여세요.</translation>
+            <source>Extensions come from repositories that other people run. Have a repository link? Paste it here, or open it from the repository&apos;s page with MAN.</source>
+            <translation>확장 프로그램은 다른 사람이 운영하는 저장소에서 옵니다. 저장소 링크가 있나요? 여기에 붙여 넣거나 저장소 페이지에서 MAN로 여세요.</translation>
         </message>
         <message>
             <source>Repository link</source>
@@ -4409,6 +4413,10 @@
         <message>
             <source>Sources</source>
             <translation>소스</translation>
+        </message>
+        <message>
+            <source>My MAN extensions</source>
+            <translation>내 MAN 확장 기능</translation>
         </message>
     </context>
     <context>
@@ -4604,8 +4612,8 @@
             <translation>라이브러리에서 목록 공유</translation>
         </message>
         <message>
-            <source>Anyone with the link sees it, and can add it all to their library in SCANCORE.</source>
-            <translation>링크가 있는 사람은 누구나 볼 수 있고, SCANCORE에서 전부 자신의 라이브러리에 추가할 수 있습니다.</translation>
+            <source>Anyone with the link sees it, and can add it all to their library in MAN.</source>
+            <translation>링크가 있는 사람은 누구나 볼 수 있고, MAN에서 전부 자신의 라이브러리에 추가할 수 있습니다.</translation>
         </message>
         <message>
             <source>Share</source>
@@ -4967,6 +4975,10 @@
             <source>Chapter %1</source>
             <translation>챕터 %1</translation>
         </message>
+        <message>
+            <source>Open MAN</source>
+            <translation>MAN 열기</translation>
+        </message>
     </context>
     <context>
         <name>InterfaceSettings</name>
@@ -4983,8 +4995,8 @@
             <translation>언어</translation>
         </message>
         <message>
-            <source>Help translate SCANCORE: the translations are the .ts files in the i18n folder of the repository.</source>
-            <translation>SCANCORE 번역을 도와주세요: 번역은 저장소 i18n 폴더의 .ts 파일입니다.</translation>
+            <source>Help translate MAN: the translations are the .ts files in the i18n folder of the repository.</source>
+            <translation>MAN 번역을 도와주세요: 번역은 저장소 i18n 폴더의 .ts 파일입니다.</translation>
         </message>
         <message>
             <source>Titles and chapter names stay as the sites write them.</source>
@@ -5203,8 +5215,8 @@
             <translation>시작</translation>
         </message>
         <message>
-            <source>Open SCANCORE on</source>
-            <translation>SCANCORE 시작 페이지</translation>
+            <source>Open MAN on</source>
+            <translation>MAN 시작 페이지</translation>
         </message>
         <message>
             <source>The page you see when the app starts.</source>
@@ -6093,8 +6105,8 @@
             <translation>%1에 아무것도 없습니다</translation>
         </message>
         <message>
-            <source>Open any comic, novel or anime and choose “Add to library” to keep it here. SCANCORE checks saved series for new chapters in the background.</source>
-            <translation>만화, 소설, 애니메이션을 열고 “라이브러리에 추가”를 고르면 여기에 보관됩니다. SCANCORE는 저장한 작품의 새 챕터를 백그라운드에서 확인합니다.</translation>
+            <source>Open any comic, novel or anime and choose “Add to library” to keep it here. MAN checks saved series for new chapters in the background.</source>
+            <translation>만화, 소설, 애니메이션을 열고 “라이브러리에 추가”를 고르면 여기에 보관됩니다. MAN는 저장한 작품의 새 챕터를 백그라운드에서 확인합니다.</translation>
         </message>
         <message>
             <source>Tap the heart on a saved series to keep it here.</source>
@@ -6229,6 +6241,10 @@
             <source>In Music, an anime's page or Now Playing, choose “Save to library” on a song to keep it here.</source>
             <translation>음악, 애니 페이지 또는 지금 재생 중에서 노래의 “라이브러리에 저장”을 선택하면 여기에 보관됩니다.</translation>
         </message>
+        <message>
+            <source>Open any comic, novel or show and choose “Add to library” to keep it here. MAN checks saved series for new chapters in the background.</source>
+            <translation>만화, 소설 또는 프로그램을 열고 ‘라이브러리에 추가’를 선택해 여기에 보관하세요. MAN이 저장한 시리즈의 새 회차를 백그라운드에서 확인합니다.</translation>
+        </message>
     </context>
     <context>
         <name>LibrarySettings</name>
@@ -6249,8 +6265,8 @@
             <translation>새 챕터 확인</translation>
         </message>
         <message>
-            <source>Saved comics and novels are checked in the background while SCANCORE is open.</source>
-            <translation>SCANCORE가 열려 있는 동안 저장한 만화와 소설을 백그라운드에서 확인합니다.</translation>
+            <source>Saved comics and novels are checked in the background while MAN is open.</source>
+            <translation>MAN가 열려 있는 동안 저장한 만화와 소설을 백그라운드에서 확인합니다.</translation>
         </message>
         <message>
             <source>Never</source>
@@ -6281,12 +6297,12 @@
             <translation>항상 알림에 표시되며, 이 옵션은 시스템 알림에도 보여 줍니다.</translation>
         </message>
         <message>
-            <source>Announcements from SCANCORE</source>
-            <translation>SCANCORE 공지</translation>
+            <source>Announcements from MAN</source>
+            <translation>MAN 공지</translation>
         </message>
         <message>
-            <source>News about SCANCORE from scancore.onl, in Notifications as soon as they are posted.</source>
-            <translation>scancore.onl의 SCANCORE 소식을 올라오는 즉시 알림에 표시합니다.</translation>
+            <source>News about MAN from scancore.onl, in Notifications as soon as they are posted.</source>
+            <translation>scancore.onl의 MAN 소식을 올라오는 즉시 알림에 표시합니다.</translation>
         </message>
         <message>
             <source>Which series are checked</source>
@@ -6369,12 +6385,12 @@
             <translation>업데이트 확인과 다운로드가 백그라운드에서 계속됩니다.</translation>
         </message>
         <message>
-            <source>Battery optimisation stops SCANCORE in the background</source>
-            <translation>배터리 최적화가 백그라운드에서 SCANCORE를 멈춥니다</translation>
+            <source>Battery optimisation stops MAN in the background</source>
+            <translation>배터리 최적화가 백그라운드에서 MAN를 멈춥니다</translation>
         </message>
         <message>
-            <source>SCANCORE can run in the background</source>
-            <translation>SCANCORE가 백그라운드에서 실행될 수 있습니다</translation>
+            <source>MAN can run in the background</source>
+            <translation>MAN가 백그라운드에서 실행될 수 있습니다</translation>
         </message>
         <message>
             <source>Android closes it soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops.</source>
@@ -6493,20 +6509,20 @@
             <translation>새 챕터와 에피소드 확인</translation>
         </message>
         <message>
-            <source>Saved comics, novels and anime are checked in the background while SCANCORE is open.</source>
-            <translation>저장한 만화, 소설, 애니는 SCANCORE가 열려 있는 동안 백그라운드에서 확인됩니다.</translation>
+            <source>Saved comics, novels and anime are checked in the background while MAN is open.</source>
+            <translation>저장한 만화, 소설, 애니는 MAN가 열려 있는 동안 백그라운드에서 확인됩니다.</translation>
         </message>
         <message>
             <source>Notify me about new chapters and episodes</source>
             <translation>새 챕터와 에피소드 알림</translation>
         </message>
         <message>
-            <source>Android is not showing SCANCORE's notifications</source>
-            <translation>Android가 SCANCORE 알림을 표시하지 않고 있습니다</translation>
+            <source>Android is not showing MAN's notifications</source>
+            <translation>Android가 MAN 알림을 표시하지 않고 있습니다</translation>
         </message>
         <message>
-            <source>Allow them, or switch them back on in Android's settings for SCANCORE.</source>
-            <translation>허용하거나 Android 설정에서 SCANCORE 알림을 다시 켜세요.</translation>
+            <source>Allow them, or switch them back on in Android's settings for MAN.</source>
+            <translation>허용하거나 Android 설정에서 MAN 알림을 다시 켜세요.</translation>
         </message>
         <message>
             <source>Skip series not due a chapter yet</source>
@@ -6519,6 +6535,10 @@
         <message>
             <source>Rename, reorder or hide any list, and add your own. A hidden list's series stay on it and under All. Reading, Plan to read, On hold, Completed and Dropped keep their meaning for trackers and backups whatever they are called.</source>
             <translation>모든 목록의 이름을 바꾸거나 순서를 바꾸거나 숨길 수 있고, 직접 목록을 추가할 수 있습니다. 숨긴 목록의 작품은 그 목록과 전체에 그대로 있습니다. 읽기, 읽을 예정, 보류, 완료, 중단은 이름이 무엇이든 트래커와 백업에서 같은 의미를 유지합니다.</translation>
+        </message>
+        <message>
+            <source>Saved comics, novels and shows are checked in the background while MAN is open.</source>
+            <translation>MAN이 열려 있는 동안 저장된 만화, 소설 및 프로그램을 백그라운드에서 확인합니다.</translation>
         </message>
     </context>
     <context>
@@ -6536,15 +6556,15 @@
             <translation>닫기</translation>
         </message>
         <message>
-            <source>SCANCORE is built with this open-source software. Choose one to read its licence.</source>
-            <translation>SCANCORE는 이 오픈 소스 소프트웨어로 만들어졌습니다. 하나를 골라 라이선스를 읽어 보세요.</translation>
+            <source>MAN is built with this open-source software. Choose one to read its licence.</source>
+            <translation>MAN는 이 오픈 소스 소프트웨어로 만들어졌습니다. 하나를 골라 라이선스를 읽어 보세요.</translation>
         </message>
     </context>
     <context>
         <name>LockScreen</name>
         <message>
-            <source>SCANCORE is locked</source>
-            <translation>SCANCORE가 잠겨 있습니다</translation>
+            <source>MAN is locked</source>
+            <translation>MAN가 잠겨 있습니다</translation>
         </message>
         <message>
             <source>Too many tries. Try again in %1 s.</source>
@@ -6625,20 +6645,20 @@
             <translation>이 테마를 사용할까요?</translation>
         </message>
         <message>
-            <source> replaces your custom theme and switches SCANCORE to it.</source>
-            <translation>이(가) 사용자 테마를 대체하고 SCANCORE에 적용됩니다.</translation>
+            <source> replaces your custom theme and switches MAN to it.</source>
+            <translation>이(가) 사용자 테마를 대체하고 MAN에 적용됩니다.</translation>
         </message>
         <message>
             <source>Use theme</source>
             <translation>테마 사용</translation>
         </message>
         <message>
-            <source>Let SCANCORE run in the background?</source>
-            <translation>SCANCORE를 백그라운드에서 실행할까요?</translation>
+            <source>Let MAN run in the background?</source>
+            <translation>MAN를 백그라운드에서 실행할까요?</translation>
         </message>
         <message>
-            <source>Android&apos;s battery optimisation closes SCANCORE soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops. Android will ask you to allow it; you can change it later in Settings → Library.</source>
-            <translation>Android의 배터리 최적화는 앱을 떠나면 곧 SCANCORE를 종료하므로 새 챕터 확인, 다운로드, 소리 내어 읽기가 멈춥니다. Android가 허용할지 물어보며, 나중에 설정 → 라이브러리에서 바꿀 수 있습니다.</translation>
+            <source>Android&apos;s battery optimisation closes MAN soon after you leave it, so new chapters are not checked, downloads pause and reading aloud stops. Android will ask you to allow it; you can change it later in Settings → Library.</source>
+            <translation>Android의 배터리 최적화는 앱을 떠나면 곧 MAN를 종료하므로 새 챕터 확인, 다운로드, 소리 내어 읽기가 멈춥니다. Android가 허용할지 물어보며, 나중에 설정 → 라이브러리에서 바꿀 수 있습니다.</translation>
         </message>
         <message>
             <source>Allow</source>
@@ -7068,8 +7088,8 @@
             <translation>노래를 검색하세요</translation>
         </message>
         <message>
-            <source>Add a repository of music extensions in Extensions, then install one. SCANCORE doesn't come with any.</source>
-            <translation>확장 프로그램에서 음악 확장 저장소를 추가한 뒤 하나를 설치하세요. SCANCORE에는 기본으로 들어 있지 않습니다.</translation>
+            <source>Add a repository of music extensions in Extensions, then install one. MAN doesn't come with any.</source>
+            <translation>확장 프로그램에서 음악 확장 저장소를 추가한 뒤 하나를 설치하세요. MAN에는 기본으로 들어 있지 않습니다.</translation>
         </message>
         <message>
             <source>These extensions have no list of their own; search them above.</source>
@@ -7083,8 +7103,8 @@
     <context>
         <name>NativePlayer</name>
         <message>
-            <source>This copy of SCANCORE has no video player for anime from extensions.</source>
-            <translation>이 SCANCORE에는 확장 프로그램 애니메이션용 동영상 플레이어가 없습니다.</translation>
+            <source>This copy of MAN has no video player for anime from extensions.</source>
+            <translation>이 MAN에는 확장 프로그램 애니메이션용 동영상 플레이어가 없습니다.</translation>
         </message>
         <message>
             <source>Play</source>
@@ -7205,6 +7225,10 @@
         <message>
             <source>Sharpen (Anime4K)</source>
             <translation>선명하게 (Anime4K)</translation>
+        </message>
+        <message>
+            <source>This copy of MAN has no video player for shows from extensions.</source>
+            <translation>이 MAN에는 확장 기능의 프로그램을 재생할 동영상 플레이어가 없습니다.</translation>
         </message>
     </context>
     <context>
@@ -8071,8 +8095,8 @@
             <translation>Ctrl+K를 누르면 무엇이든 검색하거나 어디로든 이동할 수 있습니다.</translation>
         </message>
         <message>
-            <source>Add series to your library and SCANCORE checks them for new chapters.</source>
-            <translation>작품을 라이브러리에 추가하면 SCANCORE가 새 챕터를 확인합니다.</translation>
+            <source>Add series to your library and MAN checks them for new chapters.</source>
+            <translation>작품을 라이브러리에 추가하면 MAN가 새 챕터를 확인합니다.</translation>
         </message>
         <message>
             <source>Download chapters to read without a connection.</source>
@@ -8087,8 +8111,8 @@
             <translation>둘러보기 시작</translation>
         </message>
         <message>
-            <source>This is optional. SCANCORE comes with its own built-in sources for comics, novels and anime, so you can skip this step and add a repository later if you want more.</source>
-            <translation>선택 사항입니다. SCANCORE에는 만화, 소설, 애니메이션용 내장 소스가 있으니 이 단계는 건너뛰고, 더 필요하면 나중에 저장소를 추가해도 됩니다.</translation>
+            <source>This is optional. MAN comes with its own built-in sources for comics, novels and anime, so you can skip this step and add a repository later if you want more.</source>
+            <translation>선택 사항입니다. MAN에는 만화, 소설, 애니메이션용 내장 소스가 있으니 이 단계는 건너뛰고, 더 필요하면 나중에 저장소를 추가해도 됩니다.</translation>
         </message>
         <message>
             <source>Reading comics</source>
@@ -8123,8 +8147,8 @@
             <translation>라이브러리의 시리즈에 새 챕터나 에피소드가 나올 때.</translation>
         </message>
         <message>
-            <source>News from SCANCORE</source>
-            <translation>SCANCORE 소식</translation>
+            <source>News from MAN</source>
+            <translation>MAN 소식</translation>
         </message>
         <message>
             <source>Announcements from scancore.onl.</source>
@@ -8195,8 +8219,8 @@
             <translation>건너뛰기</translation>
         </message>
         <message>
-            <source>Close the welcome and start using SCANCORE</source>
-            <translation>환영 화면을 닫고 SCANCORE 사용 시작</translation>
+            <source>Close the welcome and start using MAN</source>
+            <translation>환영 화면을 닫고 MAN 사용 시작</translation>
         </message>
         <message>
             <source>not now</source>
@@ -8319,8 +8343,8 @@
             <translation>작품이 온 확장 프로그램과 저장소가 백업과 함께 제안되어 같은 소스에서 열립니다.</translation>
         </message>
         <message>
-            <source>SCANCORE comes with its own sources for comics, novels and anime. If you have a link to an extension repository, it can go here; the Extensions page takes one any time.</source>
-            <translation>SCANCORE에는 만화, 소설, 애니용 자체 소스가 있습니다. 확장 프로그램 저장소 링크가 있으면 여기에 넣을 수 있고, 확장 프로그램 페이지에서도 언제든 추가할 수 있습니다.</translation>
+            <source>MAN comes with its own sources for comics, novels and anime. If you have a link to an extension repository, it can go here; the Extensions page takes one any time.</source>
+            <translation>MAN에는 만화, 소설, 애니용 자체 소스가 있습니다. 확장 프로그램 저장소 링크가 있으면 여기에 넣을 수 있고, 확장 프로그램 페이지에서도 언제든 추가할 수 있습니다.</translation>
         </message>
         <message>
             <source>Glass</source>
@@ -8371,8 +8395,8 @@
             <translation>로그인 또는 계정 만들기</translation>
         </message>
         <message>
-            <source>New chapters of what you follow, and news from SCANCORE.</source>
-            <translation>팔로우하는 작품의 새 화와 SCANCORE 소식.</translation>
+            <source>New chapters of what you follow, and news from MAN.</source>
+            <translation>팔로우하는 작품의 새 화와 MAN 소식.</translation>
         </message>
         <message>
             <source>New chapters and episodes</source>
@@ -8783,8 +8807,8 @@
             <translation>공유</translation>
         </message>
         <message>
-            <source>Watch %1 with me in SCANCORE: join the party with the code %2</source>
-            <translation>SCANCORE에서 같이 %1 보자: 코드 %2로 파티에 들어와</translation>
+            <source>Watch %1 with me in MAN: join the party with the code %2</source>
+            <translation>MAN에서 같이 %1 보자: 코드 %2로 파티에 들어와</translation>
         </message>
         <message>
             <source>Watch party</source>
@@ -8880,8 +8904,8 @@
             <translation>앱 잠금</translation>
         </message>
         <message>
-            <source>Ask for a PIN when SCANCORE starts and after it has been away for a while.</source>
-            <translation>SCANCORE를 시작할 때와 한동안 벗어났다 돌아올 때 PIN을 묻습니다.</translation>
+            <source>Ask for a PIN when MAN starts and after it has been away for a while.</source>
+            <translation>MAN를 시작할 때와 한동안 벗어났다 돌아올 때 PIN을 묻습니다.</translation>
         </message>
         <message>
             <source> Fingerprint or face can unlock it too.</source>
@@ -8916,8 +8940,8 @@
             <translation>다시 잠그기</translation>
         </message>
         <message>
-            <source>After SCANCORE has been in the background this long.</source>
-            <translation>SCANCORE가 이만큼 백그라운드에 있은 뒤.</translation>
+            <source>After MAN has been in the background this long.</source>
+            <translation>MAN가 이만큼 백그라운드에 있은 뒤.</translation>
         </message>
         <message>
             <source>Only when it starts</source>
@@ -9150,8 +9174,8 @@
             <translation>시리즈 폴더입니다: 보려면 이 소스의 필터에서 섹션으로 선택하세요.</translation>
         </message>
         <message>
-            <source>This folder has no comics SCANCORE can read (CBZ, CBR, CB7, PDF or streamed pages). Books in EPUB are under Novels.</source>
-            <translation>이 폴더에는 SCANCORE가 읽을 수 있는 만화가 없습니다(CBZ, CBR, CB7, PDF 또는 스트리밍 페이지). EPUB 책은 소설에 있습니다.</translation>
+            <source>This folder has no comics MAN can read (CBZ, CBR, CB7, PDF or streamed pages). Books in EPUB are under Novels.</source>
+            <translation>이 폴더에는 MAN가 읽을 수 있는 만화가 없습니다(CBZ, CBR, CB7, PDF 또는 스트리밍 페이지). EPUB 책은 소설에 있습니다.</translation>
         </message>
         <message>
             <source>This book is not in EPUB.</source>
@@ -10325,8 +10349,8 @@
             <translation>닫기</translation>
         </message>
         <message>
-            <source>SCANCORE · MUSIC</source>
-            <translation>SCANCORE · 음악</translation>
+            <source>MAN · MUSIC</source>
+            <translation>MAN · 음악</translation>
         </message>
         <message>
             <source>Position</source>
@@ -10531,16 +10555,16 @@
             <translation>테마</translation>
         </message>
         <message>
-            <source> is on. Restart SCANCORE to make the window see-through.</source>
-            <translation>이(가) 켜졌습니다. 창을 투명하게 하려면 SCANCORE를 다시 시작하세요.</translation>
+            <source> is on. Restart MAN to make the window see-through.</source>
+            <translation>이(가) 켜졌습니다. 창을 투명하게 하려면 MAN를 다시 시작하세요.</translation>
         </message>
         <message>
             <source> is on</source>
             <translation>이(가) 켜졌습니다</translation>
         </message>
         <message>
-            <source>SCANCORE does not open browser checks for its own site or your sync server.</source>
-            <translation>SCANCORE는 자체 사이트나 동기화 서버의 브라우저 확인을 열지 않습니다.</translation>
+            <source>MAN does not open browser checks for its own site or your sync server.</source>
+            <translation>MAN는 자체 사이트나 동기화 서버의 브라우저 확인을 열지 않습니다.</translation>
         </message>
         <message>
             <source>Popular ongoing</source>
@@ -10607,8 +10631,8 @@
             <translation>아직 없음: 읽고 본 것이 여기에 표시됩니다.</translation>
         </message>
         <message>
-            <source>Open SCANCORE</source>
-            <translation>SCANCORE 열기</translation>
+            <source>Open MAN</source>
+            <translation>MAN 열기</translation>
         </message>
         <message>
             <source>1 new chapter</source>
@@ -11067,8 +11091,8 @@
             <translation>챕터 %1개</translation>
         </message>
         <message>
-            <source>Added to your library. SCANCORE checks it for new chapters.</source>
-            <translation>라이브러리에 추가했어요. SCANCORE가 새 회차를 확인해요.</translation>
+            <source>Added to your library. MAN checks it for new chapters.</source>
+            <translation>라이브러리에 추가했어요. MAN가 새 회차를 확인해요.</translation>
         </message>
         <message>
             <source>View</source>
@@ -11305,8 +11329,8 @@
             <translation>소스</translation>
         </message>
         <message>
-            <source>The sites SCANCORE reads from</source>
-            <translation>SCANCORE가 읽어 오는 사이트</translation>
+            <source>The sites MAN reads from</source>
+            <translation>MAN가 읽어 오는 사이트</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -11517,8 +11541,8 @@
             <translation> 계정</translation>
         </message>
         <message>
-            <source>SCANCORE </source>
-            <translation>SCANCORE </translation>
+            <source>MAN </source>
+            <translation>MAN </translation>
         </message>
         <message>
             <source> · Medium Dev</source>
@@ -11789,8 +11813,8 @@
             <translation>소스</translation>
         </message>
         <message>
-            <source>The sites SCANCORE reads from</source>
-            <translation>SCANCORE가 읽어 오는 사이트</translation>
+            <source>The sites MAN reads from</source>
+            <translation>MAN가 읽어 오는 사이트</translation>
         </message>
         <message>
             <source>Sources updated to version </source>
@@ -11837,8 +11861,8 @@
             <translation>저장소 추가</translation>
         </message>
         <message>
-            <source>Paste a repository link, or open one from a repository&apos;s page with SCANCORE.</source>
-            <translation>저장소 링크를 붙여 넣거나 저장소 페이지에서 SCANCORE로 여세요.</translation>
+            <source>Paste a repository link, or open one from a repository&apos;s page with MAN.</source>
+            <translation>저장소 링크를 붙여 넣거나 저장소 페이지에서 MAN로 여세요.</translation>
         </message>
         <message>
             <source>Add</source>
@@ -11849,8 +11873,8 @@
             <translation>확장 프로그램 자동 업데이트</translation>
         </message>
         <message>
-            <source>Installs updates signed by keys you already trust when SCANCORE checks its repositories.</source>
-            <translation>SCANCORE가 저장소를 확인할 때 이미 신뢰하는 키로 서명된 업데이트를 설치합니다.</translation>
+            <source>Installs updates signed by keys you already trust when MAN checks its repositories.</source>
+            <translation>MAN가 저장소를 확인할 때 이미 신뢰하는 키로 서명된 업데이트를 설치합니다.</translation>
         </message>
         <message>
             <source>On this device</source>
@@ -11877,8 +11901,8 @@
             <translation>폴더 추가</translation>
         </message>
         <message>
-            <source>Nothing is copied: SCANCORE reads the files where they are.</source>
-            <translation>아무것도 복사하지 않습니다: SCANCORE는 파일을 있는 자리에서 읽습니다.</translation>
+            <source>Nothing is copied: MAN reads the files where they are.</source>
+            <translation>아무것도 복사하지 않습니다: MAN는 파일을 있는 자리에서 읽습니다.</translation>
         </message>
         <message>
             <source>Add folder</source>
@@ -11901,8 +11925,8 @@
             <translation>소스 목록</translation>
         </message>
         <message>
-            <source>Site addresses and availability come from the SCANCORE repository, so a moved or broken site can be fixed without a new release.</source>
-            <translation>사이트 주소와 사용 가능 여부는 SCANCORE 저장소에서 오므로, 옮겨지거나 고장 난 사이트를 새 릴리스 없이 고칠 수 있습니다.</translation>
+            <source>Site addresses and availability come from the MAN repository, so a moved or broken site can be fixed without a new release.</source>
+            <translation>사이트 주소와 사용 가능 여부는 MAN 저장소에서 오므로, 옮겨지거나 고장 난 사이트를 새 릴리스 없이 고칠 수 있습니다.</translation>
         </message>
         <message>
             <source>Version </source>
@@ -11957,8 +11981,8 @@
             <translation>설치됨. 추가한 저장소의 확장 프로그램이 여기서 실행됩니다.</translation>
         </message>
         <message>
-            <source>About 100 MB. Needed to run extensions on this computer; SCANCORE downloads it into the app data folder.</source>
-            <translation>약 100MB. 이 컴퓨터에서 확장 프로그램을 실행하는 데 필요하며, SCANCORE가 앱 데이터 폴더에 다운로드합니다.</translation>
+            <source>About 100 MB. Needed to run extensions on this computer; MAN downloads it into the app data folder.</source>
+            <translation>약 100MB. 이 컴퓨터에서 확장 프로그램을 실행하는 데 필요하며, MAN가 앱 데이터 폴더에 다운로드합니다.</translation>
         </message>
         <message>
             <source>Install</source>
@@ -12141,8 +12165,8 @@
             <translation>하나의 그리드에 모두</translation>
         </message>
         <message>
-            <source>Extensions come from repositories you add. SCANCORE has none of its own.</source>
-            <translation>확장 프로그램은 추가한 저장소에서 받습니다. SCANCORE 자체 저장소는 없습니다.</translation>
+            <source>Extensions come from repositories you add. MAN has none of its own.</source>
+            <translation>확장 프로그램은 추가한 저장소에서 받습니다. MAN 자체 저장소는 없습니다.</translation>
         </message>
         <message>
             <source>Pick them from “More sources” on the Novels page; pasted book links from any of them open directly.</source>
@@ -12294,8 +12318,8 @@
             <translation>백업</translation>
         </message>
         <message>
-            <source>Restoring replaces what is on this device when SCANCORE next starts.</source>
-            <translation>복원하면 SCANCORE를 다음에 시작할 때 이 기기의 내용이 바뀝니다.</translation>
+            <source>Restoring replaces what is on this device when MAN next starts.</source>
+            <translation>복원하면 MAN를 다음에 시작할 때 이 기기의 내용이 바뀝니다.</translation>
         </message>
         <message>
             <source>Back up everything</source>
@@ -12314,8 +12338,8 @@
             <translation>복원</translation>
         </message>
         <message>
-            <source>SCANCORE backup (*.scancore)</source>
-            <translation>SCANCORE 백업 (*.scancore)</translation>
+            <source>MAN backup (*.scancore)</source>
+            <translation>MAN 백업 (*.scancore)</translation>
         </message>
         <message>
             <source>Backup saved</source>
@@ -12328,6 +12352,10 @@
         <message>
             <source>Covers and pages you have viewed, kept so they load instantly next time. The oldest are removed first when it is full. Covers of your library and of what you read lately are kept apart and stay.</source>
             <translation>본 표지와 페이지를 저장해 다음에 바로 불러와요. 가득 차면 오래된 것부터 지워요. 라이브러리와 최근 읽은 작품의 표지는 따로 보관되어 남아요.</translation>
+        </message>
+        <message>
+            <source>Your library, history, reading positions and settings in a MAN backup. Downloaded media files are stored separately.</source>
+            <translation>MAN 백업에 라이브러리, 기록, 읽기 위치 및 설정을 저장합니다. 다운로드한 미디어 파일은 별도로 저장됩니다.</translation>
         </message>
     </context>
     <context>
@@ -12456,8 +12484,8 @@
             <translation>%1 이후에는 %2부터</translation>
         </message>
         <message>
-            <source>From SCANCORE's list</source>
-            <translation>SCANCORE 목록에서</translation>
+            <source>From MAN's list</source>
+            <translation>MAN 목록에서</translation>
         </message>
         <message>
             <source>Suggested by readers</source>
@@ -12741,8 +12769,8 @@
             <translation>창 너머로 바탕화면이 보입니다.</translation>
         </message>
         <message>
-            <source>Takes effect when SCANCORE restarts.</source>
-            <translation>SCANCORE를 다시 시작하면 적용됩니다.</translation>
+            <source>Takes effect when MAN restarts.</source>
+            <translation>MAN를 다시 시작하면 적용됩니다.</translation>
         </message>
         <message>
             <source>See your desktop through the window. Takes effect after a restart.</source>
@@ -12761,8 +12789,8 @@
             <translation>백그라운드</translation>
         </message>
         <message>
-            <source>PNG, JPEG, GIF or WebP, up to 40 MB. SCANCORE keeps its own copy. Animated backgrounds pause while a reader or the player is open.</source>
-            <translation>PNG, JPEG, GIF, WebP, 최대 40MB. SCANCORE가 자체 사본을 보관합니다. 리더나 플레이어가 열려 있으면 움직이는 배경은 멈춥니다.</translation>
+            <source>PNG, JPEG, GIF or WebP, up to 40 MB. MAN keeps its own copy. Animated backgrounds pause while a reader or the player is open.</source>
+            <translation>PNG, JPEG, GIF, WebP, 최대 40MB. MAN가 자체 사본을 보관합니다. 리더나 플레이어가 열려 있으면 움직이는 배경은 멈춥니다.</translation>
         </message>
         <message>
             <source>Background picture</source>
@@ -12825,8 +12853,8 @@
             <translation>갤러리</translation>
         </message>
         <message>
-            <source>the themes folder of the SCANCORE repository.</source>
-            <translation>SCANCORE 저장소의 themes 폴더.</translation>
+            <source>the themes folder of the MAN repository.</source>
+            <translation>MAN 저장소의 themes 폴더.</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -12889,8 +12917,8 @@
             <translation>모든 파일 (*)</translation>
         </message>
         <message>
-            <source>SCANCORE theme (*.sct)</source>
-            <translation>SCANCORE 테마 (*.sct)</translation>
+            <source>MAN theme (*.sct)</source>
+            <translation>MAN 테마 (*.sct)</translation>
         </message>
         <message>
             <source>Saved </source>
@@ -12944,8 +12972,8 @@
             <translation>열린 페이지에서 로그인한 뒤 표시되는 토큰을 붙여 넣으세요.</translation>
         </message>
         <message>
-            <source>Waiting for you to allow SCANCORE on the page that opened…</source>
-            <translation>열린 페이지에서 SCANCORE를 허용하기를 기다리는 중…</translation>
+            <source>Waiting for you to allow MAN on the page that opened…</source>
+            <translation>열린 페이지에서 MAN를 허용하기를 기다리는 중…</translation>
         </message>
         <message>
             <source>Waiting for you to sign in on the page that opened…</source>
@@ -12988,12 +13016,12 @@
             <translation>로그인 사용</translation>
         </message>
         <message>
-            <source>%1 signed SCANCORE out, so progress is not reaching it. Connect again.</source>
-            <translation>%1이(가) SCANCORE를 로그아웃해서 진행 상황이 전달되지 않아요. 다시 연결하세요.</translation>
+            <source>%1 signed MAN out, so progress is not reaching it. Connect again.</source>
+            <translation>%1이(가) MAN를 로그아웃해서 진행 상황이 전달되지 않아요. 다시 연결하세요.</translation>
         </message>
         <message>
-            <source>Sign in to AniList and allow SCANCORE; this closes by itself.</source>
-            <translation>AniList에 로그인하고 SCANCORE를 허용하세요. 자동으로 닫혀요.</translation>
+            <source>Sign in to AniList and allow MAN; this closes by itself.</source>
+            <translation>AniList에 로그인하고 MAN를 허용하세요. 자동으로 닫혀요.</translation>
         </message>
         <message>
             <source>Connect again</source>
@@ -13259,8 +13287,8 @@
     <context>
         <name>UpdateBanner</name>
         <message>
-            <source>SCANCORE </source>
-            <translation>SCANCORE </translation>
+            <source>MAN </source>
+            <translation>MAN </translation>
         </message>
         <message>
             <source> is ready</source>
@@ -13291,8 +13319,8 @@
             <translation>나중에</translation>
         </message>
         <message>
-            <source>SCANCORE %1 is installed in another folder</source>
-            <translation>SCANCORE %1이(가) 다른 폴더에 설치되어 있어요</translation>
+            <source>MAN %1 is installed in another folder</source>
+            <translation>MAN %1이(가) 다른 폴더에 설치되어 있어요</translation>
         </message>
         <message>
             <source>This copy is %1. Open the new one; you can uninstall this one after.</source>
@@ -13385,8 +13413,8 @@
             <translation>내장 서버</translation>
         </message>
         <message>
-            <source>The player SCANCORE has without extensions</source>
-            <translation>확장 프로그램 없이 SCANCORE가 가진 플레이어</translation>
+            <source>The player MAN has without extensions</source>
+            <translation>확장 프로그램 없이 MAN가 가진 플레이어</translation>
         </message>
         <message>
             <source>Back</source>
@@ -13436,32 +13464,32 @@
             <translation>이어서 재생: </translation>
         </message>
         <message>
-            <source>This copy of SCANCORE cannot play this video</source>
-            <translation>이 SCANCORE에서는 이 동영상을 재생할 수 없습니다</translation>
+            <source>This copy of MAN cannot play this video</source>
+            <translation>이 MAN에서는 이 동영상을 재생할 수 없습니다</translation>
         </message>
         <message>
             <source>Its built-in browser lacks the H.264 video codec. Watch this episode in your browser, or use </source>
             <translation>내장 브라우저에 H.264 동영상 코덱이 없습니다. 브라우저에서 이 에피소드를 보거나, </translation>
         </message>
         <message>
-            <source>the SCANCORE Flatpak or your distribution&apos;s package, which include it.</source>
-            <translation>코덱이 포함된 SCANCORE Flatpak이나 배포판 패키지를 쓰세요.</translation>
+            <source>the MAN Flatpak or your distribution&apos;s package, which include it.</source>
+            <translation>코덱이 포함된 MAN Flatpak이나 배포판 패키지를 쓰세요.</translation>
         </message>
         <message>
             <source>Open in browser</source>
             <translation>브라우저에서 열기</translation>
         </message>
         <message>
-            <source>Get SCANCORE</source>
-            <translation>SCANCORE 받기</translation>
+            <source>Get MAN</source>
+            <translation>MAN 받기</translation>
         </message>
         <message>
             <source>Looking for %1 on your anime sources…</source>
             <translation>내 애니메이션 소스에서 %1을(를) 찾는 중…</translation>
         </message>
         <message>
-            <source>This build of SCANCORE has no embedded browser, which the ReAnime player needs.</source>
-            <translation>이 SCANCORE 빌드에는 ReAnime 플레이어에 필요한 내장 브라우저가 없습니다.</translation>
+            <source>This build of MAN has no embedded browser, which the ReAnime player needs.</source>
+            <translation>이 MAN 빌드에는 ReAnime 플레이어에 필요한 내장 브라우저가 없습니다.</translation>
         </message>
         <message>
             <source>Try again</source>
@@ -13596,8 +13624,8 @@
             <translation>더 보기…</translation>
         </message>
         <message>
-            <source>Keep SCANCORE open while it plays there: the video comes through it.</source>
-            <translation>그곳에서 재생하는 동안 SCANCORE를 열어 두세요. 영상이 SCANCORE를 거쳐 갑니다.</translation>
+            <source>Keep MAN open while it plays there: the video comes through it.</source>
+            <translation>그곳에서 재생하는 동안 MAN를 열어 두세요. 영상이 MAN를 거쳐 갑니다.</translation>
         </message>
         <message>
             <source>The party is over.</source>
@@ -13819,8 +13847,8 @@
             <translation>%2 %1일</translation>
         </message>
         <message>
-            <source>SCANCORE Wrapped </source>
-            <translation>SCANCORE Wrapped </translation>
+            <source>MAN Wrapped </source>
+            <translation>MAN Wrapped </translation>
         </message>
         <message>
             <source>Close</source>
@@ -13951,8 +13979,8 @@
             <translation>처음으로 무언가를 끝낸 시리즈, 날짜: </translation>
         </message>
         <message>
-            <source>My %1 in SCANCORE</source>
-            <translation>SCANCORE에서의 %1년</translation>
+            <source>My %1 in MAN</source>
+            <translation>MAN에서의 %1년</translation>
         </message>
         <message>
             <source>Top series</source>
@@ -14397,8 +14425,8 @@
             <translation>끝낸 챕터와 읽고 본 시간이 여기에 표시됩니다.</translation>
         </message>
         <message>
-            <source> in SCANCORE</source>
-            <translation> (SCANCORE)</translation>
+            <source> in MAN</source>
+            <translation> (MAN)</translation>
         </message>
         <message>
             <source>You spent </source>
@@ -14504,8 +14532,8 @@
     <context>
         <name>sc::App</name>
         <message>
-            <source>SCANCORE %1 is available</source>
-            <translation>SCANCORE %1 사용 가능</translation>
+            <source>MAN %1 is available</source>
+            <translation>MAN %1 사용 가능</translation>
         </message>
         <message>
             <source>See what is new and update.</source>
@@ -14582,8 +14610,8 @@
     <context>
         <name>sc::Lock</name>
         <message>
-            <source>Unlock SCANCORE</source>
-            <translation>SCANCORE 잠금 해제</translation>
+            <source>Unlock MAN</source>
+            <translation>MAN 잠금 해제</translation>
         </message>
         <message>
             <source>Use PIN</source>
@@ -15658,6 +15686,24 @@
         <message>
             <source>Unpin</source>
             <translation>고정 해제</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfilesSettings</name>
+        <message>
+            <source>Each profile has its own library, progress, history, settings, sync account and site sign-ins. Extensions are shared. Switching starts MAN again.</source>
+            <translation>각 프로필에는 자체 라이브러리, 진행 상황, 기록, 설정, 동기화 계정 및 사이트 로그인이 있습니다. 확장 기능은 공유됩니다. 전환하면 MAN이 다시 시작됩니다.</translation>
+        </message>
+        <message>
+            <source> On this device MAN closes, and opens on the new profile.</source>
+            <translation> 이 기기에서는 MAN이 닫힌 후 새 프로필로 열립니다.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SoundCloudHub</name>
+        <message>
+            <source>Enter the eight digits from your browser. This session ends when you close MAN.</source>
+            <translation>브라우저에 표시된 여덟 자리 숫자를 입력하세요. MAN을 닫으면 이 세션이 종료됩니다.</translation>
         </message>
     </context>
 </TS>

@@ -73,7 +73,7 @@ QString storeBackground(const QByteArray &data, const QString &type) {
     if (!QFileInfo::exists(path)) {
         QSaveFile file(path);
         if (!file.open(QIODevice::WriteOnly) || file.write(data) != data.size() || !file.commit())
-            throw Error(QStringLiteral("Could not save the background in SCANCORE's data folder."));
+            throw Error(QStringLiteral("Could not save the background in MAN's data folder."));
     }
     for (const auto &old : dir.entryList({QStringLiteral("background-*")}, QDir::Files))
         if (old != name)
@@ -215,7 +215,7 @@ Task *Customize::exportTheme(const QVariantMap &theme, const QUrl &target) {
         QJsonObject root{{"format", "scancore-theme"},
                          {"version", 2},
                          {"name", theme.value("name").toString().left(80)},
-                         {"app", QStringLiteral("SCANCORE ") + QCoreApplication::applicationVersion()},
+                         {"app", QStringLiteral("MAN ") + QCoreApplication::applicationVersion()},
                          {"colors", QJsonObject{{"window", theme.value("base").toString()},
                                                 {"accent", theme.value("accent").toString()}}},
                          {"window", QJsonObject{{"opacity", theme.value("windowOpacity", 1.0).toDouble()},
@@ -263,9 +263,9 @@ QVariantMap parseTheme(const QByteArray &bytes) {
     QJsonParseError parseError{};
     const auto root = QJsonDocument::fromJson(bytes, &parseError).object();
     if (parseError.error != QJsonParseError::NoError || root.value("format").toString() != QLatin1String("scancore-theme"))
-        throw Error(QStringLiteral("That is not a SCANCORE theme."));
+        throw Error(QStringLiteral("That is not a MAN theme."));
     if (root.value("version").toInt() > 2)
-        throw Error(QStringLiteral("That theme was made by a newer SCANCORE. Update to use it."));
+        throw Error(QStringLiteral("That theme was made by a newer MAN. Update to use it."));
 
     const auto colors = root.value("colors").toObject();
     const auto window = root.value("window").toObject();

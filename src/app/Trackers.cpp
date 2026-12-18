@@ -94,7 +94,7 @@ QJsonObject anilistQuery(const QString &query, const QJsonObject &variables, con
     if (response.status == 401 ||
         (response.status == 400 &&
          json.value("errors").toArray().first().toObject().value("message").toString().contains(QLatin1String("Invalid token"))))
-        throw Error(QStringLiteral("AniList signed SCANCORE out. Connect again in Settings → Connections."), 401);
+        throw Error(QStringLiteral("AniList signed MAN out. Connect again in Settings → Connections."), 401);
     if (!response.ok()) {
         const auto message = json.value("errors").toArray().first().toObject().value("message").toString();
         throw Error(message.isEmpty() ? QStringLiteral("AniList answered %1.").arg(response.status) : QStringLiteral("AniList: ") + message,
@@ -115,7 +115,7 @@ QString malToken() {
                                           {"grant_type", "refresh_token"},
                                           {"refresh_token", account.value("refresh").toString()}});
     if (!response.ok())
-        throw Error(QStringLiteral("MyAnimeList signed SCANCORE out. Connect again in Settings → Connections."), 401);
+        throw Error(QStringLiteral("MyAnimeList signed MAN out. Connect again in Settings → Connections."), 401);
     const auto json = response.json().object();
     account.insert("access", json.value("access_token").toString());
     account.insert("refresh", json.value("refresh_token").toString());
@@ -138,7 +138,7 @@ Response malCall(const QByteArray &method, const QString &path, const QList<QPai
     }
     const auto response = Http::send(request);
     if (response.status == 401)
-        throw Error(QStringLiteral("MyAnimeList signed SCANCORE out. Connect again in Settings → Connections."), 401);
+        throw Error(QStringLiteral("MyAnimeList signed MAN out. Connect again in Settings → Connections."), 401);
     return response;
 }
 
@@ -152,7 +152,7 @@ QString comickToken() {
         return {};
     if (account.value("expires").toLongLong() > Database::now() + 60)
         return account.value("access").toString();
-    const auto signedOut = QStringLiteral("Comick signed SCANCORE out. Connect again in Settings → Connections.");
+    const auto signedOut = QStringLiteral("Comick signed MAN out. Connect again in Settings → Connections.");
     if (account.value("refresh").toString().isEmpty())
         throw Error(signedOut, 401);
     const auto response = Http::postForm(QUrl(kComickAuth + QStringLiteral("/token")),
@@ -184,7 +184,7 @@ Response comickCall(const QByteArray &method, const QString &path, const QJsonOb
     }
     const auto response = Http::send(request);
     if (response.status == 401)
-        throw Error(QStringLiteral("Comick signed SCANCORE out. Connect again in Settings → Connections."), 401);
+        throw Error(QStringLiteral("Comick signed MAN out. Connect again in Settings → Connections."), 401);
     if (response.status == 429)
         throw Error(QStringLiteral("Comick is busy. Try again in a minute."), 429);
     return response;
@@ -818,10 +818,10 @@ std::shared_ptr<void> Trackers::listen(const QString &path, QString *problem) {
                 const bool ours = url.path() == path && query.queryItemValue(QStringLiteral("state")) == m_state;
                 const bool denied = ours && !query.queryItemValue(QStringLiteral("error")).isEmpty();
                 const auto page = QByteArray(!ours ? "Nothing to do here."
-                                             : denied ? "Sign-in was cancelled. You can go back to SCANCORE."
-                                                      : "Signed in. You can go back to SCANCORE.");
+                                             : denied ? "Sign-in was cancelled. You can go back to MAN."
+                                                      : "Signed in. You can go back to MAN.");
                 socket->write("HTTP/1.1 200 OK\r\nContent-Type: text/html; charset=utf-8\r\nConnection: close\r\n\r\n"
-                              "<!doctype html><meta charset=utf-8><title>SCANCORE</title>"
+                              "<!doctype html><meta charset=utf-8><title>MAN</title>"
                               "<body style=\"font:16px system-ui;padding:3em;background:#111;color:#eee\">" +
                               page + "</body>");
                 socket->disconnectFromHost();
@@ -924,7 +924,7 @@ Task *Trackers::comickSignIn() {
             throw Error(QStringLiteral("Comick did not accept the sign-in (%1).").arg(response.status));
         const auto json = response.json().object();
         if (!json.value("scope").toString().contains(QLatin1String("library:write")))
-            throw Error(QStringLiteral("SCANCORE needs permission to update your Comick library. Connect again and allow it."));
+            throw Error(QStringLiteral("MAN needs permission to update your Comick library. Connect again and allow it."));
         Database::setPref(QStringLiteral("tracker.comick"),
                           QVariantMap{{"access", json.value("access_token").toString()},
                                       {"refresh", json.value("refresh_token").toString()},
