@@ -214,14 +214,14 @@ Item {
         : App.settings.homeSpacing === "spacious" ? 44 : Theme.sectionGap
     readonly property bool inlineEdit: Theme.compact && !Theme.glass && !editing
         && sectionEnabled("greeting")
-        && PageLayout.order("home", layout.declared)[0] === "greeting"
+        && (!sectionEnabled("focus") || PageLayout.order("home", layout.declared)[0] === "greeting")
     PageArranger {
         id: layout
         page: "home"
         column: column
         editing: page.editing
         removable: true
-        defaults: ["greeting", "resume", "continue", "story", "updates", "comics", "novels", "anime", "wtr", "recentDownloads", "offlineReady", "upcoming"]
+        defaults: ["focus", "greeting", "resume", "continue", "story", "updates", "comics", "novels", "anime", "wtr", "recentDownloads", "offlineReady", "upcoming"]
     }
 
     // The time of day's, or the reader's own words (Settings → Interface).
@@ -261,8 +261,14 @@ Item {
             spacing: Theme.sectionGap
 
             // Home focus and Edit page, at the top right whatever comes first
-            // (away from where the reader taps through the page).
-            Item {
+            // (away from where the reader taps through the page). A normal
+            // section: in Edit page it can be moved, hidden, removed and
+            // added back like the shelves below.
+            PageSection {
+                arranger: layout
+                key: "focus"
+                label: qsTr("Focus on Home")
+                Item {
                 width: parent.width
                 height: focusSelect.height + 8
                 Select {
@@ -298,6 +304,7 @@ Item {
                     tip: qsTr("Edit page")
                     active: page.editing
                     onClicked: page.editing = !page.editing
+                }
                 }
             }
 
@@ -685,6 +692,18 @@ Item {
         }
     }
 
+    // The way back into Edit page when both rows that carry it are off.
+    IconButton {
+        visible: !page.editing && !page.sectionEnabled("focus") && !page.sectionEnabled("greeting")
+        anchors.right: parent.right
+        anchors.rightMargin: Theme.gutter - 6
+        anchors.top: parent.top
+        anchors.topMargin: 8
+        z: 20
+        iconName: "layout-dashboard"
+        tip: qsTr("Edit page")
+        onClicked: page.editing = true
+    }
     BackToTop { flick: flick }
     EditPageBar {
         editing: page.editing

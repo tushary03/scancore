@@ -2764,6 +2764,14 @@
             <source>Erase</source>
             <translation>Hapus</translation>
         </message>
+        <message>
+            <source>More settings</source>
+            <translation>Pengaturan lainnya</translation>
+        </message>
+        <message>
+            <source>Show less</source>
+            <translation>Tampilkan lebih sedikit</translation>
+        </message>
     </context>
     <context>
         <name>ComicsPage</name>
@@ -4417,6 +4425,62 @@
         <message>
             <source>My MAN extensions</source>
             <translation>Ekstensi MAN saya</translation>
+        </message>
+        <message>
+            <source>Select</source>
+            <translation>Pilih</translation>
+        </message>
+        <message>
+            <source>Install all</source>
+            <translation>Instal semua</translation>
+        </message>
+        <message>
+            <source>%1 selected</source>
+            <translation>%1 dipilih</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>Pilih semua</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Hapus pilihan</translation>
+        </message>
+        <message>
+            <source>Install selected</source>
+            <translation>Instal pilihan</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Install extensions?</source>
+            <translation>Instal ekstensi?</translation>
+        </message>
+        <message>
+            <source>Install 1 extension from your repositories? It installs in the background, and you can stop it from the list.</source>
+            <translation>Instal 1 ekstensi dari repositori Anda? Ekstensi akan dipasang di latar belakang, dan Anda dapat menghentikannya dari daftar.</translation>
+        </message>
+        <message>
+            <source>Install %1 extensions from your repositories? They install in the background, and you can stop them from the list.</source>
+            <translation>Instal %1 ekstensi dari repositori Anda? Ekstensi akan dipasang di latar belakang, dan Anda dapat menghentikannya dari daftar.</translation>
+        </message>
+        <message>
+            <source>Those extensions are already installed.</source>
+            <translation>Ekstensi tersebut sudah terpasang.</translation>
+        </message>
+        <message>
+            <source>Some extensions could not be installed.</source>
+            <translation>Beberapa ekstensi tidak dapat dipasang.</translation>
+        </message>
+        <message>
+            <source>1 extension installed</source>
+            <translation>1 ekstensi terpasang</translation>
+        </message>
+        <message>
+            <source>%1 extensions installed</source>
+            <translation>%1 ekstensi terpasang</translation>
         </message>
     </context>
     <context>

@@ -118,10 +118,26 @@ Rectangle {
     // {panels, referer, start row}.
     ListModel { id: stripModel }
     property var stripChapters: ({})
+    // Height guess for panels whose size is not known yet: the median of
+    // the panels of this chapter that have loaded, so a strip of tall
+    // slices does not first lay out at 1.4 and jump when each page lands.
+    property real stripFallbackRatio: 1.4
+    function noteStripRatio(chapter, value) {
+        if (!(value > 0)) return
+        const ratios = []
+        for (let i = 0; i < stripModel.count; ++i) {
+            const row = stripModel.get(i)
+            if (row.chapter === chapter && row.ratio > 0) ratios.push(row.ratio)
+        }
+        if (!ratios.length) return
+        ratios.sort((a, b) => a - b)
+        stripFallbackRatio = ratios[Math.floor(ratios.length / 2)]
+    }
     property var chapterTasks: ({})
     function stripFill() {
         stripModel.clear()
         stripChapters = {}
+        stripFallbackRatio = 1.4
         if (mode !== "strip" || !task || !task.ok) return
         stripAppend(index, task.result)
     }
@@ -1025,12 +1041,16 @@ Rectangle {
             }
         ]
         model: stripModel
-        cacheBuffer: reader.preloadProfile === "low" ? Math.round(height * 0.75) : Math.max(2400, height * reader.aheadPages)
+        // Panels are made (and start loading) well ahead of a fling, and
+        // delegates are recycled while scrolling: no pause to create the
+        // next screenful of pages.
+        cacheBuffer: reader.preloadProfile === "low" ? Math.round(height * 0.75)
+                     : Math.max(3200, height * (reader.aheadPages + 1))
         boundsBehavior: Flickable.StopAtBounds
         maximumFlickVelocity: Motion.flickVelocity
         flickDeceleration: Motion.flickDeceleration
         spacing: reader.gap
-        reuseItems: false
+        reuseItems: true
 
         // A tap waiting on a second (see tapWait) is not one once it scrolls.
         onMovementStarted: reader.cancelTap()
@@ -1177,7 +1197,11 @@ Rectangle {
                 : folded ? 52
                 : image.status === PanelImage.Ready && image.sourceWidth > 0
                 ? reader.stripWidth * image.sourceHeight / image.sourceWidth
-                : reader.stripWidth * (ratio > 0 ? ratio : 1.4)
+                : reader.stripWidth * (ratio > 0 ? ratio : reader.stripFallbackRatio)
+            // Recycled for another panel: its page-filter reveal and the
+            // height it grew from belong to the panel it showed before.
+            onChapterChanged: { revealed = false; lastHeight = 0 }
+            onPanelChanged: { revealed = false; lastHeight = 0 }
             property real lastHeight: 0
             onHeightChanged: {
                 if (lastHeight > 0) reader.keepStripPlace(panelItem, height - lastHeight, lastHeight)
@@ -1236,9 +1260,13 @@ Rectangle {
                         opacity = 0
                         return
                     }
-                    if (sourceWidth > 0 && panelItem.ratio <= 0)
+                    if (sourceWidth > 0 && panelItem.ratio <= 0) {
                         stripModel.setProperty(panelItem.index, "ratio", sourceHeight / sourceWidth)
-                    if (panelItem.onScreen()) fadeIn.restart()
+                        reader.noteStripRatio(panelItem.chapter, sourceHeight / sourceWidth)
+                    }
+                    // While the strip is moving a page lands ready or not
+                    // at all: a fade behind a fling reads as lag.
+                    if (panelItem.onScreen() && !strip.moving && !strip.flicking) fadeIn.restart()
                     else opacity = 1
                 }
                 NumberAnimation { id: fadeIn; target: image; property: "opacity"; to: 1; duration: Motion.fast }
@@ -2597,6 +2625,10 @@ Rectangle {
 
     Popup {
         id: settingsPopup
+        // Opens on the few things most readers change; the rest is behind
+        // "More settings" further down.
+        property bool showMore: false
+        onOpened: showMore = false
         // Phones: a sheet from the bottom edge, as wide as the screen, that
         // scrolls; computers: a panel under the top bar.
         readonly property bool sheet: Theme.compact
@@ -2765,6 +2797,36 @@ Rectangle {
                     onMoved: reader.setOpt("readerGap", value)
                 }
 
+                AbstractButton {
+                    width: parent.width
+                    height: 36
+                    hoverEnabled: true
+                    Accessible.name: settingsPopup.showMore ? qsTr("Show less") : qsTr("More settings")
+                    onClicked: settingsPopup.showMore = !settingsPopup.showMore
+                    contentItem: Row {
+                        anchors.centerIn: parent
+                        spacing: 6
+                        Text {
+                            anchors.verticalCenter: parent.verticalCenter
+                            text: settingsPopup.showMore ? qsTr("Show less") : qsTr("More settings")
+                            color: "#d4d4d8"
+                            font.family: Theme.fontSans
+                            font.pixelSize: Theme.textSm
+                            font.weight: Font.DemiBold
+                        }
+                        Icon {
+                            anchors.verticalCenter: parent.verticalCenter
+                            name: settingsPopup.showMore ? "chevron-up" : "chevron-down"
+                            size: 16
+                            color: "#9a9aa2"
+                        }
+                    }
+                }
+                Column {
+                    visible: settingsPopup.showMore
+                    width: parent.width
+                    spacing: 16
+
                 Rectangle { width: parent.width; height: 1; color: "#2a2a30" }
                 Heading { text: qsTr("Colour · brightness %1%").arg(Math.round(reader.brightness * 100)) }
                 ScSlider {
@@ -2928,6 +2990,8 @@ Rectangle {
                     value: reader.keyProfile
                     onPicked: (v) => reader.setKeyProfile(v)
                 }
+                } // settingsPopup.showMore
+
                 Rectangle { width: parent.width; height: 1; color: "#2a2a30" }
                 Row {
                     visible: !!reader.series.id

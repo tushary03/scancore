@@ -2764,6 +2764,14 @@
             <source>Erase</source>
             <translation>지우기</translation>
         </message>
+        <message>
+            <source>More settings</source>
+            <translation>추가 설정</translation>
+        </message>
+        <message>
+            <source>Show less</source>
+            <translation>간단히 표시</translation>
+        </message>
     </context>
     <context>
         <name>ComicsPage</name>
@@ -4417,6 +4425,62 @@
         <message>
             <source>My MAN extensions</source>
             <translation>내 MAN 확장 기능</translation>
+        </message>
+        <message>
+            <source>Select</source>
+            <translation>선택</translation>
+        </message>
+        <message>
+            <source>Install all</source>
+            <translation>모두 설치</translation>
+        </message>
+        <message>
+            <source>%1 selected</source>
+            <translation>%1개 선택됨</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>모두 선택</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>선택 지우기</translation>
+        </message>
+        <message>
+            <source>Install selected</source>
+            <translation>선택 항목 설치</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>Install extensions?</source>
+            <translation>확장 기능을 설치할까요?</translation>
+        </message>
+        <message>
+            <source>Install 1 extension from your repositories? It installs in the background, and you can stop it from the list.</source>
+            <translation>리포지토리에서 확장 기능 1개를 설치할까요? 백그라운드에서 설치되며 목록에서 중단할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Install %1 extensions from your repositories? They install in the background, and you can stop them from the list.</source>
+            <translation>리포지토리에서 확장 기능 %1개를 설치할까요? 백그라운드에서 설치되며 목록에서 중단할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Those extensions are already installed.</source>
+            <translation>해당 확장 기능은 이미 설치되어 있습니다.</translation>
+        </message>
+        <message>
+            <source>Some extensions could not be installed.</source>
+            <translation>일부 확장 기능을 설치하지 못했습니다.</translation>
+        </message>
+        <message>
+            <source>1 extension installed</source>
+            <translation>확장 기능 1개 설치됨</translation>
+        </message>
+        <message>
+            <source>%1 extensions installed</source>
+            <translation>확장 기능 %1개 설치됨</translation>
         </message>
     </context>
     <context>

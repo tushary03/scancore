@@ -124,6 +124,9 @@ public:
     // ("aniyomi:<id>"), installed or not: {kind, pkg, name}; empty when none.
     Q_INVOKABLE QVariantMap offering(const QString &sourceKey) const;
     Q_INVOKABLE sc::Task *install(const QString &kind, const QString &pkg);
+    // Installs several available extensions ("<kind>:<pkg>") in the
+    // background (the queue the page shows): how many were queued.
+    Q_INVOKABLE int installAvailable(const QStringList &ids);
     Q_INVOKABLE void uninstall(const QString &kind, const QString &pkg);
     Q_INVOKABLE void trust(const QString &kind, const QString &pkg);
     // Installs every update (trusted signers only): {installed}.

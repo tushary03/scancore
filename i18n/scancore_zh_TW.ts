@@ -2764,6 +2764,14 @@
             <source>Erase</source>
             <translation>擦除</translation>
         </message>
+        <message>
+            <source>More settings</source>
+            <translation>更多設定</translation>
+        </message>
+        <message>
+            <source>Show less</source>
+            <translation>收起</translation>
+        </message>
     </context>
     <context>
         <name>ComicsPage</name>
@@ -4417,6 +4425,62 @@
         <message>
             <source>My MAN extensions</source>
             <translation>我的 MAN 擴充功能</translation>
+        </message>
+        <message>
+            <source>Select</source>
+            <translation>選擇</translation>
+        </message>
+        <message>
+            <source>Install all</source>
+            <translation>安裝全部</translation>
+        </message>
+        <message>
+            <source>%1 selected</source>
+            <translation>已選 %1 項</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>全選</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>清除所選</translation>
+        </message>
+        <message>
+            <source>Install selected</source>
+            <translation>安裝所選</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Install extensions?</source>
+            <translation>安裝擴充功能？</translation>
+        </message>
+        <message>
+            <source>Install 1 extension from your repositories? It installs in the background, and you can stop it from the list.</source>
+            <translation>從你的存放庫安裝 1 個擴充功能？它將在背景安裝，你可以從清單中停止。</translation>
+        </message>
+        <message>
+            <source>Install %1 extensions from your repositories? They install in the background, and you can stop them from the list.</source>
+            <translation>從你的存放庫安裝 %1 個擴充功能？它們將在背景安裝，你可以從清單中停止。</translation>
+        </message>
+        <message>
+            <source>Those extensions are already installed.</source>
+            <translation>這些擴充功能已安裝。</translation>
+        </message>
+        <message>
+            <source>Some extensions could not be installed.</source>
+            <translation>部分擴充功能無法安裝。</translation>
+        </message>
+        <message>
+            <source>1 extension installed</source>
+            <translation>已安裝 1 個擴充功能</translation>
+        </message>
+        <message>
+            <source>%1 extensions installed</source>
+            <translation>已安裝 %1 個擴充功能</translation>
         </message>
     </context>
     <context>

@@ -2764,6 +2764,14 @@
             <source>Erase</source>
             <translation>ลบ</translation>
         </message>
+        <message>
+            <source>More settings</source>
+            <translation>การตั้งค่าเพิ่มเติม</translation>
+        </message>
+        <message>
+            <source>Show less</source>
+            <translation>แสดงน้อยลง</translation>
+        </message>
     </context>
     <context>
         <name>ComicsPage</name>
@@ -4409,6 +4417,62 @@
         <message>
             <source>My MAN extensions</source>
             <translation>ส่วนขยาย MAN ของฉัน</translation>
+        </message>
+        <message>
+            <source>Select</source>
+            <translation>เลือก</translation>
+        </message>
+        <message>
+            <source>Install all</source>
+            <translation>ติดตั้งทั้งหมด</translation>
+        </message>
+        <message>
+            <source>%1 selected</source>
+            <translation>เลือกแล้ว %1 รายการ</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>เลือกทั้งหมด</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>ล้างการเลือก</translation>
+        </message>
+        <message>
+            <source>Install selected</source>
+            <translation>ติดตั้งรายการที่เลือก</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
+        </message>
+        <message>
+            <source>Install extensions?</source>
+            <translation>ติดตั้งส่วนขยาย?</translation>
+        </message>
+        <message>
+            <source>Install 1 extension from your repositories? It installs in the background, and you can stop it from the list.</source>
+            <translation>ติดตั้งส่วนขยาย 1 รายการจากที่เก็บของคุณ? จะติดตั้งในเบื้องหลัง และคุณหยุดได้จากรายการ</translation>
+        </message>
+        <message>
+            <source>Install %1 extensions from your repositories? They install in the background, and you can stop them from the list.</source>
+            <translation>ติดตั้งส่วนขยาย %1 รายการจากที่เก็บของคุณ? จะติดตั้งในเบื้องหลัง และคุณหยุดได้จากรายการ</translation>
+        </message>
+        <message>
+            <source>Those extensions are already installed.</source>
+            <translation>ส่วนขยายเหล่านั้นติดตั้งแล้ว</translation>
+        </message>
+        <message>
+            <source>Some extensions could not be installed.</source>
+            <translation>ติดตั้งส่วนขยายบางรายการไม่ได้</translation>
+        </message>
+        <message>
+            <source>1 extension installed</source>
+            <translation>ติดตั้งส่วนขยาย 1 รายการแล้ว</translation>
+        </message>
+        <message>
+            <source>%1 extensions installed</source>
+            <translation>ติดตั้งส่วนขยาย %1 รายการแล้ว</translation>
         </message>
     </context>
     <context>

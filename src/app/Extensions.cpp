@@ -753,6 +753,30 @@ Task *Extensions::install(const QString &kind, const QString &pkg) {
     });
 }
 
+int Extensions::installAvailable(const QStringList &ids) {
+    QList<ext::Package> packages;
+    QSet<QString> seen;
+    for (const auto &id : ids) {
+        const int colon = id.indexOf(QLatin1Char(':'));
+        if (colon <= 0 || colon + 1 >= id.size() || seen.contains(id))
+            continue;
+        const auto kind = ext::kindFrom(id.left(colon));
+        if (!kind)
+            continue;
+        const auto pkg = id.mid(colon + 1);
+        if (ext::Manager::installedPackage(*kind, pkg))
+            continue;
+        seen.insert(id);
+        ext::Package package;
+        package.kind = *kind;
+        package.pkg = pkg;
+        packages.append(package);
+    }
+    if (!packages.isEmpty())
+        installInBackground(packages);
+    return packages.size();
+}
+
 void Extensions::uninstall(const QString &kind, const QString &pkg) {
     if (const auto k = ext::kindFrom(kind))
         ext::Manager::uninstall(*k, pkg);

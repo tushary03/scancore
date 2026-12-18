@@ -18,6 +18,13 @@ Item {
     property string installedMedia: ""
     property string installedState: ""
     property var expanded: ({})
+    // Available: pick several extensions and install them together.
+    property bool selecting: false
+    property var selected: ({})
+    readonly property int selectedCount: Object.keys(selected).length
+    property var pendingInstallIds: []
+    property bool bulkInstalling: false
+    onTabChanged: if (tab !== "available") { selecting = false; selected = ({}) }
     property var runtimeTask: null
     property var updateTask: null
     property var refreshTask: null
@@ -124,6 +131,32 @@ Item {
         })
         task.failed.connect((e) => Router.toast(e, "error"))
     }
+    function isSelected(id) { return !!id && selected[id] === true }
+    function setSelected(id, on) {
+        const next = Object.assign({}, selected)
+        if (on) next[id] = true
+        else delete next[id]
+        selected = next
+    }
+    function toggleSelected(id) { setSelected(id, !isSelected(id)) }
+    // The extensions the Available list shows now (its filters applied).
+    function availableIds() {
+        const ids = []
+        for (const r of (list.model || []))
+            if (r && !r.heading && !r.problem && r.id) ids.push(r.id)
+        return ids
+    }
+    function selectAllVisible() {
+        const next = {}
+        for (const id of availableIds()) next[id] = true
+        selected = next
+    }
+    function cancelSelecting() { selecting = false; selected = ({}) }
+    function installMany(ids) {
+        if (!ids.length) return
+        pendingInstallIds = ids
+        installManyDialog.open()
+    }
 
     ConfirmDialog {
         id: removeDialog
@@ -151,8 +184,35 @@ Item {
         confirmText: qsTr("Trust")
         onConfirmed: Extensions.trust(item.kind, item.pkg)
     }
+    ConfirmDialog {
+        id: installManyDialog
+        heading: qsTr("Install extensions?")
+        message: page.pendingInstallIds.length === 1
+            ? qsTr("Install 1 extension from your repositories? It installs in the background, and you can stop it from the list.")
+            : qsTr("Install %1 extensions from your repositories? They install in the background, and you can stop them from the list.").arg(page.pendingInstallIds.length)
+        confirmText: qsTr("Install")
+        onConfirmed: {
+            const queued = Extensions.installAvailable(page.pendingInstallIds)
+            page.bulkInstalling = queued > 0
+            page.selecting = false
+            page.selected = ({})
+            if (queued === 0)
+                Router.toast(qsTr("Those extensions are already installed."), "success")
+        }
+    }
     SourceSettingsDialog { id: settingsDialog }
 
+    Connections {
+        target: Extensions
+        function onInstallsFinished(installed, failed, error) {
+            if (!page.bulkInstalling) return
+            page.bulkInstalling = false
+            if (failed > 0)
+                Router.toast(error || qsTr("Some extensions could not be installed."), "error")
+            else if (installed > 0)
+                Router.toast(installed === 1 ? qsTr("1 extension installed") : qsTr("%1 extensions installed").arg(installed), "success")
+        }
+    }
     Connections {
         target: page.updateTask
         function onFinished(result) { Router.toast(result.installed + (result.installed === 1 ? qsTr(" extension updated") : qsTr(" extensions updated")), "success") }
@@ -516,6 +576,69 @@ Item {
                 }
             }
 
+            Flow {
+                visible: page.tab === "available" && page.availableInfo.count > 0
+                x: Theme.gutter
+                width: list.width - 2 * Theme.gutter
+                spacing: 8
+                ScButton {
+                    visible: !page.selecting
+                    compact: true
+                    iconName: "check-check"
+                    text: qsTr("Select")
+                    onClicked: { page.selecting = true; page.selected = ({}) }
+                }
+                ScButton {
+                    visible: !page.selecting
+                    compact: true
+                    variant: "primary"
+                    iconName: "download"
+                    text: qsTr("Install all")
+                    onClicked: page.installMany(page.availableIds())
+                }
+                Text {
+                    visible: page.selecting
+                    height: 32
+                    verticalAlignment: Text.AlignVCenter
+                    text: qsTr("%1 selected").arg(page.selectedCount)
+                    color: Theme.textMuted
+                    font.family: Theme.fontSans
+                    font.pixelSize: Theme.textSm
+                    font.weight: Font.DemiBold
+                }
+                ScButton {
+                    visible: page.selecting
+                    compact: true
+                    iconName: "check-check"
+                    text: qsTr("Select all")
+                    onClicked: page.selectAllVisible()
+                }
+                ScButton {
+                    visible: page.selecting
+                    compact: true
+                    variant: "ghost"
+                    text: qsTr("Clear")
+                    enabled: page.selectedCount > 0
+                    onClicked: page.selected = ({})
+                }
+                ScButton {
+                    visible: page.selecting
+                    compact: true
+                    variant: "primary"
+                    iconName: "download"
+                    text: qsTr("Install selected")
+                    enabled: page.selectedCount > 0
+                    onClicked: page.installMany(Object.keys(page.selected))
+                }
+                ScButton {
+                    visible: page.selecting
+                    compact: true
+                    variant: "ghost"
+                    text: qsTr("Cancel")
+                    onClicked: page.cancelSelecting()
+                }
+            }
+
             // Extensions installing in the background, with a way to stop.
             Row {
                 x: Theme.gutter
@@ -636,6 +759,29 @@ Item {
             font.family: Theme.fontSans
             font.pixelSize: Theme.textXs
             font.weight: Font.DemiBold
+        }
+    }
+
+    component SelectBox: AbstractButton {
+        id: selectBox
+        property bool ticked: false
+        width: 26
+        height: 26
+        hoverEnabled: true
+        Accessible.role: Accessible.CheckBox
+        Accessible.checked: ticked
+        background: Rectangle {
+            radius: 7
+            color: selectBox.ticked ? Theme.accent : selectBox.hovered ? Theme.surface3 : "transparent"
+            border.width: 1
+            border.color: selectBox.ticked ? Theme.accent : Theme.borderStrong
+        }
+        contentItem: Icon {
+            anchors.centerIn: parent
+            visible: selectBox.ticked
+            name: "check"
+            size: 15
+            color: Theme.accentInk
         }
     }
 
@@ -895,12 +1041,28 @@ Item {
                 width: parent.width - 2 * Theme.gutter + 24
                 height: 56
                 radius: Theme.radiusLg
-                color: hover.hovered ? Theme.surface2 : "transparent"
+                color: page.selecting && page.isSelected(row.item.id) ? Theme.alpha(Theme.accent, 0.12)
+                    : hover.hovered ? Theme.surface2 : "transparent"
             }
             HoverHandler { id: hover }
+            MouseArea {
+                anchors.fill: parent
+                enabled: page.selecting && !row.heading && !row.item.problem
+                cursorShape: Qt.PointingHandCursor
+                onClicked: page.toggleSelected(row.item.id)
+            }
+            SelectBox {
+                visible: page.selecting && !row.heading
+                x: Theme.gutter
+                y: row.headingSpace + 17
+                ticked: page.isSelected(row.item.id)
+                enabled: !row.item.problem
+                opacity: enabled ? 1 : 0.45
+                onClicked: page.toggleSelected(row.item.id)
+            }
             ExtensionIcon {
                 id: icon
-                x: Theme.gutter
+                x: Theme.gutter + (page.selecting && !row.heading ? 38 : 0)
                 y: row.headingSpace + 10
                 source: row.item.icon || ""
                 title: (row.item.name || "?").slice(0, 1)
@@ -944,6 +1106,7 @@ Item {
                 height: installButton.height
                 ScButton {
                     id: installButton
+                    visible: !page.selecting
                     compact: true
                     text: qsTr("Install")
                     enabled: !row.item.problem

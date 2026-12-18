@@ -2764,6 +2764,14 @@
             <source>Erase</source>
             <translation>Стереть</translation>
         </message>
+        <message>
+            <source>More settings</source>
+            <translation>Ещё настройки</translation>
+        </message>
+        <message>
+            <source>Show less</source>
+            <translation>Показать меньше</translation>
+        </message>
     </context>
     <context>
         <name>ComicsPage</name>
@@ -4417,6 +4425,62 @@
         <message>
             <source>My MAN extensions</source>
             <translation>Мои расширения MAN</translation>
+        </message>
+        <message>
+            <source>Select</source>
+            <translation>Выбрать</translation>
+        </message>
+        <message>
+            <source>Install all</source>
+            <translation>Установить все</translation>
+        </message>
+        <message>
+            <source>%1 selected</source>
+            <translation>Выбрано: %1</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>Выбрать все</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Сбросить выбор</translation>
+        </message>
+        <message>
+            <source>Install selected</source>
+            <translation>Установить выбранные</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отмена</translation>
+        </message>
+        <message>
+            <source>Install extensions?</source>
+            <translation>Установить расширения?</translation>
+        </message>
+        <message>
+            <source>Install 1 extension from your repositories? It installs in the background, and you can stop it from the list.</source>
+            <translation>Установить 1 расширение из ваших репозиториев? Оно установится в фоне, и вы можете остановить установку из списка.</translation>
+        </message>
+        <message>
+            <source>Install %1 extensions from your repositories? They install in the background, and you can stop them from the list.</source>
+            <translation>Установить %1 расширений из ваших репозиториев? Они установятся в фоне, и вы можете остановить их установку из списка.</translation>
+        </message>
+        <message>
+            <source>Those extensions are already installed.</source>
+            <translation>Эти расширения уже установлены.</translation>
+        </message>
+        <message>
+            <source>Some extensions could not be installed.</source>
+            <translation>Не удалось установить некоторые расширения.</translation>
+        </message>
+        <message>
+            <source>1 extension installed</source>
+            <translation>Установлено 1 расширение</translation>
+        </message>
+        <message>
+            <source>%1 extensions installed</source>
+            <translation>Установлено расширений: %1</translation>
         </message>
     </context>
     <context>

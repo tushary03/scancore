@@ -2764,6 +2764,14 @@
             <source>Erase</source>
             <translation>擦除</translation>
         </message>
+        <message>
+            <source>More settings</source>
+            <translation>更多设置</translation>
+        </message>
+        <message>
+            <source>Show less</source>
+            <translation>收起</translation>
+        </message>
     </context>
     <context>
         <name>ComicsPage</name>
@@ -4417,6 +4425,62 @@
         <message>
             <source>My MAN extensions</source>
             <translation>我的 MAN 扩展</translation>
+        </message>
+        <message>
+            <source>Select</source>
+            <translation>选择</translation>
+        </message>
+        <message>
+            <source>Install all</source>
+            <translation>安装全部</translation>
+        </message>
+        <message>
+            <source>%1 selected</source>
+            <translation>已选 %1 项</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>全部选择</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>清除所选</translation>
+        </message>
+        <message>
+            <source>Install selected</source>
+            <translation>安装所选</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Install extensions?</source>
+            <translation>安装扩展？</translation>
+        </message>
+        <message>
+            <source>Install 1 extension from your repositories? It installs in the background, and you can stop it from the list.</source>
+            <translation>从你的仓库安装 1 个扩展？它将在后台安装，你可以从列表中停止。</translation>
+        </message>
+        <message>
+            <source>Install %1 extensions from your repositories? They install in the background, and you can stop them from the list.</source>
+            <translation>从你的仓库安装 %1 个扩展？它们将在后台安装，你可以从列表中停止。</translation>
+        </message>
+        <message>
+            <source>Those extensions are already installed.</source>
+            <translation>这些扩展已安装。</translation>
+        </message>
+        <message>
+            <source>Some extensions could not be installed.</source>
+            <translation>部分扩展无法安装。</translation>
+        </message>
+        <message>
+            <source>1 extension installed</source>
+            <translation>已安装 1 个扩展</translation>
+        </message>
+        <message>
+            <source>%1 extensions installed</source>
+            <translation>已安装 %1 个扩展</translation>
         </message>
     </context>
     <context>

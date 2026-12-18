@@ -2764,6 +2764,14 @@
             <source>Erase</source>
             <translation>मिटाएँ</translation>
         </message>
+        <message>
+            <source>More settings</source>
+            <translation>और सेटिंग</translation>
+        </message>
+        <message>
+            <source>Show less</source>
+            <translation>कम दिखाएँ</translation>
+        </message>
     </context>
     <context>
         <name>ComicsPage</name>
@@ -4409,6 +4417,62 @@
         <message>
             <source>My MAN extensions</source>
             <translation>मेरे MAN एक्सटेंशन</translation>
+        </message>
+        <message>
+            <source>Select</source>
+            <translation>चुनें</translation>
+        </message>
+        <message>
+            <source>Install all</source>
+            <translation>सब इंस्टॉल करें</translation>
+        </message>
+        <message>
+            <source>%1 selected</source>
+            <translation>%1 चयनित</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>सब चुनें</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>चयन साफ़ करें</translation>
+        </message>
+        <message>
+            <source>Install selected</source>
+            <translation>चयनित इंस्टॉल करें</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करें</translation>
+        </message>
+        <message>
+            <source>Install extensions?</source>
+            <translation>एक्सटेंशन इंस्टॉल करें?</translation>
+        </message>
+        <message>
+            <source>Install 1 extension from your repositories? It installs in the background, and you can stop it from the list.</source>
+            <translation>अपने रिपॉज़िटरी से 1 एक्सटेंशन इंस्टॉल करें? यह बैकग्राउंड में इंस्टॉल होगा, और आप सूची से इसे रोक सकते हैं।</translation>
+        </message>
+        <message>
+            <source>Install %1 extensions from your repositories? They install in the background, and you can stop them from the list.</source>
+            <translation>अपने रिपॉज़िटरी से %1 एक्सटेंशन इंस्टॉल करें? ये बैकग्राउंड में इंस्टॉल होंगे, और आप सूची से इन्हें रोक सकते हैं।</translation>
+        </message>
+        <message>
+            <source>Those extensions are already installed.</source>
+            <translation>वे एक्सटेंशन पहले से इंस्टॉल हैं।</translation>
+        </message>
+        <message>
+            <source>Some extensions could not be installed.</source>
+            <translation>कुछ एक्सटेंशन इंस्टॉल नहीं हो सके।</translation>
+        </message>
+        <message>
+            <source>1 extension installed</source>
+            <translation>1 एक्सटेंशन इंस्टॉल हुआ</translation>
+        </message>
+        <message>
+            <source>%1 extensions installed</source>
+            <translation>%1 एक्सटेंशन इंस्टॉल हुए</translation>
         </message>
     </context>
     <context>

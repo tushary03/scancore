@@ -2764,6 +2764,14 @@
             <source>Erase</source>
             <translation>Löschen</translation>
         </message>
+        <message>
+            <source>More settings</source>
+            <translation>Weitere Einstellungen</translation>
+        </message>
+        <message>
+            <source>Show less</source>
+            <translation>Weniger anzeigen</translation>
+        </message>
     </context>
     <context>
         <name>ComicsPage</name>
@@ -4417,6 +4425,62 @@
         <message>
             <source>My MAN extensions</source>
             <translation>Meine MAN-Erweiterungen</translation>
+        </message>
+        <message>
+            <source>Select</source>
+            <translation>Auswählen</translation>
+        </message>
+        <message>
+            <source>Install all</source>
+            <translation>Alle installieren</translation>
+        </message>
+        <message>
+            <source>%1 selected</source>
+            <translation>%1 ausgewählt</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>Alle auswählen</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Auswahl aufheben</translation>
+        </message>
+        <message>
+            <source>Install selected</source>
+            <translation>Ausgewählte installieren</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Abbrechen</translation>
+        </message>
+        <message>
+            <source>Install extensions?</source>
+            <translation>Erweiterungen installieren?</translation>
+        </message>
+        <message>
+            <source>Install 1 extension from your repositories? It installs in the background, and you can stop it from the list.</source>
+            <translation>1 Erweiterung aus deinen Repositories installieren? Sie wird im Hintergrund installiert, du kannst sie in der Liste stoppen.</translation>
+        </message>
+        <message>
+            <source>Install %1 extensions from your repositories? They install in the background, and you can stop them from the list.</source>
+            <translation>%1 Erweiterungen aus deinen Repositories installieren? Sie werden im Hintergrund installiert, du kannst sie in der Liste stoppen.</translation>
+        </message>
+        <message>
+            <source>Those extensions are already installed.</source>
+            <translation>Diese Erweiterungen sind bereits installiert.</translation>
+        </message>
+        <message>
+            <source>Some extensions could not be installed.</source>
+            <translation>Einige Erweiterungen konnten nicht installiert werden.</translation>
+        </message>
+        <message>
+            <source>1 extension installed</source>
+            <translation>1 Erweiterung installiert</translation>
+        </message>
+        <message>
+            <source>%1 extensions installed</source>
+            <translation>%1 Erweiterungen installiert</translation>
         </message>
     </context>
     <context>

@@ -2764,6 +2764,14 @@
             <source>Erase</source>
             <translation>Burahin</translation>
         </message>
+        <message>
+            <source>More settings</source>
+            <translation>Dagdag pang setting</translation>
+        </message>
+        <message>
+            <source>Show less</source>
+            <translation>Ipakita ang mas kaunti</translation>
+        </message>
     </context>
     <context>
         <name>ComicsPage</name>
@@ -4409,6 +4417,62 @@
         <message>
             <source>My MAN extensions</source>
             <translation>Aking mga extension ng MAN</translation>
+        </message>
+        <message>
+            <source>Select</source>
+            <translation>Piliin</translation>
+        </message>
+        <message>
+            <source>Install all</source>
+            <translation>I-install lahat</translation>
+        </message>
+        <message>
+            <source>%1 selected</source>
+            <translation>%1 ang napili</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>Piliin lahat</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>I-clear ang pagpipilian</translation>
+        </message>
+        <message>
+            <source>Install selected</source>
+            <translation>I-install ang napili</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Install extensions?</source>
+            <translation>Mag-install ng mga extension?</translation>
+        </message>
+        <message>
+            <source>Install 1 extension from your repositories? It installs in the background, and you can stop it from the list.</source>
+            <translation>Mag-install ng 1 extension mula sa iyong mga repository? Mag-i-install ito sa background, at maaari mo itong ihinto sa listahan.</translation>
+        </message>
+        <message>
+            <source>Install %1 extensions from your repositories? They install in the background, and you can stop them from the list.</source>
+            <translation>Mag-install ng %1 extension mula sa iyong mga repository? Mag-i-install ang mga ito sa background, at maaari mo silang ihinto sa listahan.</translation>
+        </message>
+        <message>
+            <source>Those extensions are already installed.</source>
+            <translation>Naka-install na ang mga extension na iyon.</translation>
+        </message>
+        <message>
+            <source>Some extensions could not be installed.</source>
+            <translation>Hindi na-install ang ilang extension.</translation>
+        </message>
+        <message>
+            <source>1 extension installed</source>
+            <translation>1 extension ang na-install</translation>
+        </message>
+        <message>
+            <source>%1 extensions installed</source>
+            <translation>%1 na extension ang na-install</translation>
         </message>
     </context>
     <context>

@@ -2764,6 +2764,14 @@
             <source>Erase</source>
             <translation>Sil</translation>
         </message>
+        <message>
+            <source>More settings</source>
+            <translation>Diğer ayarlar</translation>
+        </message>
+        <message>
+            <source>Show less</source>
+            <translation>Daha az göster</translation>
+        </message>
     </context>
     <context>
         <name>ComicsPage</name>
@@ -4417,6 +4425,62 @@
         <message>
             <source>My MAN extensions</source>
             <translation>MAN uzantılarım</translation>
+        </message>
+        <message>
+            <source>Select</source>
+            <translation>Seç</translation>
+        </message>
+        <message>
+            <source>Install all</source>
+            <translation>Tümünü yükle</translation>
+        </message>
+        <message>
+            <source>%1 selected</source>
+            <translation>%1 seçili</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>Tümünü seç</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Seçimi temizle</translation>
+        </message>
+        <message>
+            <source>Install selected</source>
+            <translation>Seçilenleri yükle</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>İptal</translation>
+        </message>
+        <message>
+            <source>Install extensions?</source>
+            <translation>Uzantılar yüklensin mi?</translation>
+        </message>
+        <message>
+            <source>Install 1 extension from your repositories? It installs in the background, and you can stop it from the list.</source>
+            <translation>Depolarınızdan 1 uzantı yüklensin mi? Arka planda yüklenir ve listeden durdurabilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Install %1 extensions from your repositories? They install in the background, and you can stop them from the list.</source>
+            <translation>Depolarınızdan %1 uzantı yüklensin mi? Arka planda yüklenirler ve listeden durdurabilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Those extensions are already installed.</source>
+            <translation>Bu uzantılar zaten yüklü.</translation>
+        </message>
+        <message>
+            <source>Some extensions could not be installed.</source>
+            <translation>Bazı uzantılar yüklenemedi.</translation>
+        </message>
+        <message>
+            <source>1 extension installed</source>
+            <translation>1 uzantı yüklendi</translation>
+        </message>
+        <message>
+            <source>%1 extensions installed</source>
+            <translation>%1 uzantı yüklendi</translation>
         </message>
     </context>
     <context>

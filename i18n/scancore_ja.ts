@@ -2764,6 +2764,14 @@
             <source>Erase</source>
             <translation>消す</translation>
         </message>
+        <message>
+            <source>More settings</source>
+            <translation>その他の設定</translation>
+        </message>
+        <message>
+            <source>Show less</source>
+            <translation>表示を減らす</translation>
+        </message>
     </context>
     <context>
         <name>ComicsPage</name>
@@ -4417,6 +4425,62 @@
         <message>
             <source>My MAN extensions</source>
             <translation>MAN の拡張機能</translation>
+        </message>
+        <message>
+            <source>Select</source>
+            <translation>選択</translation>
+        </message>
+        <message>
+            <source>Install all</source>
+            <translation>すべてインストール</translation>
+        </message>
+        <message>
+            <source>%1 selected</source>
+            <translation>%1 件選択中</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>すべて選択</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>選択をクリア</translation>
+        </message>
+        <message>
+            <source>Install selected</source>
+            <translation>選択項目をインストール</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>キャンセル</translation>
+        </message>
+        <message>
+            <source>Install extensions?</source>
+            <translation>拡張機能をインストールしますか？</translation>
+        </message>
+        <message>
+            <source>Install 1 extension from your repositories? It installs in the background, and you can stop it from the list.</source>
+            <translation>リポジトリから拡張機能を1つインストールしますか？バックグラウンドでインストールされ、リストから停止できます。</translation>
+        </message>
+        <message>
+            <source>Install %1 extensions from your repositories? They install in the background, and you can stop them from the list.</source>
+            <translation>リポジトリから拡張機能を %1 つインストールしますか？バックグラウンドでインストールされ、リストから停止できます。</translation>
+        </message>
+        <message>
+            <source>Those extensions are already installed.</source>
+            <translation>その拡張機能は既にインストールされています。</translation>
+        </message>
+        <message>
+            <source>Some extensions could not be installed.</source>
+            <translation>一部の拡張機能をインストールできませんでした。</translation>
+        </message>
+        <message>
+            <source>1 extension installed</source>
+            <translation>拡張機能を1つインストールしました</translation>
+        </message>
+        <message>
+            <source>%1 extensions installed</source>
+            <translation>拡張機能を %1 つインストールしました</translation>
         </message>
     </context>
     <context>

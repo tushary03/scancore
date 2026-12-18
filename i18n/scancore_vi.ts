@@ -2764,6 +2764,14 @@
             <source>Erase</source>
             <translation>Xoá</translation>
         </message>
+        <message>
+            <source>More settings</source>
+            <translation>Cài đặt khác</translation>
+        </message>
+        <message>
+            <source>Show less</source>
+            <translation>Hiển thị ít hơn</translation>
+        </message>
     </context>
     <context>
         <name>ComicsPage</name>
@@ -4417,6 +4425,62 @@
         <message>
             <source>My MAN extensions</source>
             <translation>Tiện ích mở rộng MAN của tôi</translation>
+        </message>
+        <message>
+            <source>Select</source>
+            <translation>Chọn</translation>
+        </message>
+        <message>
+            <source>Install all</source>
+            <translation>Cài đặt tất cả</translation>
+        </message>
+        <message>
+            <source>%1 selected</source>
+            <translation>%1 đã chọn</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>Chọn tất cả</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Xóa lựa chọn</translation>
+        </message>
+        <message>
+            <source>Install selected</source>
+            <translation>Cài đặt mục đã chọn</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>Install extensions?</source>
+            <translation>Cài đặt tiện ích mở rộng?</translation>
+        </message>
+        <message>
+            <source>Install 1 extension from your repositories? It installs in the background, and you can stop it from the list.</source>
+            <translation>Cài đặt 1 tiện ích mở rộng từ các kho lưu trữ của bạn? Tiện ích sẽ được cài đặt trong nền và bạn có thể dừng từ danh sách.</translation>
+        </message>
+        <message>
+            <source>Install %1 extensions from your repositories? They install in the background, and you can stop them from the list.</source>
+            <translation>Cài đặt %1 tiện ích mở rộng từ các kho lưu trữ của bạn? Các tiện ích sẽ được cài đặt trong nền và bạn có thể dừng chúng từ danh sách.</translation>
+        </message>
+        <message>
+            <source>Those extensions are already installed.</source>
+            <translation>Các tiện ích đó đã được cài đặt.</translation>
+        </message>
+        <message>
+            <source>Some extensions could not be installed.</source>
+            <translation>Không thể cài đặt một số tiện ích mở rộng.</translation>
+        </message>
+        <message>
+            <source>1 extension installed</source>
+            <translation>Đã cài đặt 1 tiện ích mở rộng</translation>
+        </message>
+        <message>
+            <source>%1 extensions installed</source>
+            <translation>Đã cài đặt %1 tiện ích mở rộng</translation>
         </message>
     </context>
     <context>
